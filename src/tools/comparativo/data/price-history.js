@@ -1132,36 +1132,37 @@ const PRICE_HISTORY = {
       }
     },
   "Tulum - Studios": {
-   datas: ["2026-09","2026-10","2026-11"],
-   fontes: ["Tabela set/2026 · tabela 00 (lançamento)","Tabela out/2026 · situação de 19/10","Tabela nov/2026"],
-   obs: "Studios de 1 dormitório do Tulum, 9 das 42 disponíveis. Base: o total em 72x, a mesma dos cards e a mesma regra das outras séries (o total da condição principal). Só existe um levantamento até agora — a tabela 00, de lançamento, de setembro/2026 —, então ainda não há variação para medir: a aba compara a mesma unidade entre tabelas e precisa de dois pontos. O empreendimento entra na comparação quando chegar a tabela de outubro. A amostra não é a tabela inteira: são unidades escolhidas para cobrir todas as áreas do tipo, os extremos de preço e o maior espalhamento de andares, do jeito que as outras séries longas fazem. Preço de tabela fechada com uma vaga inclusa; o total não é indexado ao CUB, só as parcelas. Em out/2026 (situação de 19/10) os preços se repetiram em todas as unidades. Em nov/2026 nenhum studio mudou de preço.",
+   datas: ["2026-09","2026-10","2026-11","2026-12"],
+   fontes: ["Tabela set/2026 · tabela 00 (lançamento)","Tabela out/2026 · situação de 19/10","Tabela nov/2026","Tabela de 30/11/2026"],
+   obs: "Studios de 1 dormitório do Tulum, 9 das 42 disponíveis. Base: o total em 72x, a mesma dos cards e a mesma regra das outras séries (o total da condição principal). Só existe um levantamento até agora — a tabela 00, de lançamento, de setembro/2026 —, então ainda não há variação para medir: a aba compara a mesma unidade entre tabelas e precisa de dois pontos. O empreendimento entra na comparação quando chegar a tabela de outubro. A amostra não é a tabela inteira: são unidades escolhidas para cobrir todas as áreas do tipo, os extremos de preço e o maior espalhamento de andares, do jeito que as outras séries longas fazem. Preço de tabela fechada com uma vaga inclusa; o total não é indexado ao CUB, só as parcelas. Em out/2026 (situação de 19/10) os preços se repetiram em todas as unidades. Em nov/2026 nenhum studio mudou de preço, e na tabela de 30/11/2026 também não (só saiu a 1402, que estava reservada).",
    unidades: {
-    "504": [368501.4,368501.4,368501.4],
-    "505": [523307.96,523307.96,523307.96],
-    "609": [388108.26,388108.26,388108.26],
-    "709": [391950.91,391950.91,391950.91],
-    "809": [395793.57,395793.57,395793.57],
-    "1009": [399636.22,399636.22,399636.22],
-    "1103": [398146.56,398146.56,398146.56],
-    "1302": [518255.84,518255.84,518255.84],
-    "1408": [415006.85,415006.85,415006.85]
+    "504": [368501.4,368501.4,368501.4,368501.4],
+    "505": [523307.96,523307.96,523307.96,523307.96],
+    "609": [388108.26,388108.26,388108.26,388108.26],
+    "709": [391950.91,391950.91,391950.91,391950.91],
+    "809": [395793.57,395793.57,395793.57,395793.57],
+    "1009": [399636.22,399636.22,399636.22,399636.22],
+    "1103": [398146.56,398146.56,398146.56,398146.56],
+    "1302": [518255.84,518255.84,518255.84,518255.84],
+    "1408": [415006.85,415006.85,415006.85,415006.85]
    }
   },
   "Tulum - 2 dormitórios": {
-   datas: ["2026-09","2026-10","2026-11"],
-   fontes: ["Tabela set/2026 · tabela 00 (lançamento)","Tabela out/2026 · situação de 19/10","Tabela nov/2026"],
-   obs: "Apartamentos de 2 dormitórios do Tulum, 5 dos 14 disponíveis. Base: o total em 72x, a mesma dos cards e a mesma regra das outras séries (o total da condição principal). Só existe um levantamento até agora — a tabela 00, de lançamento, de setembro/2026 —, então ainda não há variação para medir: a aba compara a mesma unidade entre tabelas e precisa de dois pontos. O empreendimento entra na comparação quando chegar a tabela de outubro. A amostra não é a tabela inteira: são unidades escolhidas para cobrir todas as áreas do tipo, os extremos de preço e o maior espalhamento de andares, do jeito que as outras séries longas fazem. Preço de tabela fechada com uma vaga inclusa; o total não é indexado ao CUB, só as parcelas. Em out/2026 (situação de 19/10) entraram na série 506, 602 e 607, as três que subiram de preço (+10,84%, +10,84% e +2,41%), e a 1401, que entrou na tabela; as cinco originais ficaram iguais e a 707 saiu da tabela em 30/09. Em nov/2026 só a 701 mudou: +10,84%, a mesma alta que a 506 e a 602 tiveram em outubro — por isso ela entrou na amostra, com o valor de outubro.",
+   datas: ["2026-09","2026-10","2026-11","2026-12"],
+   fontes: ["Tabela set/2026 · tabela 00 (lançamento)","Tabela out/2026 · situação de 19/10","Tabela nov/2026","Tabela de 30/11/2026"],
+   obs: "Apartamentos de 2 dormitórios do Tulum, 5 dos 14 disponíveis. Base: o total em 72x, a mesma dos cards e a mesma regra das outras séries (o total da condição principal). Só existe um levantamento até agora — a tabela 00, de lançamento, de setembro/2026 —, então ainda não há variação para medir: a aba compara a mesma unidade entre tabelas e precisa de dois pontos. O empreendimento entra na comparação quando chegar a tabela de outubro. A amostra não é a tabela inteira: são unidades escolhidas para cobrir todas as áreas do tipo, os extremos de preço e o maior espalhamento de andares, do jeito que as outras séries longas fazem. Preço de tabela fechada com uma vaga inclusa; o total não é indexado ao CUB, só as parcelas. Em out/2026 (situação de 19/10) entraram na série 506, 602 e 607, as três que subiram de preço (+10,84%, +10,84% e +2,41%), e a 1401, que entrou na tabela; as cinco originais ficaram iguais e a 707 saiu da tabela em 30/09. Em nov/2026 só a 701 mudou: +10,84%, a mesma alta que a 506 e a 602 tiveram em outubro — por isso ela entrou na amostra, com o valor de outubro. Na tabela de 30/11/2026 só a 1102, reservada, mudou: +2,41% (R$ 653.350,48 para R$ 669.093,86); entrou na amostra pelo mesmo motivo, com o valor de novembro.",
    unidades: {
-    "507": [630213.8,630213.8,630213.8],
-    "707": [588758.03,null,null],
-    "806": [656349.22,656349.22,656349.22],
-    "1007": [600302.3,600302.3,600302.3],
-    "1406": [688210.83,688210.83,688210.83],
-    "506": [700221.2,776148.8,776148.8],
-    "602": [628460.94,696607.3,696607.3],
-    "607": [569268.57,582985.89,582985.89],
-    "1401": [null,674728.92,674728.92],
-    "701": [null,574904.9,637243.98]
+    "507": [630213.8,630213.8,630213.8,630213.8],
+    "707": [588758.03,null,null,null],
+    "806": [656349.22,656349.22,656349.22,656349.22],
+    "1007": [600302.3,600302.3,600302.3,600302.3],
+    "1406": [688210.83,688210.83,688210.83,688210.83],
+    "506": [700221.2,776148.8,776148.8,776148.8],
+    "602": [628460.94,696607.3,696607.3,696607.3],
+    "607": [569268.57,582985.89,582985.89,582985.89],
+    "1401": [null,674728.92,674728.92,674728.92],
+    "701": [null,574904.9,637243.98,637243.98],
+    "1102": [null,null,653350.48,669093.86]
    }
   },
   "Amani 53": {
