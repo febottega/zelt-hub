@@ -138,6 +138,9 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   `CAP_ROSTER` e do filtro de captador. **As avaliações que ele fez nos imóveis dos outros ficaram** (`AVALIACOES`,
   `CORRETORES_SEMANA`, chips), porque são histórico da rodada. Corretor que sair: mesmo roteiro, script
   `jaison.js` no scratchpad da sessão de 12/11.
+  **Giliane saiu da ZELT** (Felipe, 02/12/2026): mesmo roteiro — os 13 imóveis dela passaram para ZELT
+  no `DADOS` e nos relatórios, o nome saiu do `CAP_ROSTER` e do filtro, as avaliações que ela fez ficaram
+  (script `giliane.js`, com os ajustes para o nome de 7 letras e para a linha dela ser a última das captações).
   ZELT e Maria Helena ficam fora da tabela por corretor (`CV_FORA`), a pedido do Felipe; os
   imóveis deles continuam na visão geral e na busca.
 - **avaliacao** + 24 arquivados — relatórios semanais paginados; os antigos em `frozen/`.
@@ -251,6 +254,7 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   numa versão nova, refaça essa padronização e reemende o bloco do fim.
   A linha do **Jaison Klann** saiu em 16/11/2026 (ele deixou a ZELT); as posições prontas (`rc`, `qr`, `vr`)
   foram renumeradas de 1 a 15. Os totais do topo são da imobiliária inteira e não mudaram.
+  A da **Giliane** saiu em 02/12/2026 pelo mesmo motivo; as posições foram renumeradas de 1 a 14.
 
 No topo do hub, à direita do logo — no lugar do antigo selo "Uso interno ·
 Equipe de corretores", tirado em 25/09/2026 —, fica a caixa `.hero-links`
@@ -314,10 +318,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (31 payloads, 20.732.693 bytes):
+Hash de referência (31 payloads, 20.728.609 bytes):
 
 ```
-50B50BB939A9AA474EFD8E1B82C1E695A0EFE267CC6F0657E6FA767270C5A0DF
+769155EB43B141454439109946166057846B36DC6B100DECC723E79027924CBE
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
