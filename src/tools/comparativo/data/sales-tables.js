@@ -2,7 +2,7 @@ const SALES_TABLES = {
   "Wissen": {
     "folderId": "1TQxbJtsFgqECLvO2y0Pja2REXij3cGwm",
     "source": "Tabela da construtora",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -13,7 +13,7 @@ const SALES_TABLES = {
       "Ato (1x)",
       "Parcelas mensais",
       "Reforços anuais",
-      "À vista (−20%, Black November)",
+      "À vista (−20%)",
       "Até 48x / financ. (−6%)"
     ],
     "rows": [
@@ -22,27 +22,27 @@ const SALES_TABLES = {
         "2 dormitórios · 84x + 7 reforços",
         "58,49 m²",
         "19",
-        "R$ 564.275,21",
-        "R$ 112.854,80",
-        "R$ 4.030,54",
-        "R$ 16.122,15",
-        "R$ 451.420,17",
-        "R$ 530.418,70"
+        "R$ 566.475,26",
+        "R$ 113.295,19",
+        "R$ 4.046,25",
+        "R$ 16.185,01",
+        "R$ 453.180,21",
+        "R$ 532.486,74"
       ],
       [
         "1301",
         "2 dormitórios · 84x + 7 reforços",
         "58,33 m²",
         "09 (Box 04)",
-        "R$ 583.767,42",
-        "R$ 116.753,25",
-        "R$ 4.169,77",
-        "R$ 16.679,07",
-        "R$ 467.013,94",
-        "R$ 548.741,37"
+        "R$ 586.043,47",
+        "R$ 117.209,09",
+        "R$ 4.186,02",
+        "R$ 16.744,10",
+        "R$ 468.834,78",
+        "R$ 550.880,86"
       ]
     ],
-    "note": "Últimas unidades — em novembro/2026 restam os dois apartamentos de 2 dormitórios, o 1201 e o 1301, os dois disponíveis. Condição: ato + 84 parcelas mensais + 7 reforços anuais (20% / 60% / 20%) — ato em 30/11/2026, primeira parcela em 14/12/2026, primeiro reforço em 14/11/2027. Descontos: BLACK NOVEMBER, 20% exclusivo para pagamento à vista (era 15% em outubro e 12% em setembro), e 6% pagando em até 48 parcelas ou com financiamento bancário nas chaves. As duas colunas de desconto são calculadas sobre o valor total. Entrega: outubro/2028. Em novembro os dois subiram exatamente 0,3465% sobre outubro — a variação do CUB (R$ 3.171,96 → R$ 3.182,95), o mesmo índice do Balsini, do N Studios e do Vista 43 —, sem reprecificação; ato + parcelas + reforços devolvem o total ao centavo. Saíram da tabela a 0701, antes de agosto, a 1101 em setembro e o studio 1003 em outubro.",
+    "note": "Últimas unidades — em dezembro/2026 restam os dois apartamentos de 2 dormitórios, o 1201 e o 1301, os dois disponíveis. Condição: ato + 84 parcelas mensais + 7 reforços anuais (20% / 60% / 20%) — ato em 18/12/2026, primeira parcela em 14/01/2027, primeiro reforço em 14/12/2027. Descontos: 20% exclusivo para pagamento à vista (o mesmo da Black November; era 15% em outubro e 12% em setembro), e 6% pagando em até 48 parcelas ou com financiamento bancário nas chaves. As duas colunas de desconto são calculadas sobre o valor total. Entrega: outubro/2028. Em dezembro os dois subiram exatamente 0,3899% sobre novembro — a variação do CUB (R$ 3.182,95 → R$ 3.195,36) —, sem reprecificação. Em novembro os dois subiram exatamente 0,3465% sobre outubro — a variação do CUB (R$ 3.171,96 → R$ 3.182,95), o mesmo índice do Balsini, do N Studios e do Vista 43 —, sem reprecificação; ato + parcelas + reforços devolvem o total ao centavo. Saíram da tabela a 0701, antes de agosto, a 1101 em setembro e o studio 1003 em outubro.",
     "summary": {
       "bits": [
         {
@@ -78,7 +78,7 @@ const SALES_TABLES = {
       "alternativas": [
         {
           "bold": "À vista",
-          "nota": "(−20%, Black November)",
+          "nota": "(−20%)",
           "col": 8
         },
         {
@@ -3694,7 +3694,7 @@ const SALES_TABLES = {
   "N Studios": {
     "folderId": "1hjuaDdLupfXwOHNexAUvI5eeumAYYxzs",
     "source": "Tabela de lançamento (Novo Rumo · N Studios by Housi)",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -3712,169 +3712,169 @@ const SALES_TABLES = {
         "107",
         "35,40 m²",
         "—",
-        "R$ 67.880,03",
-        "R$ 3.394,00",
-        "R$ 13.576,00",
-        "R$ 339.400,03",
-        "R$ 322.430,03",
-        "R$ 305.460,03"
+        "R$ 68.144,87",
+        "R$ 3.407,23",
+        "R$ 13.628,93",
+        "R$ 340.723,32",
+        "R$ 323.687,15",
+        "R$ 306.650,99"
       ],
       [
         "201",
         "30,72 m²",
         "—",
-        "R$ 64.126,89",
-        "R$ 3.206,36",
-        "R$ 12.825,42",
-        "R$ 320.635,59",
-        "R$ 304.603,81",
-        "R$ 288.572,03"
+        "R$ 64.376,97",
+        "R$ 3.218,86",
+        "R$ 12.875,43",
+        "R$ 321.885,72",
+        "R$ 305.791,43",
+        "R$ 289.697,15"
       ],
       [
         "203",
         "35,25 m²",
         "—",
-        "R$ 69.305,72",
-        "R$ 3.465,27",
-        "R$ 13.861,10",
-        "R$ 346.527,42",
-        "R$ 329.201,05",
-        "R$ 311.874,68"
+        "R$ 69.576,00",
+        "R$ 3.478,78",
+        "R$ 13.915,14",
+        "R$ 347.878,50",
+        "R$ 330.484,58",
+        "R$ 313.090,65"
       ],
       [
         "204",
         "32,21 m²",
         "—",
-        "R$ 66.419,91",
-        "R$ 3.320,98",
-        "R$ 13.283,93",
-        "R$ 332.098,36",
-        "R$ 315.493,44",
-        "R$ 298.888,52"
+        "R$ 66.678,73",
+        "R$ 3.333,93",
+        "R$ 13.335,73",
+        "R$ 333.393,18",
+        "R$ 316.723,52",
+        "R$ 300.053,86"
       ],
       [
         "207",
         "34,24 m²",
         "—",
-        "R$ 68.298,91",
-        "R$ 3.414,93",
-        "R$ 13.659,74",
-        "R$ 341.493,41",
-        "R$ 324.418,74",
-        "R$ 307.344,07"
+        "R$ 68.564,91",
+        "R$ 3.428,25",
+        "R$ 13.712,99",
+        "R$ 342.824,86",
+        "R$ 325.683,62",
+        "R$ 308.542,37"
       ],
       [
         "304",
         "32,21 m²",
         "—",
-        "R$ 67.954,36",
-        "R$ 3.397,72",
-        "R$ 13.590,88",
-        "R$ 339.771,96",
-        "R$ 322.783,36",
-        "R$ 305.794,76"
+        "R$ 68.219,15",
+        "R$ 3.410,97",
+        "R$ 13.643,87",
+        "R$ 341.096,70",
+        "R$ 324.041,87",
+        "R$ 306.987,03"
       ],
       [
         "401",
         "30,72 m²",
         "—",
-        "R$ 67.133,18",
-        "R$ 3.356,67",
-        "R$ 13.426,67",
-        "R$ 335.666,73",
-        "R$ 318.883,39",
-        "R$ 302.100,06"
+        "R$ 67.395,36",
+        "R$ 3.369,75",
+        "R$ 13.479,02",
+        "R$ 336.975,46",
+        "R$ 320.126,69",
+        "R$ 303.277,91"
       ],
       [
         "403",
         "30,90 m²",
         "—",
-        "R$ 65.477,41",
-        "R$ 3.273,89",
-        "R$ 13.095,54",
-        "R$ 327.388,51",
-        "R$ 311.019,08",
-        "R$ 294.649,66"
+        "R$ 65.732,96",
+        "R$ 3.286,65",
+        "R$ 13.146,60",
+        "R$ 328.664,96",
+        "R$ 312.231,71",
+        "R$ 295.798,46"
       ],
       [
         "405",
         "34,24 m²",
         "10",
-        "R$ 84.670,78",
-        "R$ 4.233,55",
-        "R$ 16.934,19",
-        "R$ 423.354,73",
-        "R$ 402.186,99",
-        "R$ 381.019,26"
+        "R$ 85.001,30",
+        "R$ 4.250,05",
+        "R$ 17.000,21",
+        "R$ 425.005,35",
+        "R$ 403.755,08",
+        "R$ 382.504,82"
       ],
       [
         "501",
         "30,72 m²",
         "—",
-        "R$ 68.598,82",
-        "R$ 3.429,96",
-        "R$ 13.719,82",
-        "R$ 342.995,52",
-        "R$ 325.845,74",
-        "R$ 308.695,97"
+        "R$ 68.866,47",
+        "R$ 3.443,33",
+        "R$ 13.773,31",
+        "R$ 344.332,82",
+        "R$ 327.116,18",
+        "R$ 309.899,54"
       ],
       [
         "601",
         "30,72 m²",
         "—",
-        "R$ 69.036,69",
-        "R$ 3.451,84",
-        "R$ 13.807,36",
-        "R$ 345.183,89",
-        "R$ 327.924,70",
-        "R$ 310.665,50"
+        "R$ 69.305,78",
+        "R$ 3.465,30",
+        "R$ 13.861,19",
+        "R$ 346.529,73",
+        "R$ 329.203,24",
+        "R$ 311.876,76"
       ],
       [
         "602",
         "29,94 m²",
         "16",
-        "R$ 77.007,18",
-        "R$ 3.850,36",
-        "R$ 15.401,44",
-        "R$ 385.035,98",
-        "R$ 365.784,18",
-        "R$ 346.532,38"
+        "R$ 77.307,55",
+        "R$ 3.865,37",
+        "R$ 15.461,49",
+        "R$ 386.537,20",
+        "R$ 367.210,34",
+        "R$ 347.883,48"
       ],
       [
         "604",
         "29,90 m²",
         "18",
-        "R$ 74.146,89",
-        "R$ 3.707,34",
-        "R$ 14.829,36",
-        "R$ 370.734,09",
-        "R$ 352.197,39",
-        "R$ 333.660,68"
+        "R$ 74.435,64",
+        "R$ 3.721,80",
+        "R$ 14.887,18",
+        "R$ 372.179,54",
+        "R$ 353.570,56",
+        "R$ 334.961,59"
       ],
       [
         "802",
         "29,94 m²",
         "38",
-        "R$ 80.118,53",
-        "R$ 4.005,91",
-        "R$ 16.023,66",
-        "R$ 400.591,43",
-        "R$ 380.561,86",
-        "R$ 360.532,29"
+        "R$ 80.430,85",
+        "R$ 4.021,53",
+        "R$ 16.086,13",
+        "R$ 402.153,30",
+        "R$ 382.045,63",
+        "R$ 361.937,97"
       ],
       [
         "1001",
         "56,00 m²",
         "07",
-        "R$ 124.091,81",
-        "R$ 6.204,59",
-        "R$ 24.818,36",
-        "R$ 620.459,01",
-        "R$ 589.436,06",
-        "R$ 558.413,11"
+        "R$ 124.575,72",
+        "R$ 6.228,78",
+        "R$ 24.915,12",
+        "R$ 622.878,12",
+        "R$ 591.734,21",
+        "R$ 560.590,31"
       ]
     ],
-    "note": "Tabela de novembro/2026 — 15 unidades, todas disponíveis, as mesmas de outubro. Condição: ato + 60 parcelas mensais + 5 reforços anuais (20% / 60% / 20%) — ato em 30/11/2026, primeira parcela em 14/12/2026, primeiro reforço em 14/11/2027. Alternativas, em colunas próprias: 36 parcelas com 3 reforços anuais e 5% de desconto, ou à vista com 10% de desconto (os dois sobre o valor total). Entrega: outubro/2029. Em novembro todas as unidades subiram exatamente 0,3465% sobre outubro — a variação do CUB (R$ 3.171,96 → R$ 3.182,95) —, sem reprecificação. Ato + 60 parcelas + 5 reforços devolvem o total em todas as linhas. Em outubro saíram a 306, a 307 e a 901. As unidades 107, 203 e 207 seguem sem vaga desde setembro (eram a 03, a 06 e a 09).",
+    "note": "Tabela de dezembro/2026 — 15 unidades, todas disponíveis, as mesmas de outubro e novembro. Condição: ato + 60 parcelas mensais + 5 reforços anuais (20% / 60% / 20%) — ato em 18/12/2026, primeira parcela em 14/01/2027, primeiro reforço em 14/12/2027. Alternativas, em colunas próprias: 36 parcelas com 3 reforços anuais e 5% de desconto, ou à vista com 10% de desconto (os dois sobre o valor total). Entrega: outubro/2029. Em dezembro todas as unidades subiram exatamente 0,3899% sobre novembro — a variação do CUB (R$ 3.182,95 → R$ 3.195,36) —, sem reprecificação. Em novembro todas as unidades subiram exatamente 0,3465% sobre outubro — a variação do CUB (R$ 3.171,96 → R$ 3.182,95) —, sem reprecificação. Ato + 60 parcelas + 5 reforços devolvem o total em todas as linhas. Em outubro saíram a 306, a 307 e a 901. As unidades 107, 203 e 207 seguem sem vaga desde setembro (eram a 03, a 06 e a 09).",
     "summary": {
       "bits": [
         {
@@ -3921,7 +3921,7 @@ const SALES_TABLES = {
   "Balsini 195": {
     "folderId": "1lc4I6Okb2hVvpt6og6nl1yOd7iC_yoBa",
     "source": "Tabela de vendas (Novo Rumo)",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -3938,34 +3938,34 @@ const SALES_TABLES = {
         "1305",
         "60,51 m²",
         "03 (simples)",
-        "R$ 113.165,70",
-        "R$ 4.041,65",
-        "R$ 16.166,58",
-        "R$ 565.830,36",
-        "R$ 497.930,72"
+        "R$ 113.607,61",
+        "R$ 4.057,40",
+        "R$ 16.229,61",
+        "R$ 568.036,48",
+        "R$ 499.872,10"
       ],
       [
         "1401",
         "61,86 m²",
         "21 (dupla)",
-        "R$ 123.259,13",
-        "R$ 4.402,12",
-        "R$ 17.608,47",
-        "R$ 616.296,50",
-        "R$ 542.340,92"
+        "R$ 123.739,95",
+        "R$ 4.419,28",
+        "R$ 17.677,13",
+        "R$ 618.699,38",
+        "R$ 544.455,45"
       ],
       [
         "1501",
         "61,86 m²",
         "45 (dupla)",
-        "R$ 125.008,01",
-        "R$ 4.464,56",
-        "R$ 17.858,25",
-        "R$ 625.038,80",
-        "R$ 550.034,14"
+        "R$ 125.495,12",
+        "R$ 4.481,97",
+        "R$ 17.927,88",
+        "R$ 627.475,76",
+        "R$ 552.178,67"
       ]
     ],
-    "note": "Tabela de vendas de novembro/2026 — as mesmas três unidades de outubro, todas disponíveis. Condição: ato + 84 parcelas mensais + 7 reforços anuais (20% / 60% / 20%) — ato em 30/11/2026, primeira parcela em 14/12/2026, primeiro reforço em 14/11/2027. À vista: 12% de desconto sobre o valor total. Localização das vagas: hall (3º pavimento) vagas 01 a 21; garagem -1 (2º pavimento) vagas 22 a 37; garagem -2 (1º pavimento) vagas 38 a 57. Entrega: outubro/2029. Em novembro as três subiram exatamente 0,3465% sobre outubro — a variação do CUB (R$ 3.171,96 → R$ 3.182,95), sem reprecificação; em outubro tinham subido 1,00%, acima do CUB daquele mês. Ato + 84 parcelas + 7 reforços devolvem o total em todas as linhas.",
+    "note": "Tabela de vendas de dezembro/2026 — as mesmas três unidades de outubro e novembro, todas disponíveis. Condição: ato + 84 parcelas mensais + 7 reforços anuais (20% / 60% / 20%) — ato em 18/12/2026, primeira parcela em 14/01/2027, primeiro reforço em 14/12/2027. À vista: 12% de desconto sobre o valor total. Localização das vagas: hall (3º pavimento) vagas 01 a 21; garagem -1 (2º pavimento) vagas 22 a 37; garagem -2 (1º pavimento) vagas 38 a 57. Entrega: outubro/2029. Em dezembro as três subiram exatamente 0,3899% sobre novembro — a variação do CUB (R$ 3.182,95 → R$ 3.195,36) —, sem reprecificação. Em novembro as três subiram exatamente 0,3465% sobre outubro — a variação do CUB (R$ 3.171,96 → R$ 3.182,95), sem reprecificação; em outubro tinham subido 1,00%, acima do CUB daquele mês. Ato + 84 parcelas + 7 reforços devolvem o total em todas as linhas.",
     "summary": {
       "bits": [
         {
@@ -4007,7 +4007,7 @@ const SALES_TABLES = {
    "Vista 43 - 2 dormitórios": {
       "folderId": "1jnMvo3u_Frs-RJ2u12mvAzOQKga-SsYK",
       "source": "Tabela de vendas (Novo Rumo)",
-      "ref": "Tabela 09-26 · reajuste do CUB de novembro/2026 (+0,35%)",
+      "ref": "Tabela zero dez/2026 · reajuste do CUB de dezembro/2026 (+0,39%)",
       "unitCol": 0,
       "columns": [
         "Unidade",
@@ -4026,586 +4026,586 @@ const SALES_TABLES = {
           "80,10 m²",
           "116 (dupla)",
           "Disponível",
-          "R$ 180.388,75",
-          "R$ 6.442,46",
-          "R$ 25.769,83",
-          "R$ 901.944,20",
-          "R$ 793.710,90"
+          "R$ 181.091,90",
+          "R$ 6.467,58",
+          "R$ 25.870,31",
+          "R$ 905.460,79",
+          "R$ 796.805,50"
         ],
         [
           "L1002",
           "80,06 m²",
           "118 (dupla)",
           "Disponível",
-          "R$ 179.994,02",
-          "R$ 6.428,35",
-          "R$ 25.713,41",
-          "R$ 899.969,29",
-          "R$ 791.972,98"
-        ],
-        [
-          "L1003",
-          "79,27 m²",
-          "119 (dupla)",
-          "Disponível",
-          "R$ 178.748,93",
-          "R$ 6.383,91",
-          "R$ 25.535,62",
-          "R$ 893.746,71",
-          "R$ 786.497,10"
+          "R$ 180.695,28",
+          "R$ 6.453,42",
+          "R$ 25.813,66",
+          "R$ 903.478,18",
+          "R$ 795.060,80"
         ],
         [
           "L1004",
           "86,57 m²",
           "120 (dupla)",
           "Disponível",
-          "R$ 192.827,43",
-          "R$ 6.886,69",
-          "R$ 27.546,76",
-          "R$ 964.136,71",
-          "R$ 848.440,30"
+          "R$ 193.579,23",
+          "R$ 6.913,54",
+          "R$ 27.654,17",
+          "R$ 967.895,78",
+          "R$ 851.748,29"
         ],
         [
           "L1101",
           "80,10 m²",
           "164 (dupla)",
           "Disponível",
-          "R$ 181.939,89",
-          "R$ 6.497,86",
-          "R$ 25.991,43",
-          "R$ 909.700,14",
-          "R$ 800.536,12"
+          "R$ 182.649,62",
+          "R$ 6.523,19",
+          "R$ 26.092,77",
+          "R$ 913.246,97",
+          "R$ 803.657,33"
         ],
         [
           "L1102",
           "80,06 m²",
           "165 (dupla)",
           "Disponível",
-          "R$ 181.541,48",
-          "R$ 6.483,61",
-          "R$ 25.934,45",
-          "R$ 907.705,87",
-          "R$ 798.781,17"
+          "R$ 182.249,17",
+          "R$ 6.508,89",
+          "R$ 26.035,57",
+          "R$ 911.244,92",
+          "R$ 801.895,53"
         ],
         [
           "L1104",
           "86,57 m²",
           "167 (dupla)",
           "Disponível",
-          "R$ 194.500,13",
-          "R$ 6.946,45",
-          "R$ 27.785,78",
-          "R$ 972.502,39",
-          "R$ 855.802,10"
+          "R$ 195.258,72",
+          "R$ 6.973,53",
+          "R$ 27.894,12",
+          "R$ 976.294,08",
+          "R$ 859.138,79"
         ],
         [
           "L1301",
           "80,10 m²",
           "243 (dupla)",
           "Disponível",
-          "R$ 185.042,17",
-          "R$ 6.608,66",
-          "R$ 26.434,63",
-          "R$ 925.212,02",
-          "R$ 814.186,58"
+          "R$ 185.764,15",
+          "R$ 6.634,42",
+          "R$ 26.537,70",
+          "R$ 928.819,33",
+          "R$ 817.361,01"
         ],
         [
           "L1302",
           "80,06 m²",
           "244 (dupla)",
           "Disponível",
-          "R$ 184.635,50",
-          "R$ 6.594,14",
-          "R$ 26.376,54",
-          "R$ 923.179,04",
-          "R$ 812.397,56"
+          "R$ 185.355,36",
+          "R$ 6.619,85",
+          "R$ 26.479,38",
+          "R$ 926.778,42",
+          "R$ 815.565,01"
         ],
         [
           "L1303",
           "79,27 m²",
           "245 (dupla)",
           "Disponível",
-          "R$ 183.354,80",
-          "R$ 6.548,38",
-          "R$ 26.193,53",
-          "R$ 916.773,43",
-          "R$ 806.760,62"
+          "R$ 184.069,85",
+          "R$ 6.573,91",
+          "R$ 26.295,65",
+          "R$ 920.347,84",
+          "R$ 809.906,10"
         ],
         [
           "L1304",
           "86,57 m²",
           "246 (dupla)",
           "Disponível",
-          "R$ 197.846,34",
-          "R$ 7.065,96",
-          "R$ 28.263,82",
-          "R$ 989.233,72",
-          "R$ 870.525,67"
+          "R$ 198.618,50",
+          "R$ 7.093,50",
+          "R$ 28.374,02",
+          "R$ 993.090,64",
+          "R$ 873.919,76"
         ],
         [
           "L1501",
           "80,10 m²",
           "295 (dupla)",
           "Disponível",
-          "R$ 188.144,45",
-          "R$ 6.719,46",
-          "R$ 26.877,83",
-          "R$ 940.723,90",
-          "R$ 827.837,03"
+          "R$ 188.878,75",
+          "R$ 6.745,65",
+          "R$ 26.982,62",
+          "R$ 944.391,69",
+          "R$ 831.064,69"
         ],
         [
           "L1502",
           "80,06 m²",
           "368 (dupla)",
           "Disponível",
-          "R$ 187.730,33",
-          "R$ 6.704,66",
-          "R$ 26.818,63",
-          "R$ 938.652,18",
-          "R$ 826.013,92"
+          "R$ 188.462,29",
+          "R$ 6.730,80",
+          "R$ 26.923,20",
+          "R$ 942.311,89",
+          "R$ 829.234,46"
         ],
         [
           "L1503",
           "79,27 m²",
           "369 (dupla)",
           "Disponível",
-          "R$ 186.415,09",
-          "R$ 6.657,67",
-          "R$ 26.630,69",
-          "R$ 932.074,20",
-          "R$ 820.225,30"
+          "R$ 187.141,70",
+          "R$ 6.683,63",
+          "R$ 26.734,52",
+          "R$ 935.708,26",
+          "R$ 823.423,27"
         ],
         [
           "L1504",
           "86,57 m²",
           "370 (dupla)",
           "Disponível",
-          "R$ 201.193,41",
-          "R$ 7.185,46",
-          "R$ 28.741,86",
-          "R$ 1.005.965,07",
-          "R$ 885.249,26"
+          "R$ 201.977,47",
+          "R$ 7.213,48",
+          "R$ 28.853,92",
+          "R$ 1.009.887,23",
+          "R$ 888.700,76"
         ],
         [
           "L1701",
           "80,10 m²",
           "371 (dupla)",
           "Disponível",
-          "R$ 191.246,80",
-          "R$ 6.830,26",
-          "R$ 27.321,02",
-          "R$ 956.235,78",
-          "R$ 841.487,49"
+          "R$ 191.992,51",
+          "R$ 6.856,89",
+          "R$ 27.427,54",
+          "R$ 959.964,05",
+          "R$ 844.768,36"
         ],
         [
           "L1702",
           "80,06 m²",
           "121 (dupla)",
           "Disponível",
-          "R$ 190.825,19",
-          "R$ 6.815,18",
-          "R$ 27.260,72",
-          "R$ 954.125,35",
-          "R$ 839.630,31"
+          "R$ 191.569,32",
+          "R$ 6.841,75",
+          "R$ 27.367,01",
+          "R$ 957.845,39",
+          "R$ 842.903,94"
         ],
         [
           "L1703",
           "79,27 m²",
           "233 SE, 234 (2 simples)",
           "Disponível",
-          "R$ 189.495,43",
-          "R$ 6.767,68",
-          "R$ 27.070,74",
-          "R$ 947.475,73",
-          "R$ 833.778,64"
+          "R$ 190.234,00",
+          "R$ 6.794,07",
+          "R$ 27.176,28",
+          "R$ 951.169,84",
+          "R$ 837.029,46"
         ],
         [
           "L1704",
           "86,57 m²",
-          "110 SE, 109 (2 simples)",
+          "119 (dupla)",
           "Disponível",
-          "R$ 204.539,63",
-          "R$ 7.304,97",
-          "R$ 29.219,90",
-          "R$ 1.022.696,41",
-          "R$ 899.972,84"
+          "R$ 205.336,42",
+          "R$ 7.333,46",
+          "R$ 29.333,82",
+          "R$ 1.026.683,80",
+          "R$ 903.481,74"
         ],
         [
           "L1801",
           "80,10 m²",
           "132 SE, 131 (2 simples)",
           "Disponível",
-          "R$ 192.776,37",
-          "R$ 6.884,88",
-          "R$ 27.539,51",
-          "R$ 963.882,86",
-          "R$ 848.216,92"
+          "R$ 193.528,30",
+          "R$ 6.911,72",
+          "R$ 27.646,88",
+          "R$ 967.640,94",
+          "R$ 851.524,03"
         ],
         [
           "L1802",
           "80,06 m²",
           "134 SE, 135 (2 simples)",
           "Disponível",
-          "R$ 192.355,75",
-          "R$ 6.869,83",
-          "R$ 27.479,34",
-          "R$ 961.776,85",
-          "R$ 846.363,63"
+          "R$ 193.105,28",
+          "R$ 6.896,62",
+          "R$ 27.586,48",
+          "R$ 965.526,72",
+          "R$ 849.663,51"
         ],
         [
           "L1803",
           "79,27 m²",
           "136 SE, 137 (2 simples)",
           "Disponível",
-          "R$ 191.027,97",
-          "R$ 6.822,44",
-          "R$ 27.289,75",
-          "R$ 955.141,18",
-          "R$ 840.524,24"
+          "R$ 191.772,77",
+          "R$ 6.849,04",
+          "R$ 27.396,15",
+          "R$ 958.865,18",
+          "R$ 843.801,36"
         ],
         [
           "L1804",
           "86,57 m²",
           "138 SE, 139 (2 simples)",
           "Disponível",
-          "R$ 206.040,82",
-          "R$ 7.358,60",
-          "R$ 29.434,40",
-          "R$ 1.030.204,02",
-          "R$ 906.579,54"
+          "R$ 206.844,20",
+          "R$ 7.387,29",
+          "R$ 29.549,16",
+          "R$ 1.034.220,68",
+          "R$ 910.114,20"
+        ],
+        [
+          "L1805",
+          "86,57 m²",
+          "092 SE, 093 (2 simples)",
+          "Disponível",
+          "R$ 207.210,21",
+          "R$ 7.400,35",
+          "R$ 29.601,41",
+          "R$ 1.036.049,48",
+          "R$ 911.723,54"
         ],
         [
           "L1901",
           "86,80 m²",
           "142, 143 SE (2 simples)",
           "Disponível",
-          "R$ 207.345,47",
-          "R$ 7.405,20",
-          "R$ 29.620,80",
-          "R$ 1.036.727,87",
-          "R$ 912.320,53"
+          "R$ 208.154,13",
+          "R$ 7.434,07",
+          "R$ 29.736,28",
+          "R$ 1.040.769,97",
+          "R$ 915.877,57"
         ],
         [
           "L1902",
           "80,06 m²",
           "144, 145 SE (2 simples)",
           "Disponível",
-          "R$ 192.775,42",
-          "R$ 6.884,82",
-          "R$ 27.539,30",
-          "R$ 963.875,40",
-          "R$ 848.210,35"
+          "R$ 193.526,48",
+          "R$ 6.911,67",
+          "R$ 27.646,67",
+          "R$ 967.633,45",
+          "R$ 851.517,44"
         ],
         [
           "L1903",
           "79,27 m²",
           "146, 147 SE (2 simples)",
           "Disponível",
-          "R$ 191.444,54",
-          "R$ 6.837,31",
-          "R$ 27.349,23",
-          "R$ 957.223,19",
-          "R$ 842.356,41"
+          "R$ 192.190,74",
+          "R$ 6.863,97",
+          "R$ 27.455,87",
+          "R$ 960.955,31",
+          "R$ 845.640,67"
         ],
         [
           "L1904",
           "86,57 m²",
           "149 SE, 150 (2 simples)",
           "Disponível",
-          "R$ 206.494,54",
-          "R$ 7.374,81",
-          "R$ 29.499,23",
-          "R$ 1.032.473,19",
-          "R$ 908.576,41"
+          "R$ 207.299,91",
+          "R$ 7.403,56",
+          "R$ 29.614,25",
+          "R$ 1.036.498,70",
+          "R$ 912.118,86"
         ],
         [
           "L2201",
           "80,10 m²",
           "196 SE, 197 (2 simples)",
           "Disponível",
-          "R$ 194.459,31",
-          "R$ 6.944,99",
-          "R$ 27.779,94",
-          "R$ 972.298,05",
-          "R$ 855.622,28"
+          "R$ 195.218,08",
+          "R$ 6.972,06",
+          "R$ 27.888,26",
+          "R$ 976.088,94",
+          "R$ 858.958,27"
         ],
         [
           "L2202",
           "80,06 m²",
           "198, 199 SE (2 simples)",
           "Disponível",
-          "R$ 194.034,49",
-          "R$ 6.929,79",
-          "R$ 27.719,17",
-          "R$ 970.171,04",
-          "R$ 853.750,52"
+          "R$ 194.790,85",
+          "R$ 6.956,81",
+          "R$ 27.827,25",
+          "R$ 973.953,64",
+          "R$ 857.079,20"
         ],
         [
           "L2203",
           "79,27 m²",
           "200 SE, 201 (2 simples)",
           "Disponível",
-          "R$ 192.694,08",
-          "R$ 6.881,92",
-          "R$ 27.527,69",
-          "R$ 963.469,19",
-          "R$ 847.852,89"
+          "R$ 193.445,52",
+          "R$ 6.908,75",
+          "R$ 27.635,02",
+          "R$ 967.225,66",
+          "R$ 851.158,58"
         ],
         [
           "L2204",
           "86,57 m²",
           "151 SE, 152 (2 simples)",
           "Disponível",
-          "R$ 207.856,47",
-          "R$ 7.423,43",
-          "R$ 29.693,74",
-          "R$ 1.039.280,77",
-          "R$ 914.567,08"
+          "R$ 208.666,33",
+          "R$ 7.452,38",
+          "R$ 29.809,51",
+          "R$ 1.043.332,82",
+          "R$ 918.132,88"
         ],
         [
           "L2301",
           "86,80 m²",
           "206, 207 (2 simples)",
           "Disponível",
-          "R$ 209.169,03",
-          "R$ 7.470,34",
-          "R$ 29.881,34",
-          "R$ 1.045.846,97",
-          "R$ 920.345,33"
+          "R$ 209.985,03",
+          "R$ 7.499,46",
+          "R$ 29.997,85",
+          "R$ 1.049.924,62",
+          "R$ 923.933,67"
         ],
         [
           "L2302",
           "80,06 m²",
           "208 SE, 209 (2 simples)",
           "Disponível",
-          "R$ 194.454,15",
-          "R$ 6.944,78",
-          "R$ 27.779,13",
-          "R$ 972.269,58",
-          "R$ 855.597,23"
+          "R$ 195.212,04",
+          "R$ 6.971,86",
+          "R$ 27.887,44",
+          "R$ 976.060,36",
+          "R$ 858.933,12"
         ],
         [
           "L2303",
           "79,27 m²",
           "210, 211 SE (2 simples)",
           "Disponível",
-          "R$ 193.110,57",
-          "R$ 6.896,79",
-          "R$ 27.587,18",
-          "R$ 965.551,19",
-          "R$ 849.685,05"
+          "R$ 193.863,48",
+          "R$ 6.923,68",
+          "R$ 27.694,74",
+          "R$ 969.315,78",
+          "R$ 852.997,89"
         ],
         [
           "L2304",
           "86,57 m²",
           "212, 213 SE (2 simples)",
           "Disponível",
-          "R$ 208.310,20",
-          "R$ 7.439,64",
-          "R$ 29.758,57",
-          "R$ 1.041.549,95",
-          "R$ 916.563,96"
+          "R$ 209.122,05",
+          "R$ 7.468,65",
+          "R$ 29.874,60",
+          "R$ 1.045.610,85",
+          "R$ 920.137,55"
         ],
         [
           "L2305",
           "86,57 m²",
           "214 SE, 215 (2 simples)",
           "Disponível",
-          "R$ 208.678,61",
-          "R$ 7.452,82",
-          "R$ 29.811,27",
-          "R$ 1.043.394,38",
-          "R$ 918.187,05"
+          "R$ 209.492,89",
+          "R$ 7.481,87",
+          "R$ 29.927,50",
+          "R$ 1.047.462,47",
+          "R$ 921.766,97"
         ],
         [
           "L2601",
           "80,10 m²",
           "315 SE, 316 (2 simples)",
           "Disponível",
-          "R$ 196.143,03",
-          "R$ 7.005,09",
-          "R$ 28.020,38",
-          "R$ 980.713,25",
-          "R$ 863.027,66"
+          "R$ 196.907,10",
+          "R$ 7.032,41",
+          "R$ 28.129,63",
+          "R$ 984.536,95",
+          "R$ 866.392,52"
         ],
         [
           "L2602",
           "80,06 m²",
           "265, 266 SE (2 simples)",
           "Disponível",
-          "R$ 195.713,15",
-          "R$ 6.989,75",
-          "R$ 27.959,01",
-          "R$ 978.565,22",
-          "R$ 861.137,39"
+          "R$ 196.476,41",
+          "R$ 7.017,00",
+          "R$ 28.068,02",
+          "R$ 982.380,55",
+          "R$ 864.494,88"
         ],
         [
           "L2603",
           "79,27 m²",
           "267, 268 SE (2 simples)",
           "Disponível",
-          "R$ 194.359,33",
-          "R$ 6.941,41",
-          "R$ 27.765,63",
-          "R$ 971.797,18",
-          "R$ 855.181,52"
+          "R$ 195.117,41",
+          "R$ 6.968,47",
+          "R$ 27.873,89",
+          "R$ 975.586,12",
+          "R$ 858.515,79"
         ],
         [
           "L2604",
           "86,57 m²",
           "269, 270 SE (2 simples)",
           "Disponível",
-          "R$ 209.671,35",
-          "R$ 7.488,27",
-          "R$ 29.953,07",
-          "R$ 1.048.357,52",
-          "R$ 922.554,62"
+          "R$ 210.489,30",
+          "R$ 7.517,46",
+          "R$ 30.069,86",
+          "R$ 1.052.444,96",
+          "R$ 926.151,56"
         ],
         [
           "L2701",
           "86,80 m²",
           "273, 274 SE (2 simples)",
           "Disponível",
-          "R$ 210.993,35",
-          "R$ 7.535,47",
-          "R$ 30.141,89",
-          "R$ 1.054.966,06",
-          "R$ 928.370,13"
+          "R$ 211.816,00",
+          "R$ 7.564,85",
+          "R$ 30.259,41",
+          "R$ 1.059.079,27",
+          "R$ 931.989,76"
         ],
         [
           "L2702",
           "80,06 m²",
           "275 SE, 276 (2 simples)",
           "Disponível",
-          "R$ 196.132,83",
-          "R$ 7.004,74",
-          "R$ 28.018,97",
-          "R$ 980.663,78",
-          "R$ 862.984,13"
+          "R$ 196.897,62",
+          "R$ 7.032,05",
+          "R$ 28.128,21",
+          "R$ 984.487,29",
+          "R$ 866.348,82"
         ],
         [
           "L2703",
           "79,27 m²",
           "277 SE, 278 (2 simples)",
           "Disponível",
-          "R$ 194.775,82",
-          "R$ 6.956,28",
-          "R$ 27.825,12",
-          "R$ 973.879,18",
-          "R$ 857.013,68"
+          "R$ 195.535,37",
+          "R$ 6.983,40",
+          "R$ 27.933,61",
+          "R$ 977.676,24",
+          "R$ 860.355,09"
         ],
         [
           "L2704",
           "86,57 m²",
           "279, 280 SE (2 simples)",
           "Disponível",
-          "R$ 210.125,01",
-          "R$ 7.504,48",
-          "R$ 30.017,91",
-          "R$ 1.050.626,70",
-          "R$ 924.551,50"
+          "R$ 210.944,25",
+          "R$ 7.533,74",
+          "R$ 30.134,94",
+          "R$ 1.054.722,99",
+          "R$ 928.156,23"
         ],
         [
           "L3001",
           "80,10 m²",
           "319 SE, 320 (2 simples)",
           "Disponível",
-          "R$ 197.825,97",
-          "R$ 7.065,20",
-          "R$ 28.260,81",
-          "R$ 989.128,44",
-          "R$ 870.433,03"
+          "R$ 198.596,95",
+          "R$ 7.092,75",
+          "R$ 28.371,00",
+          "R$ 992.984,95",
+          "R$ 873.826,76"
         ],
         [
           "L3002",
           "79,81 m²",
           "321, 322 SE (2 simples)",
           "Disponível",
-          "R$ 196.850,51",
-          "R$ 7.030,38",
-          "R$ 28.121,51",
-          "R$ 984.253,00",
-          "R$ 866.142,64"
+          "R$ 197.618,02",
+          "R$ 7.057,79",
+          "R$ 28.231,16",
+          "R$ 988.090,50",
+          "R$ 869.519,64"
         ],
         [
           "L3003",
           "79,02 m²",
           "323 SE, 324 (2 simples)",
           "Disponível",
-          "R$ 195.482,98",
-          "R$ 6.981,52",
-          "R$ 27.926,10",
-          "R$ 977.413,36",
-          "R$ 860.123,76"
+          "R$ 196.245,18",
+          "R$ 7.008,74",
+          "R$ 28.034,98",
+          "R$ 981.224,20",
+          "R$ 863.477,30"
         ],
         [
           "L3101",
           "80,10 m²",
           "332, 333 SE (2 simples)",
           "Disponível",
-          "R$ 198.246,49",
-          "R$ 7.080,23",
-          "R$ 28.320,92",
-          "R$ 991.232,25",
-          "R$ 872.284,38"
+          "R$ 199.019,02",
+          "R$ 7.107,84",
+          "R$ 28.431,34",
+          "R$ 995.096,96",
+          "R$ 875.685,32"
         ],
         [
           "L3102",
           "79,81 m²",
           "334 SE, 335 (2 simples)",
           "Disponível",
-          "R$ 197.269,09",
-          "R$ 7.045,32",
-          "R$ 28.181,29",
-          "R$ 986.345,00",
-          "R$ 867.983,60"
+          "R$ 198.038,18",
+          "R$ 7.072,79",
+          "R$ 28.291,16",
+          "R$ 990.190,66",
+          "R$ 871.367,78"
         ],
         [
           "L3103",
           "79,02 m²",
           "336, 337 SE (2 simples)",
           "Disponível",
-          "R$ 195.897,66",
-          "R$ 6.996,35",
-          "R$ 27.985,39",
-          "R$ 979.488,79",
-          "R$ 861.950,14"
+          "R$ 196.661,23",
+          "R$ 7.023,63",
+          "R$ 28.094,51",
+          "R$ 983.307,72",
+          "R$ 865.310,79"
         ],
         [
           "L3201",
           "86,80 m²",
           "340, 341 SE (2 simples)",
-          "Disponível",
-          "R$ 213.273,17",
-          "R$ 7.616,89",
-          "R$ 30.467,57",
-          "R$ 1.066.364,92",
-          "R$ 938.401,13"
+          "Reservada",
+          "R$ 214.104,49",
+          "R$ 7.646,59",
+          "R$ 30.586,36",
+          "R$ 1.070.522,57",
+          "R$ 942.059,86"
         ],
         [
           "L3202",
           "79,81 m²",
           "342, 343 SE (2 simples)",
           "Disponível",
-          "R$ 197.687,00",
-          "R$ 7.060,27",
-          "R$ 28.241,06",
-          "R$ 988.437,10",
-          "R$ 869.824,65"
+          "R$ 198.458,37",
+          "R$ 7.087,79",
+          "R$ 28.351,17",
+          "R$ 992.290,92",
+          "R$ 873.216,01"
         ],
         [
           "L3203",
           "79,02 m²",
           "344 SE, 345 (2 simples)",
           "Disponível",
-          "R$ 196.313,12",
-          "R$ 7.011,17",
-          "R$ 28.044,69",
-          "R$ 981.564,23",
-          "R$ 863.776,52"
+          "R$ 197.078,13",
+          "R$ 7.038,51",
+          "R$ 28.154,04",
+          "R$ 985.391,25",
+          "R$ 867.144,30"
         ]
       ],
-      "note": "Tabela de novembro/2026 das unidades de 2 dormitórios — as \"livings\", com L no código. ATENÇÃO: são preços referenciais exclusivos para lista de espera; o empreendimento ainda não está disponível para comercialização. 53 unidades, todas disponíveis, as mesmas de outubro. Em novembro todos os valores subiram exatamente 0,3465% — a variação do CUB de outubro para novembro (R$ 3.171,96 → R$ 3.182,95) —, sem nenhuma unidade reprecificada; o à vista acompanha (12% sobre o total novo). Quatro unidades trocaram de vaga: L1704 (110 e 111 → 110 e 109), L1904 (148 e 149 → 149 e 150), L2204 (150 e 151 → 151 e 152) e L2601 (263 e 264 → 315 e 316). A tabela de novembro marca com \"SE\" uma das duas vagas simples de quase todas as unidades; a marca ficou como veio. A entrega prevista passou de abril/2031 para junho/2031. Condição: ato + 84 parcelas mensais + 7 reforços anuais (20% / 60% / 20%) — ato em 30/11/2026, primeira parcela em 14/12/2026, primeiro reforço em 14/11/2027; ato + 84 × parcela + 7 × reforço devolve o valor total ao centavo nas 53 linhas. À vista: 12% de desconto sobre o valor total. Na situação de 22/10/2026, sem nenhuma mudança de preço nas que já estavam: voltaram L2301, L2302, L2303, L2304 e L2305, que tinham saído em 02/10, pelo valor da tabela zero com o CUB de outubro; e entraram L3001, L3002 e L3003, do 30º andar, que não estavam na tabela zero — mesmas áreas das L3101 a L3103, uns R$ 2 mil abaixo delas, e as três fecham a identidade ato + 84 parcelas + 7 reforços ao centavo. Na situação de 19/10/2026, sem nenhuma mudança de preço: saíram L1105, L1305 e L1905 (que estava reservada); voltou a L1703, pelo valor da tabela zero com o CUB de outubro, agora com as vagas 233 e 234 (na tabela zero eram 095 e 096); a L2704 voltou a ficar disponível; e a L2204 trocou as vagas 202 e 203 pelas 150 e 151. Em 02/10/2026 todos os valores subiram exatamente 0,4141% sobre a tabela zero — a variação do CUB de setembro para outubro (R$ 3.158,88 → R$ 3.171,96) —, sem nenhuma unidade reprecificada; o à vista acompanha (12% sobre o total novo). Na mesma atualização saíram L2301, L2302, L2303, L2304, L2305 e L3404 (que estava reservada); voltaram L1003 e L1105, que tinham saído em 24/09; e L1905 e L2704 passaram a reservadas. A coluna de vagas vem do \"espaço complementar\" da tabela original, onde um número seguido de \"d\" é vaga dupla e dois números são duas vagas simples: 17 unidades têm dupla e 36 têm duas simples. A leitura da tabela zero foi conferida linha a linha pela identidade da Novo Rumo: ato + 84 × parcela + 7 × reforço devolve o valor total ao centavo nas 59 linhas, e parcela e reforço batem exatamente com 60% ÷ 84 e 20% ÷ 7 — 177 conferências, nenhuma divergência. A tabela traz só alguns andares (10, 11, 13, 15, 17, 18, 19, 22, 23, 26, 27, 31, 32 e 34) e, dentro deles, nem todas as posições; as demais devem estar nas tabelas dos studios e dos loft duplex, ou ainda não foram liberadas — confirmar com a Novo Rumo. Studios e loft duplex entram em tabela separada, ainda não recebida.",
+      "note": "Tabela de dezembro/2026 das unidades de 2 dormitórios — as \"livings\", com L no código. ATENÇÃO: são preços referenciais exclusivos para lista de espera; o empreendimento ainda não está disponível para comercialização. 53 unidades, 52 disponíveis e 1 reservada (L3201). Em dezembro todos os valores subiram exatamente 0,3899% — a variação do CUB de novembro para dezembro (R$ 3.182,95 → R$ 3.195,36), a mesma das tabelas da Castelo —, sem nenhuma unidade reprecificada; o à vista acompanha (12% sobre o total novo). Saiu a L1003 e entrou a L1805 (86,57 m², vagas 092 SE e 093); a L3201 passou a reservada; e a L1704 trocou as vagas 110 SE e 109 pela 119, dupla, que era da L1003. Em novembro todos os valores subiram exatamente 0,3465% — a variação do CUB de outubro para novembro (R$ 3.171,96 → R$ 3.182,95) —, sem nenhuma unidade reprecificada; o à vista acompanha (12% sobre o total novo). Quatro unidades trocaram de vaga: L1704 (110 e 111 → 110 e 109), L1904 (148 e 149 → 149 e 150), L2204 (150 e 151 → 151 e 152) e L2601 (263 e 264 → 315 e 316). A tabela de novembro marca com \"SE\" uma das duas vagas simples de quase todas as unidades; a marca ficou como veio. A entrega prevista passou de abril/2031 para junho/2031. Condição: ato + 84 parcelas mensais + 7 reforços anuais (20% / 60% / 20%) — ato em 18/12/2026, primeira parcela em 14/01/2027, primeiro reforço em 14/12/2027; ato + 84 × parcela + 7 × reforço devolve o valor total ao centavo nas 53 linhas. À vista: 12% de desconto sobre o valor total. Na situação de 22/10/2026, sem nenhuma mudança de preço nas que já estavam: voltaram L2301, L2302, L2303, L2304 e L2305, que tinham saído em 02/10, pelo valor da tabela zero com o CUB de outubro; e entraram L3001, L3002 e L3003, do 30º andar, que não estavam na tabela zero — mesmas áreas das L3101 a L3103, uns R$ 2 mil abaixo delas, e as três fecham a identidade ato + 84 parcelas + 7 reforços ao centavo. Na situação de 19/10/2026, sem nenhuma mudança de preço: saíram L1105, L1305 e L1905 (que estava reservada); voltou a L1703, pelo valor da tabela zero com o CUB de outubro, agora com as vagas 233 e 234 (na tabela zero eram 095 e 096); a L2704 voltou a ficar disponível; e a L2204 trocou as vagas 202 e 203 pelas 150 e 151. Em 02/10/2026 todos os valores subiram exatamente 0,4141% sobre a tabela zero — a variação do CUB de setembro para outubro (R$ 3.158,88 → R$ 3.171,96) —, sem nenhuma unidade reprecificada; o à vista acompanha (12% sobre o total novo). Na mesma atualização saíram L2301, L2302, L2303, L2304, L2305 e L3404 (que estava reservada); voltaram L1003 e L1105, que tinham saído em 24/09; e L1905 e L2704 passaram a reservadas. A coluna de vagas vem do \"espaço complementar\" da tabela original, onde um número seguido de \"d\" é vaga dupla e dois números são duas vagas simples: 17 unidades têm dupla e 36 têm duas simples. A leitura da tabela zero foi conferida linha a linha pela identidade da Novo Rumo: ato + 84 × parcela + 7 × reforço devolve o valor total ao centavo nas 59 linhas, e parcela e reforço batem exatamente com 60% ÷ 84 e 20% ÷ 7 — 177 conferências, nenhuma divergência. A tabela traz só alguns andares (10, 11, 13, 15, 17, 18, 19, 22, 23, 26, 27, 31, 32 e 34) e, dentro deles, nem todas as posições; as demais devem estar nas tabelas dos studios e dos loft duplex, ou ainda não foram liberadas — confirmar com a Novo Rumo. Studios e loft duplex entram em tabela separada, ainda não recebida.",
       "summary": {
         "bits": [
           {
@@ -4648,7 +4648,7 @@ const SALES_TABLES = {
    "Vista 43 - Studios e Loft Duplex": {
       "folderId": "1jnMvo3u_Frs-RJ2u12mvAzOQKga-SsYK",
       "source": "Tabela de vendas (Novo Rumo)",
-      "ref": "Tabela 09-26 · reajuste do CUB de novembro/2026 (+0,35%)",
+      "ref": "Tabela zero dez/2026 · reajuste do CUB de dezembro/2026 (+0,39%)",
       "unitCol": 0,
       "columns": [
         "Unidade",
@@ -4664,52 +4664,64 @@ const SALES_TABLES = {
       ],
       "rows": [
         [
-          "S1104",
-          "Studio",
-          "26,85 m²",
-          "—",
-          "Reservada",
-          "R$ 58.800,85",
-          "R$ 2.940,06",
-          "R$ 11.760,22",
-          "R$ 294.005,55",
-          "R$ 258.724,88"
-        ],
-        [
           "S1205",
           "Studio",
           "26,85 m²",
           "031",
           "Reservada",
-          "R$ 70.684,83",
-          "R$ 3.534,26",
-          "R$ 14.137,02",
-          "R$ 353.425,53",
-          "R$ 311.014,47"
+          "R$ 70.961,00",
+          "R$ 3.548,03",
+          "R$ 14.192,14",
+          "R$ 354.803,50",
+          "R$ 312.227,08"
+        ],
+        [
+          "S1301",
+          "Studio",
+          "26,85 m²",
+          "038",
+          "Disponível",
+          "R$ 71.645,88",
+          "R$ 3.582,29",
+          "R$ 14.329,16",
+          "R$ 358.229,08",
+          "R$ 315.241,59"
         ],
         [
           "S1311",
           "Studio",
           "40,26 m²",
           "054",
-          "Disponível",
-          "R$ 89.587,83",
-          "R$ 4.479,40",
-          "R$ 17.917,59",
-          "R$ 447.939,78",
-          "R$ 394.187,01"
+          "Reservada",
+          "R$ 89.937,40",
+          "R$ 4.496,86",
+          "R$ 17.987,45",
+          "R$ 449.686,25",
+          "R$ 395.723,90"
         ],
         [
           "S1704",
           "Studio",
           "26,85 m²",
           "111",
-          "Reservada",
-          "R$ 73.971,75",
-          "R$ 3.698,57",
-          "R$ 14.794,30",
-          "R$ 369.857,45",
-          "R$ 325.474,56"
+          "Disponível",
+          "R$ 74.260,19",
+          "R$ 3.712,99",
+          "R$ 14.851,98",
+          "R$ 371.299,49",
+          "R$ 326.743,55"
+        ],
+        [
+          "S1708",
+          "Studio",
+          "26,85 m²",
+          "099",
+          "Disponível",
+          "R$ 74.260,19",
+          "R$ 3.712,99",
+          "R$ 14.851,98",
+          "R$ 371.299,49",
+          "R$ 326.743,55"
         ],
         [
           "S1802",
@@ -4717,11 +4729,11 @@ const SALES_TABLES = {
           "48,83 m²",
           "124",
           "Disponível",
-          "R$ 105.462,39",
-          "R$ 5.273,11",
-          "R$ 21.092,45",
-          "R$ 527.311,24",
-          "R$ 464.033,89"
+          "R$ 105.873,52",
+          "R$ 5.293,67",
+          "R$ 21.174,69",
+          "R$ 529.367,17",
+          "R$ 465.843,11"
         ],
         [
           "S1804",
@@ -4729,11 +4741,11 @@ const SALES_TABLES = {
           "46,84 m²",
           "126",
           "Disponível",
-          "R$ 101.615,91",
-          "R$ 5.080,80",
-          "R$ 20.323,20",
-          "R$ 508.079,91",
-          "R$ 447.110,32"
+          "R$ 102.012,11",
+          "R$ 5.100,61",
+          "R$ 20.402,43",
+          "R$ 510.060,86",
+          "R$ 448.853,56"
         ],
         [
           "S1806",
@@ -4741,11 +4753,11 @@ const SALES_TABLES = {
           "46,84 m²",
           "128",
           "Disponível",
-          "R$ 101.615,91",
-          "R$ 5.080,80",
-          "R$ 20.323,20",
-          "R$ 508.079,91",
-          "R$ 447.110,32"
+          "R$ 102.012,11",
+          "R$ 5.100,61",
+          "R$ 20.402,43",
+          "R$ 510.060,86",
+          "R$ 448.853,56"
         ],
         [
           "S1808",
@@ -4753,11 +4765,11 @@ const SALES_TABLES = {
           "109,65 m²",
           "130",
           "Disponível",
-          "R$ 148.666,65",
-          "R$ 7.433,33",
-          "R$ 29.733,32",
-          "R$ 743.333,05",
-          "R$ 654.133,08"
+          "R$ 149.246,38",
+          "R$ 7.462,31",
+          "R$ 29.849,25",
+          "R$ 746.231,23",
+          "R$ 656.683,48"
         ],
         [
           "S1809",
@@ -4765,11 +4777,11 @@ const SALES_TABLES = {
           "109,65 m²",
           "133",
           "Disponível",
-          "R$ 149.984,78",
-          "R$ 7.499,23",
-          "R$ 29.996,93",
-          "R$ 749.923,23",
-          "R$ 659.932,44"
+          "R$ 150.569,50",
+          "R$ 7.528,47",
+          "R$ 30.113,88",
+          "R$ 752.847,10",
+          "R$ 662.505,45"
         ],
         [
           "S2201",
@@ -4777,11 +4789,11 @@ const SALES_TABLES = {
           "50,64 m²",
           "163",
           "Disponível",
-          "R$ 111.980,35",
-          "R$ 5.599,00",
-          "R$ 22.396,02",
-          "R$ 559.900,45",
-          "R$ 492.712,40"
+          "R$ 112.416,95",
+          "R$ 5.620,83",
+          "R$ 22.483,34",
+          "R$ 562.083,45",
+          "R$ 494.633,44"
         ],
         [
           "S2202",
@@ -4789,11 +4801,11 @@ const SALES_TABLES = {
           "48,83 m²",
           "172",
           "Disponível",
-          "R$ 107.430,09",
-          "R$ 5.371,52",
-          "R$ 21.486,07",
-          "R$ 537.151,64",
-          "R$ 472.693,44"
+          "R$ 107.849,14",
+          "R$ 5.392,46",
+          "R$ 21.569,84",
+          "R$ 539.245,94",
+          "R$ 474.536,43"
         ],
         [
           "S2204",
@@ -4801,11 +4813,11 @@ const SALES_TABLES = {
           "46,84 m²",
           "190",
           "Disponível",
-          "R$ 103.504,04",
-          "R$ 5.175,19",
-          "R$ 20.700,77",
-          "R$ 517.519,29",
-          "R$ 455.416,98"
+          "R$ 103.907,45",
+          "R$ 5.195,37",
+          "R$ 20.781,48",
+          "R$ 519.537,05",
+          "R$ 457.192,60"
         ],
         [
           "S2206",
@@ -4813,11 +4825,23 @@ const SALES_TABLES = {
           "46,84 m²",
           "192",
           "Disponível",
-          "R$ 103.504,04",
-          "R$ 5.175,19",
-          "R$ 20.700,77",
-          "R$ 517.519,29",
-          "R$ 455.416,98"
+          "R$ 103.907,45",
+          "R$ 5.195,37",
+          "R$ 20.781,48",
+          "R$ 519.537,05",
+          "R$ 457.192,60"
+        ],
+        [
+          "S2208",
+          "Loft duplex",
+          "50,32 m²",
+          "194",
+          "Disponível",
+          "R$ 110.800,50",
+          "R$ 5.540,03",
+          "R$ 22.160,11",
+          "R$ 554.002,85",
+          "R$ 487.522,51"
         ],
         [
           "S2602",
@@ -4825,11 +4849,11 @@ const SALES_TABLES = {
           "48,83 m²",
           "255",
           "Disponível",
-          "R$ 109.398,45",
-          "R$ 5.469,92",
-          "R$ 21.879,68",
-          "R$ 546.992,05",
-          "R$ 481.353,00"
+          "R$ 109.824,77",
+          "R$ 5.491,25",
+          "R$ 21.964,99",
+          "R$ 549.124,72",
+          "R$ 483.229,75"
         ],
         [
           "S2603",
@@ -4837,11 +4861,11 @@ const SALES_TABLES = {
           "46,84 m²",
           "256",
           "Disponível",
-          "R$ 106.319,61",
-          "R$ 5.315,98",
-          "R$ 21.263,92",
-          "R$ 531.598,01",
-          "R$ 467.806,25"
+          "R$ 106.733,91",
+          "R$ 5.336,71",
+          "R$ 21.346,83",
+          "R$ 533.670,66",
+          "R$ 469.630,18"
         ],
         [
           "S2604",
@@ -4849,11 +4873,11 @@ const SALES_TABLES = {
           "46,84 m²",
           "257",
           "Disponível",
-          "R$ 105.391,51",
-          "R$ 5.269,59",
-          "R$ 21.078,35",
-          "R$ 526.958,66",
-          "R$ 463.723,62"
+          "R$ 105.802,77",
+          "R$ 5.290,13",
+          "R$ 21.160,53",
+          "R$ 529.013,22",
+          "R$ 465.531,63"
         ],
         [
           "S2606",
@@ -4861,11 +4885,11 @@ const SALES_TABLES = {
           "46,84 m²",
           "259",
           "Disponível",
-          "R$ 105.391,51",
-          "R$ 5.269,59",
-          "R$ 21.078,35",
-          "R$ 526.958,66",
-          "R$ 463.723,62"
+          "R$ 105.802,77",
+          "R$ 5.290,13",
+          "R$ 21.160,53",
+          "R$ 529.013,22",
+          "R$ 465.531,63"
         ],
         [
           "S2607",
@@ -4873,11 +4897,11 @@ const SALES_TABLES = {
           "46,84 m²",
           "260",
           "Disponível",
-          "R$ 106.319,61",
-          "R$ 5.315,98",
-          "R$ 21.263,92",
-          "R$ 531.598,01",
-          "R$ 467.806,25"
+          "R$ 106.733,91",
+          "R$ 5.336,71",
+          "R$ 21.346,83",
+          "R$ 533.670,66",
+          "R$ 469.630,18"
         ],
         [
           "S2608",
@@ -4885,11 +4909,11 @@ const SALES_TABLES = {
           "50,32 m²",
           "261",
           "Disponível",
-          "R$ 112.398,32",
-          "R$ 5.619,92",
-          "R$ 22.479,68",
-          "R$ 561.991,92",
-          "R$ 494.552,89"
+          "R$ 112.836,67",
+          "R$ 5.641,83",
+          "R$ 22.567,32",
+          "R$ 564.183,07",
+          "R$ 496.481,10"
         ],
         [
           "S3101",
@@ -4897,11 +4921,11 @@ const SALES_TABLES = {
           "50,64 m²",
           "327",
           "Disponível",
-          "R$ 116.613,87",
-          "R$ 5.830,69",
-          "R$ 23.322,76",
-          "R$ 583.069,07",
-          "R$ 513.100,78"
+          "R$ 117.068,70",
+          "R$ 5.853,42",
+          "R$ 23.413,70",
+          "R$ 585.342,40",
+          "R$ 515.101,31"
         ],
         [
           "S3102",
@@ -4909,11 +4933,11 @@ const SALES_TABLES = {
           "48,83 m²",
           "328",
           "Disponível",
-          "R$ 111.858,25",
-          "R$ 5.592,93",
-          "R$ 22.371,70",
-          "R$ 559.292,55",
-          "R$ 492.177,44"
+          "R$ 112.294,73",
+          "R$ 5.614,73",
+          "R$ 22.458,93",
+          "R$ 561.473,18",
+          "R$ 494.096,40"
         ],
         [
           "S3103",
@@ -4921,11 +4945,11 @@ const SALES_TABLES = {
           "46,84 m²",
           "329",
           "Disponível",
-          "R$ 108.700,50",
-          "R$ 5.435,04",
-          "R$ 21.740,14",
-          "R$ 543.503,60",
-          "R$ 478.283,17"
+          "R$ 109.124,32",
+          "R$ 5.456,23",
+          "R$ 21.824,91",
+          "R$ 545.622,67",
+          "R$ 480.147,95"
         ],
         [
           "S3104",
@@ -4933,14 +4957,14 @@ const SALES_TABLES = {
           "50,32 m²",
           "330",
           "Disponível",
-          "R$ 114.933,42",
-          "R$ 5.746,68",
-          "R$ 22.986,71",
-          "R$ 574.667,77",
-          "R$ 505.707,64"
+          "R$ 115.381,89",
+          "R$ 5.769,08",
+          "R$ 23.076,33",
+          "R$ 576.908,34",
+          "R$ 507.679,34"
         ]
       ],
-      "note": "Tabela de novembro/2026 dos studios e dos loft duplex — os dois na mesma tabela, com S no código. ATENÇÃO: são preços referenciais exclusivos para lista de espera; o empreendimento ainda não está disponível para comercialização. 23 unidades, 20 disponíveis e 3 reservadas (S1104, S1205 e S1704): 4 studios, 17 loft duplex e os dois loft duplex garden, S1808 e S1809. Em novembro todos os valores subiram exatamente 0,3465% — a variação do CUB de outubro para novembro (R$ 3.171,96 → R$ 3.182,95), a mesma das tabelas da Castelo, da Cetor e do Lisbon —, sem nenhuma unidade reprecificada; o à vista acompanha (12% sobre o total novo). Saíram a S1507 e a S3001, que estavam reservadas; a S1311 voltou a ficar disponível; e três vagas mudaram: S1704 da 109 para a 111, S1809 da 131 para a 133 e S2202 da 188 para a 172. A entrega prevista passou de abril/2031 para junho/2031. Condição: ato + 60 parcelas mensais + 5 reforços anuais (20% / 60% / 20%) — ato em 30/11/2026, primeira parcela em 14/12/2026, primeiro reforço em 14/11/2027; ato + 60 × parcela + 5 × reforço devolve o valor total ao centavo nas 23 linhas. À vista: 12% de desconto sobre o valor total. Na situação de 22/10/2026, sem nenhuma mudança de preço: saíram o studio garden S0705 e a S1501, que estavam reservadas, e a S2205; voltaram S1104 (studio sem vaga, já reservada), S2201, S2607 e S3101, pelo valor da tabela zero com o CUB de outubro (+0,4141%); e a S1704 passou a reservada. Na situação de 19/10/2026, sem nenhuma mudança de preço: saíram S1002, S1005, S1102, S1506, S1508 e S3101, todas reservadas; voltaram S1311 e S1507, já reservadas, e S1809, S2205 e S2603, disponíveis, pelo valor da tabela zero com o CUB de outubro (+0,4141%); e a S3103 voltou a ficar disponível. Em 02/10/2026 todos os valores subiram exatamente 0,4141% sobre a tabela zero — a variação do CUB de setembro para outubro (R$ 3.158,88 → R$ 3.171,96), a mesma das tabelas da Castelo —, sem nenhuma unidade reprecificada; o à vista acompanha (12% sobre o total novo). Na mesma atualização saíram S0704, S0707, S0710, S1006, S1104, S1302, S1308, S1502, S1504, S1706, S1708, S1801, S2201, S2605 e S2607; entraram S0705, S1002, S1005 e S1102, todas já reservadas; e S1506, S1508 e S3101 passaram a reservadas. A S1102 passou a ter a vaga 033 — na tabela zero ela estava sem vaga. A tipologia não vem nesta tabela: ela foi deduzida do PDF \"Vista 43 · Pavimentos, Unidades e Vagas\", que descreve a composição andar a andar — 7º são 11 studios garden, todos com terraço privativo; do 8º ao 17º e no 30º são studios; 18º, 20º, 22º, 24º, 26º, 28º, 31º e 33º são os níveis inferiores dos loft duplex (os andares seguintes são o nível de cima, que não se vende separado). Na tabela zero eram 10 studios garden (7º), 55 studios, 28 loft duplex e 2 loft duplex garden — o S1808 e o S1809, de 109,65 m², que o PDF descreve como duplex garden com terraço descoberto de 55,76 m². As unidades com terraço — hoje os loft duplex garden S1808 e S1809 (o studio garden S0705 saiu em 22/10/2026) — entram só aqui, fora dos cards do comparativo, como combinado. O PDF registra que 38 studios não terão vaga e que para os demais a vaga é opcional; hoje só a S1104 está sem vaga. A leitura da tabela zero foi conferida linha a linha pela identidade da Novo Rumo: ato + 60 × parcela + 5 × reforço devolve o valor total ao centavo nas 95 linhas, e parcela e reforço batem com 60% ÷ 60 e 20% ÷ 5 — 380 conferências, nenhuma divergência. Dois pontos a confirmar com a construtora: o PDF lista 11 studios garden no 7º e a tabela traz 10 (falta o de 87,19 m²), e o S0702 aparece com 39,13 m² onde o quadro do PDF esperava 38,12 m².",
+      "note": "Tabela de dezembro/2026 dos studios e dos loft duplex — os dois na mesma tabela, com S no código. ATENÇÃO: são preços referenciais exclusivos para lista de espera; o empreendimento ainda não está disponível para comercialização. 25 unidades, 23 disponíveis e 2 reservadas (S1205 e S1311): 5 studios, 18 loft duplex e os dois loft duplex garden, S1808 e S1809. Em dezembro todos os valores subiram exatamente 0,3899% — a variação do CUB de novembro para dezembro (R$ 3.182,95 → R$ 3.195,36), a mesma das tabelas da Castelo —, sem nenhuma unidade reprecificada; o à vista acompanha (12% sobre o total novo). Saiu a S1104 (studio sem vaga, que estava reservada); entraram os studios S1301 (vaga 038) e S1708 (vaga 099), de 26,85 m², e o loft duplex S2208 (50,32 m², vaga 194), que estava na tabela zero de setembro e não aparecia desde outubro — o valor dele é o da tabela zero com o CUB de dezembro; a S1704 voltou a ficar disponível e a S1311 passou a reservada. Em novembro todos os valores subiram exatamente 0,3465% — a variação do CUB de outubro para novembro (R$ 3.171,96 → R$ 3.182,95), a mesma das tabelas da Castelo, da Cetor e do Lisbon —, sem nenhuma unidade reprecificada; o à vista acompanha (12% sobre o total novo). Saíram a S1507 e a S3001, que estavam reservadas; a S1311 voltou a ficar disponível; e três vagas mudaram: S1704 da 109 para a 111, S1809 da 131 para a 133 e S2202 da 188 para a 172. A entrega prevista passou de abril/2031 para junho/2031. Condição: ato + 60 parcelas mensais + 5 reforços anuais (20% / 60% / 20%) — ato em 18/12/2026, primeira parcela em 14/01/2027, primeiro reforço em 14/12/2027; ato + 60 × parcela + 5 × reforço devolve o valor total ao centavo nas 25 linhas. À vista: 12% de desconto sobre o valor total. Na situação de 22/10/2026, sem nenhuma mudança de preço: saíram o studio garden S0705 e a S1501, que estavam reservadas, e a S2205; voltaram S1104 (studio sem vaga, já reservada), S2201, S2607 e S3101, pelo valor da tabela zero com o CUB de outubro (+0,4141%); e a S1704 passou a reservada. Na situação de 19/10/2026, sem nenhuma mudança de preço: saíram S1002, S1005, S1102, S1506, S1508 e S3101, todas reservadas; voltaram S1311 e S1507, já reservadas, e S1809, S2205 e S2603, disponíveis, pelo valor da tabela zero com o CUB de outubro (+0,4141%); e a S3103 voltou a ficar disponível. Em 02/10/2026 todos os valores subiram exatamente 0,4141% sobre a tabela zero — a variação do CUB de setembro para outubro (R$ 3.158,88 → R$ 3.171,96), a mesma das tabelas da Castelo —, sem nenhuma unidade reprecificada; o à vista acompanha (12% sobre o total novo). Na mesma atualização saíram S0704, S0707, S0710, S1006, S1104, S1302, S1308, S1502, S1504, S1706, S1708, S1801, S2201, S2605 e S2607; entraram S0705, S1002, S1005 e S1102, todas já reservadas; e S1506, S1508 e S3101 passaram a reservadas. A S1102 passou a ter a vaga 033 — na tabela zero ela estava sem vaga. A tipologia não vem nesta tabela: ela foi deduzida do PDF \"Vista 43 · Pavimentos, Unidades e Vagas\", que descreve a composição andar a andar — 7º são 11 studios garden, todos com terraço privativo; do 8º ao 17º e no 30º são studios; 18º, 20º, 22º, 24º, 26º, 28º, 31º e 33º são os níveis inferiores dos loft duplex (os andares seguintes são o nível de cima, que não se vende separado). Na tabela zero eram 10 studios garden (7º), 55 studios, 28 loft duplex e 2 loft duplex garden — o S1808 e o S1809, de 109,65 m², que o PDF descreve como duplex garden com terraço descoberto de 55,76 m². As unidades com terraço — hoje os loft duplex garden S1808 e S1809 (o studio garden S0705 saiu em 22/10/2026) — entram só aqui, fora dos cards do comparativo, como combinado. O PDF registra que 38 studios não terão vaga e que para os demais a vaga é opcional; a S1104, que era a única sem vaga, saiu em dezembro/2026, e hoje todos os studios da tabela têm vaga. A leitura da tabela zero foi conferida linha a linha pela identidade da Novo Rumo: ato + 60 × parcela + 5 × reforço devolve o valor total ao centavo nas 95 linhas, e parcela e reforço batem com 60% ÷ 60 e 20% ÷ 5 — 380 conferências, nenhuma divergência. Dois pontos a confirmar com a construtora: o PDF lista 11 studios garden no 7º e a tabela traz 10 (falta o de 87,19 m²), e o S0702 aparece com 39,13 m² onde o quadro do PDF esperava 38,12 m².",
       "summary": {
         "construtora": "Novo Rumo",
         "bairro": "Centro",

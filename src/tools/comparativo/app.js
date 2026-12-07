@@ -999,7 +999,7 @@ function fallbackCopy(txt, done){
    só para o desenho: os dados guardam a ordem da construtora e o resumo lê pelo índice.
    Por nome de coluna; tabela fora do mapa usa o principal + alternativas do summary. */
 const SALES_VALORES = {
-  "Wissen": ["Valor total","Até 48x / financ. (−6%)","À vista (−20%, Black November)"],
+  "Wissen": ["Valor total","Até 48x / financ. (−6%)","À vista (−20%)"],
   "San Vito": ["Valor de venda"],
   "Malta": ["Em 60x (valor total)","Nas chaves","À vista"],
   "Villa Toscana": ["Parcelado até 30x","À vista / financ."],

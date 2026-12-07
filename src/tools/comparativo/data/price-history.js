@@ -61,7 +61,8 @@ const PRICE_HISTORY = {
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "fontes": [
       "Lançamento jan/2026 (22/01)",
@@ -74,9 +75,10 @@ const PRICE_HISTORY = {
       "Vendas ago/2026 (05/08)",
       "Vendas set/2026",
       "Tabela out/2026",
-      "Tabela nov/2026"
+      "Tabela nov/2026",
+      "Tabela dez/2026"
     ],
-    "obs": "Série mensal completa de jan a set/2026, nove pontos sem falha. A tabela é indexada, então cada degrau aqui é correção e não decisão de preço: no acumulado de janeiro a setembro as três unidades que restam fizeram exatamente os mesmos +5,08%, e o reajuste de setembro foi de 0,2424% em todas. Em set/2026 saíram a 802, a 1005, a 1205 e a 1301 — a série guarda os números delas, mas a aba Investimentos só mostra o que ainda está na tabela de vendas. A 1501 trocou a vaga 14 pela 45 no mesmo mês, as duas duplas, e o preço não se moveu além do índice. Em nov/2026 as três subiram 0,3465%, só o CUB de novembro.",
+    "obs": "Série mensal completa de jan a set/2026, nove pontos sem falha. A tabela é indexada, então cada degrau aqui é correção e não decisão de preço: no acumulado de janeiro a setembro as três unidades que restam fizeram exatamente os mesmos +5,08%, e o reajuste de setembro foi de 0,2424% em todas. Em set/2026 saíram a 802, a 1005, a 1205 e a 1301 — a série guarda os números delas, mas a aba Investimentos só mostra o que ainda está na tabela de vendas. A 1501 trocou a vaga 14 pela 45 no mesmo mês, as duas duplas, e o preço não se moveu além do índice. Em nov/2026 as três subiram 0,3465%, só o CUB de novembro. Em dez/2026, 0,3899%, o CUB de dezembro.",
     "unidades": {
       "802": [
         499352.62,
@@ -87,6 +89,7 @@ const PRICE_HISTORY = {
         514063.19,
         518275.31,
         523458.06,
+        null,
         null,
         null,
         null
@@ -102,6 +105,7 @@ const PRICE_HISTORY = {
         532614.49,
         null,
         null,
+        null,
         null
       ],
       "1205": [
@@ -113,6 +117,7 @@ const PRICE_HISTORY = {
         538864.62,
         543279.96,
         548712.76,
+        null,
         null,
         null,
         null
@@ -128,6 +133,7 @@ const PRICE_HISTORY = {
         599233.94,
         null,
         null,
+        null,
         null
       ],
       "1305": [
@@ -141,7 +147,8 @@ const PRICE_HISTORY = {
         556943.46,
         558293.74,
         563876.68,
-        565830.36
+        565830.36,
+        568036.48
       ],
       "1401": [
         578682.03,
@@ -154,7 +161,8 @@ const PRICE_HISTORY = {
         606616.98,
         608087.69,
         614168.57,
-        616296.5
+        616296.5,
+        618699.38
       ],
       "1501": [
         586890.74,
@@ -167,7 +175,8 @@ const PRICE_HISTORY = {
         615221.97,
         616713.54,
         622880.68,
-        625038.8
+        625038.8,
+        627475.76
       ]
     }
   },
@@ -184,7 +193,8 @@ const PRICE_HISTORY = {
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "fontes": [
       "Studios dez/2025 (03/12)",
@@ -198,9 +208,10 @@ const PRICE_HISTORY = {
       "2D e Studios ago/2026 (05/08)",
       "2D set/2026 (10/09)",
       "Tabela out/2026",
-      "Tabela nov/2026"
+      "Tabela nov/2026",
+      "Tabela dez/2026"
     ],
-    "obs": "Em abril/2026 as unidades 1201 e 1301 trocaram de vaga e box entre si, e o preço acompanhou a troca — o degrau nesse mês é realocação de garagem, não desvalorização. Em maio voltaram à configuração original. Os 2 dormitórios ficaram congelados de junho a agosto/2026 e em setembro subiram exatamente 0,2424%, o mesmo índice que a Novo Rumo aplicou no Balsini 195 e no N Studios no mesmo mês; a 1101 saiu da tabela nesse mês. O studio 1003 saiu da tabela entre janeiro e julho e voltou em agosto, por isso a lacuna; em setembro ele não acompanhou o reajuste dos 2 dormitórios e segue no valor de agosto, então a linha reta nesse mês é isso, não falta de dado. Em nov/2026 os dois subiram 0,3465%, só o CUB de novembro.",
+    "obs": "Em abril/2026 as unidades 1201 e 1301 trocaram de vaga e box entre si, e o preço acompanhou a troca — o degrau nesse mês é realocação de garagem, não desvalorização. Em maio voltaram à configuração original. Os 2 dormitórios ficaram congelados de junho a agosto/2026 e em setembro subiram exatamente 0,2424%, o mesmo índice que a Novo Rumo aplicou no Balsini 195 e no N Studios no mesmo mês; a 1101 saiu da tabela nesse mês. O studio 1003 saiu da tabela entre janeiro e julho e voltou em agosto, por isso a lacuna; em setembro ele não acompanhou o reajuste dos 2 dormitórios e segue no valor de agosto, então a linha reta nesse mês é isso, não falta de dado. Em nov/2026 os dois subiram 0,3465%, só o CUB de novembro. Em dez/2026, 0,3899%, o CUB de dezembro.",
     "unidades": {
       "1003": [
         332741.16,
@@ -214,6 +225,7 @@ const PRICE_HISTORY = {
         345213.26,
         345213.26,
         null,
+        null,
         null
       ],
       "1101": [
@@ -226,6 +238,7 @@ const PRICE_HISTORY = {
         545648.22,
         545648.22,
         545648.22,
+        null,
         null,
         null,
         null
@@ -242,7 +255,8 @@ const PRICE_HISTORY = {
         558653.65,
         560008.07,
         562326.9,
-        564275.21
+        564275.21,
+        566475.26
       ],
       "1301": [
         null,
@@ -256,7 +270,8 @@ const PRICE_HISTORY = {
         577951.66,
         579352.87,
         581751.8,
-        583767.42
+        583767.42,
+        586043.47
       ]
     }
   },
@@ -268,7 +283,8 @@ const PRICE_HISTORY = {
       "2026-08-05",
       "2026-09-09",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "fontes": [
       "Lançamento jun/2026 (18/06)",
@@ -277,15 +293,17 @@ const PRICE_HISTORY = {
       "Lançamento ago/2026 (05/08)",
       "Lançamento set/2026 (09/09)",
       "Tabela out/2026",
-      "Tabela nov/2026"
+      "Tabela nov/2026",
+      "Tabela dez/2026"
     ],
-    "obs": "Leia primeiro: as linhas da 107, da 203 e da 207 caem cerca de 15% em set/2026 e isso NÃO é queda de preço — as três perderam a vaga de garagem (a 03, a 06 e a 09) e passaram a ser um produto diferente. Aplicando o índice do mês no valor de agosto e descontando o de setembro, a diferença é de R$ 60.145,46 nas três, ao centavo: é o preço da vaga nesta tabela. A valorização média do empreendimento fica em −4,08% por causa delas; nas outras doze unidades, que não mudaram de configuração, é −1,13%. Fora isso: a Novo Rumo reajustou a tabela em 02/07 (+0,82% em todas as unidades) e depois fez uma revisão em 14/07 que reduziu o preço da maior parte das unidades — algumas voltaram para abaixo do valor de junho. Os valores de agosto são iguais aos dessa 2ª revisão de julho, e setembro é o primeiro reajuste desde então: +0,2424% em todas. As unidades 305, 403 e 405 entraram na tabela depois de junho, por isso as lacunas; em set/2026 entraram a 602, a 604 e a 802 e saíram 101, 106, 206, 301, 303, 305 e 1003. Em out/2026 todas subiram 0,4141% (CUB de outubro) e saíram a 306, a 307 e a 901. Em nov/2026 todas subiram 0,3465% (CUB de novembro), sem entrada nem saída de unidade.",
+    "obs": "Leia primeiro: as linhas da 107, da 203 e da 207 caem cerca de 15% em set/2026 e isso NÃO é queda de preço — as três perderam a vaga de garagem (a 03, a 06 e a 09) e passaram a ser um produto diferente. Aplicando o índice do mês no valor de agosto e descontando o de setembro, a diferença é de R$ 60.145,46 nas três, ao centavo: é o preço da vaga nesta tabela. A valorização média do empreendimento fica em −4,08% por causa delas; nas outras doze unidades, que não mudaram de configuração, é −1,13%. Fora isso: a Novo Rumo reajustou a tabela em 02/07 (+0,82% em todas as unidades) e depois fez uma revisão em 14/07 que reduziu o preço da maior parte das unidades — algumas voltaram para abaixo do valor de junho. Os valores de agosto são iguais aos dessa 2ª revisão de julho, e setembro é o primeiro reajuste desde então: +0,2424% em todas. As unidades 305, 403 e 405 entraram na tabela depois de junho, por isso as lacunas; em set/2026 entraram a 602, a 604 e a 802 e saíram 101, 106, 206, 301, 303, 305 e 1003. Em out/2026 todas subiram 0,4141% (CUB de outubro) e saíram a 306, a 307 e a 901. Em nov/2026 todas subiram 0,3465% (CUB de novembro), sem entrada nem saída de unidade. Em dez/2026, 0,3899% (CUB de dezembro), de novo com as mesmas 15 unidades.",
     "unidades": {
       "101": [
         322530.39,
         325173.13,
         310223.04,
         310223.04,
+        null,
         null,
         null,
         null
@@ -297,6 +315,7 @@ const PRICE_HISTORY = {
         311913.67,
         null,
         null,
+        null,
         null
       ],
       "107": [
@@ -306,7 +325,8 @@ const PRICE_HISTORY = {
         396018.77,
         336833.43,
         338228.16,
-        339400.03
+        339400.03,
+        340723.32
       ],
       "201": [
         329690.64,
@@ -315,7 +335,8 @@ const PRICE_HISTORY = {
         317441.27,
         318210.89,
         319528.51,
-        320635.59
+        320635.59,
+        321885.72
       ],
       "203": [
         412203.74,
@@ -324,7 +345,8 @@ const PRICE_HISTORY = {
         403075.15,
         343906.92,
         345330.94,
-        346527.42
+        346527.42,
+        347878.5
       ],
       "204": [
         340948.07,
@@ -333,13 +355,15 @@ const PRICE_HISTORY = {
         328789.85,
         329586.98,
         330951.7,
-        332098.36
+        332098.36,
+        333393.18
       ],
       "206": [
         307640.01,
         310160.75,
         295212.1,
         295212.1,
+        null,
         null,
         null,
         null
@@ -351,13 +375,15 @@ const PRICE_HISTORY = {
         398091.3,
         338910.98,
         340314.31,
-        341493.41
+        341493.41,
+        342824.86
       ],
       "301": [
         336997.02,
         339758.3,
         324806.8,
         324806.8,
+        null,
         null,
         null,
         null
@@ -369,6 +395,7 @@ const PRICE_HISTORY = {
         424062.5,
         null,
         null,
+        null,
         null
       ],
       "304": [
@@ -378,13 +405,15 @@ const PRICE_HISTORY = {
         336386.99,
         337202.54,
         338598.8,
-        339771.96
+        339771.96,
+        341096.7
       ],
       "305": [
         null,
         303200.78,
         293327.14,
         293327.14,
+        null,
         null,
         null,
         null
@@ -396,6 +425,7 @@ const PRICE_HISTORY = {
         302123.98,
         302856.46,
         null,
+        null,
         null
       ],
       "307": [
@@ -404,6 +434,7 @@ const PRICE_HISTORY = {
         405859.91,
         405859.91,
         406843.89,
+        null,
         null,
         null
       ],
@@ -414,7 +445,8 @@ const PRICE_HISTORY = {
         332322.66,
         333128.36,
         334507.75,
-        335666.73
+        335666.73,
+        336975.46
       ],
       "403": [
         null,
@@ -423,7 +455,8 @@ const PRICE_HISTORY = {
         324126.91,
         324912.74,
         326258.11,
-        327388.51
+        327388.51,
+        328664.96
       ],
       "405": [
         null,
@@ -432,7 +465,8 @@ const PRICE_HISTORY = {
         419137.08,
         420153.25,
         421892.98,
-        423354.73
+        423354.73,
+        425005.35
       ],
       "501": [
         342402.0,
@@ -441,7 +475,8 @@ const PRICE_HISTORY = {
         339578.44,
         340401.73,
         341811.23,
-        342995.52
+        342995.52,
+        344332.82
       ],
       "601": [
         331032.6,
@@ -450,7 +485,8 @@ const PRICE_HISTORY = {
         341745.01,
         342573.55,
         343992.05,
-        345183.89
+        345183.89,
+        346529.73
       ],
       "602": [
         null,
@@ -459,7 +495,8 @@ const PRICE_HISTORY = {
         null,
         382124.27,
         383706.54,
-        385035.98
+        385035.98,
+        386537.2
       ],
       "604": [
         null,
@@ -468,7 +505,8 @@ const PRICE_HISTORY = {
         null,
         367930.54,
         369454.03,
-        370734.09
+        370734.09,
+        372179.54
       ],
       "802": [
         null,
@@ -477,7 +515,8 @@ const PRICE_HISTORY = {
         null,
         397562.09,
         399208.28,
-        400591.43
+        400591.43,
+        402153.3
       ],
       "901": [
         424807.63,
@@ -485,6 +524,7 @@ const PRICE_HISTORY = {
         415071.49,
         415071.49,
         416077.81,
+        null,
         null,
         null
       ],
@@ -495,13 +535,15 @@ const PRICE_HISTORY = {
         614277.72,
         615767.0,
         618316.71,
-        620459.01
+        620459.01,
+        622878.12
       ],
       "1003": [
         589321.99,
         594150.77,
         594150.77,
         594150.77,
+        null,
         null,
         null,
         null
@@ -995,52 +1037,62 @@ const PRICE_HISTORY = {
       "datas": [
         "2026-09",
         "2026-10",
-        "2026-11"
+        "2026-11",
+        "2026-12"
       ],
       "fontes": [
         "Tabela zero 09-26 (lista de espera)",
         "Tabela 09-26 com o CUB de out/2026 (+0,41%)",
-        "Tabela 09-26 com o CUB de nov/2026 (+0,35%)"
+        "Tabela 09-26 com o CUB de nov/2026 (+0,35%)",
+        "Tabela zero dez/2026 com o CUB de dez/2026 (+0,39%)"
       ],
-      "obs": "Unidades de 2 dormitórios do Vista 43, 8 das 59 da tabela — uma de cada área distinta, para a amostra cobrir a planta inteira (79,02 m², 79,27 m², 79,81 m², 80,06 m², 80,10 m², 86,57 m², 86,80 m², 88,32 m²). Base: o valor total da condição padrão, a mesma dos cards e a mesma regra das outras séries. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. Vale lembrar que são preços referenciais: o empreendimento ainda não está disponível para comercialização. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação.",
+      "obs": "Unidades de 2 dormitórios do Vista 43, 8 das 59 da tabela — uma de cada área distinta, para a amostra cobrir a planta inteira (79,02 m², 79,27 m², 79,81 m², 80,06 m², 80,10 m², 86,57 m², 86,80 m², 88,32 m²). Base: o valor total da condição padrão, a mesma dos cards e a mesma regra das outras séries. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. Vale lembrar que são preços referenciais: o empreendimento ainda não está disponível para comercialização. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação. O quarto, dez/2026, é a tabela zero de dezembro: todas subiram exatamente 0,3899%, o CUB do mês, sem reprecificação; a L1003 saiu da tabela.",
       "unidades": {
         "L3103": [
           972081.73,
           976106.84,
-          979488.79
+          979488.79,
+          983307.72
         ],
         "L1003": [
           886988.05,
           890660.81,
-          893746.71
+          893746.71,
+          null
         ],
         "L3102": [
           978886.1,
           982939.38,
-          986345
+          986345,
+          990190.66
         ],
         "L1002": [
           893163.57,
           896861.9,
-          899969.29
+          899969.29,
+          903478.18
         ],
         "L1001": [
           895123.54,
           898829.99,
-          901944.2
+          901944.2,
+          905460.79
         ],
         "L1004": [
           956845.75,
           960807.77,
-          964136.71
+          964136.71,
+          967895.78
         ],
         "L1901": [
           1028887.97,
           1033148.29,
-          1036727.87
+          1036727.87,
+          1040769.97
         ],
         "L3404": [
           1077429.58,
+          null,
           null,
           null
         ]
@@ -1050,49 +1102,58 @@ const PRICE_HISTORY = {
       "datas": [
         "2026-09",
         "2026-10",
-        "2026-11"
+        "2026-11",
+        "2026-12"
       ],
       "fontes": [
         "Tabela zero 09-26 (lista de espera)",
         "Tabela 09-26 com o CUB de out/2026 (+0,41%)",
-        "Tabela 09-26 com o CUB de nov/2026 (+0,35%)"
+        "Tabela 09-26 com o CUB de nov/2026 (+0,35%)",
+        "Tabela zero dez/2026 com o CUB de dez/2026 (+0,39%)"
       ],
-      "obs": "Studios do Vista 43, 5 dos 55 do tipo — uma unidade de cada área distinta (26,85 m², 27,67 m², 29,53 m², 37,14 m², 40,26 m²). Base: o valor total da condição padrão, a mesma dos cards. As unidades com terraço ficam de fora, como nos cards. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. Em nov/2026 nenhuma das cinco estava mais na tabela, então a amostra ganhou a S1205 (26,85 m², com vaga) e a S1311 (40,26 m²), com os valores de outubro e novembro. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação.",
+      "obs": "Studios do Vista 43, 5 dos 55 do tipo — uma unidade de cada área distinta (26,85 m², 27,67 m², 29,53 m², 37,14 m², 40,26 m²). Base: o valor total da condição padrão, a mesma dos cards. As unidades com terraço ficam de fora, como nos cards. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. Em nov/2026 nenhuma das cinco estava mais na tabela, então a amostra ganhou a S1205 (26,85 m², com vaga) e a S1311 (40,26 m²), com os valores de outubro e novembro. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação. O quarto, dez/2026, é a tabela zero de dezembro: todas subiram exatamente 0,3899%, o CUB do mês, sem reprecificação.",
       "unidades": {
         "S1004": [
           288402.51,
+          null,
           null,
           null
         ],
         "S1002": [
           297210.33,
           298440.99,
+          null,
           null
         ],
         "S3005": [
           402312.93,
+          null,
           null,
           null
         ],
         "S1112": [
           407467.89,
           null,
+          null,
           null
         ],
         "S1010": [
           433729.18,
+          null,
           null,
           null
         ],
         "S1205": [
           null,
           352205.23,
-          353425.53
+          353425.53,
+          354803.5
         ],
         "S1311": [
           null,
           446393.15,
-          447939.78
+          447939.78,
+          449686.25
         ]
       }
     },
@@ -1100,32 +1161,38 @@ const PRICE_HISTORY = {
       "datas": [
         "2026-09",
         "2026-10",
-        "2026-11"
+        "2026-11",
+        "2026-12"
       ],
       "fontes": [
         "Tabela zero 09-26 (lista de espera)",
         "Tabela 09-26 com o CUB de out/2026 (+0,41%)",
-        "Tabela 09-26 com o CUB de nov/2026 (+0,35%)"
+        "Tabela 09-26 com o CUB de nov/2026 (+0,35%)",
+        "Tabela zero dez/2026 com o CUB de dez/2026 (+0,39%)"
       ],
-      "obs": "Loft duplex do Vista 43, 4 dos 28 do tipo — uma unidade de cada área distinta (46,84 m², 48,83 m², 50,32 m², 50,64 m²). Base: o valor total da condição padrão, a mesma dos cards. As unidades com terraço ficam de fora, como nos cards. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação.",
+      "obs": "Loft duplex do Vista 43, 4 dos 28 do tipo — uma unidade de cada área distinta (46,84 m², 48,83 m², 50,32 m², 50,64 m²). Base: o valor total da condição padrão, a mesma dos cards. As unidades com terraço ficam de fora, como nos cards. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação. O quarto, dez/2026, é a tabela zero de dezembro: todas subiram exatamente 0,3899%, o CUB do mês, sem reprecificação; a S2208 voltou à tabela com o valor da tabela zero corrigido pelo CUB (+1,15% sobre setembro).",
       "unidades": {
         "S1804": [
           504237.73,
           506325.63,
-          508079.91
+          508079.91,
+          510060.86
         ],
         "S1802": [
           523323.62,
           525490.55,
-          527311.24
+          527311.24,
+          529367.17
         ],
         "S2208": [
           547678.05,
           null,
-          null
+          null,
+          554002.85
         ],
         "S1801": [
           541655.49,
+          null,
           null,
           null
         ]
