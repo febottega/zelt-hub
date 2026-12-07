@@ -615,14 +615,14 @@ const SALES_TABLES = {
   "Kaisergarten": {
     "folderId": "13doD3mCsHmjNpZPBnSmuTwj5mtuHQdnA",
     "source": "Forma de integralização (Castelo)",
-    "ref": "Novembro/2026 · CUB R$ 3.182,95",
+    "ref": "Dezembro/2026 · CUB R$ 3.195,36",
     "unitCol": 0,
     "columns": [
       "Apto",
       "Área",
       "Garagens",
       "Entrada",
-      "Parcela mensal (27x)",
+      "Parcela mensal (26x)",
       "Reforços (2x)",
       "Valor total",
       "Situação"
@@ -632,24 +632,24 @@ const SALES_TABLES = {
         "1301",
         "295,00 m²",
         "3",
-        "R$ 1.175.966,87",
-        "R$ 60.272,33",
-        "R$ 380.108,13",
-        "R$ 3.563.535,97",
+        "R$ 1.180.551,85",
+        "R$ 62.834,53",
+        "R$ 381.590,13",
+        "R$ 3.577.429,83",
         "Revenda"
       ],
       [
         "301",
         "295,00 m²",
         "3",
-        "R$ 849.355,12",
-        "R$ 43.532,36",
-        "R$ 274.537,31",
-        "R$ 2.573.803,39",
-        "Reservado"
+        "R$ 852.666,67",
+        "R$ 45.382,94",
+        "R$ 275.607,71",
+        "R$ 2.583.838,39",
+        "Disponível"
       ]
     ],
-    "note": "Residencial Kaisergarten. Valores atrelados ao CUB (ref. nov/2026: R$ 3.182,95, +0,35% sobre outubro). Em CUBs: 1301 = 1.119,5702; 301 = 808,6220. Dois apartamentos na tabela de novembro: o 301, agora reservado, e o 1301 em revenda. O 1201 (309 m²), que entrou em outubro já reservado, saiu da tabela. O 301 seguiu só o índice. O 1301 foi reprecificado: a cota subiu de 1.088,1528 para 1.119,5702 e o total foi a R$ 3.563.535,97 (+3,25% sobre outubro); a primeira lista de novembro trazia esse total com a cota, a entrada e as parcelas antigas, e a Castelo mandou a tabela corrigida no mesmo dia. O parcelamento encurtou de 28 para 27 parcelas: 33% de entrada, 45,67% nas parcelas e 21,33% em 2 reforços. Apartamentos de 3 suítes, 3 a 4 vagas, porcelanato nas áreas sociais e molhadas, laminado nas íntimas. Prédio com 2 elevadores, salão de festas, hall, área de piscina e academia mobiliados, playground. Reservas valem no máximo 7 dias, depois a unidade volta para venda automaticamente. Valor final ao cliente — acrescentar o percentual de corretagem. Endereço: Alameda Rio Branco 109, Jardim Blumenau.",
+    "note": "Residencial Kaisergarten. Valores atrelados ao CUB (ref. dez/2026: R$ 3.195,36, +0,39% sobre novembro). Em CUBs: 1301 = 1.119,5702; 301 = 808,6220. Dois apartamentos na tabela de dezembro: o 301, que estava reservado em novembro, voltou a ficar disponível, e o 1301 segue em revenda. As duas cotas se repetiram, então os dois subiram só o índice. Em novembro o 1301 tinha sido reprecificado (cota de 1.088,1528 para 1.119,5702, +3,25%). O parcelamento encurtou de 27 para 26 parcelas: 33% de entrada, 45,67% nas parcelas e 21,33% em 2 reforços. Apartamentos de 3 suítes, 3 a 4 vagas, porcelanato nas áreas sociais e molhadas, laminado nas íntimas. Prédio com 2 elevadores, salão de festas, hall, área de piscina e academia mobiliados, playground. Reservas valem no máximo 7 dias, depois a unidade volta para venda automaticamente. Valor final ao cliente — acrescentar o percentual de corretagem. Endereço: Alameda Rio Branco 109, Jardim Blumenau.",
     "summary": {
       "bits": [
         {
@@ -672,7 +672,7 @@ const SALES_TABLES = {
           "col": 3
         },
         {
-          "label": "27 parcelas",
+          "label": "26 parcelas",
           "col": 4
         },
         {
@@ -685,7 +685,7 @@ const SALES_TABLES = {
   "Gard": {
     "folderId": "17wfnR_CwPxNQtz3mDU465kxUiU8Y-a8J",
     "source": "Forma de integralização (Castelo)",
-    "ref": "Novembro/2026 · CUB R$ 3.182,95",
+    "ref": "Dezembro/2026 · CUB R$ 3.195,36",
     "unitCol": 0,
     "columns": [
       "Apto",
@@ -704,10 +704,10 @@ const SALES_TABLES = {
         "Rio/Olímpico",
         "147 m²",
         "2",
-        "R$ 247.002,70",
-        "R$ 10.154,56",
-        "R$ 158.081,72",
-        "R$ 1.646.684,63",
+        "R$ 247.965,73",
+        "R$ 10.194,15",
+        "R$ 158.698,07",
+        "R$ 1.653.104,89",
         "Disponível"
       ],
       [
@@ -715,10 +715,10 @@ const SALES_TABLES = {
         "Rio/Olímpico",
         "147 m²",
         "2",
-        "R$ 243.018,78",
-        "R$ 9.990,77",
-        "R$ 155.532,02",
-        "R$ 1.620.125,20",
+        "R$ 243.966,29",
+        "R$ 10.029,73",
+        "R$ 156.138,42",
+        "R$ 1.626.441,91",
         "Disponível"
       ],
       [
@@ -726,10 +726,10 @@ const SALES_TABLES = {
         "Rio/Centro",
         "165 m²",
         "2",
-        "R$ 268.450,98",
-        "R$ 11.036,32",
-        "R$ 171.808,63",
-        "R$ 1.789.673,19",
+        "R$ 269.497,64",
+        "R$ 11.079,35",
+        "R$ 172.478,49",
+        "R$ 1.796.650,95",
         "Disponível"
       ],
       [
@@ -737,10 +737,10 @@ const SALES_TABLES = {
         "Alameda/Olímpico",
         "147 m²",
         "2",
-        "R$ 243.018,78",
-        "R$ 9.990,77",
-        "R$ 155.532,02",
-        "R$ 1.620.125,20",
+        "R$ 243.966,29",
+        "R$ 10.029,73",
+        "R$ 156.138,42",
+        "R$ 1.626.441,91",
         "Disponível"
       ],
       [
@@ -748,10 +748,10 @@ const SALES_TABLES = {
         "Rio/Olímpico",
         "147 m²",
         "2",
-        "R$ 239.034,87",
-        "R$ 9.826,99",
-        "R$ 152.982,31",
-        "R$ 1.593.565,78",
+        "R$ 239.966,84",
+        "R$ 9.865,30",
+        "R$ 153.578,78",
+        "R$ 1.599.778,93",
         "Disponível"
       ],
       [
@@ -759,10 +759,10 @@ const SALES_TABLES = {
         "Rio/Centro",
         "165 m²",
         "2",
-        "R$ 264.050,14",
-        "R$ 10.855,39",
-        "R$ 168.992,09",
-        "R$ 1.760.334,29",
+        "R$ 265.079,65",
+        "R$ 10.897,72",
+        "R$ 169.650,97",
+        "R$ 1.767.197,65",
         "Disponível"
       ],
       [
@@ -770,10 +770,10 @@ const SALES_TABLES = {
         "Alameda/Olímpico",
         "147 m²",
         "2",
-        "R$ 239.034,87",
-        "R$ 9.826,99",
-        "R$ 152.982,31",
-        "R$ 1.593.565,78",
+        "R$ 239.966,84",
+        "R$ 9.865,30",
+        "R$ 153.578,78",
+        "R$ 1.599.778,93",
         "Disponível"
       ],
       [
@@ -781,10 +781,10 @@ const SALES_TABLES = {
         "Rio/Olímpico",
         "147 m²",
         "2",
-        "R$ 235.050,95",
-        "R$ 9.663,21",
-        "R$ 150.432,61",
-        "R$ 1.567.006,35",
+        "R$ 235.967,39",
+        "R$ 9.700,88",
+        "R$ 151.019,13",
+        "R$ 1.573.115,94",
         "Disponível"
       ],
       [
@@ -792,10 +792,10 @@ const SALES_TABLES = {
         "Rio/Centro",
         "165 m²",
         "2",
-        "R$ 259.649,31",
-        "R$ 10.674,47",
-        "R$ 166.175,56",
-        "R$ 1.730.995,38",
+        "R$ 260.661,65",
+        "R$ 10.716,09",
+        "R$ 166.823,46",
+        "R$ 1.737.744,36",
         "Disponível"
       ],
       [
@@ -803,10 +803,10 @@ const SALES_TABLES = {
         "Alameda/Olímpico",
         "147 m²",
         "2",
-        "R$ 235.050,95",
-        "R$ 9.663,21",
-        "R$ 150.432,61",
-        "R$ 1.567.006,35",
+        "R$ 235.967,39",
+        "R$ 9.700,88",
+        "R$ 151.019,13",
+        "R$ 1.573.115,94",
         "Disponível"
       ],
       [
@@ -814,10 +814,10 @@ const SALES_TABLES = {
         "Rio/Olímpico",
         "147 m²",
         "2",
-        "R$ 231.067,04",
-        "R$ 9.499,42",
-        "R$ 147.882,90",
-        "R$ 1.540.446,92",
+        "R$ 231.967,94",
+        "R$ 9.536,46",
+        "R$ 148.459,48",
+        "R$ 1.546.452,96",
         "Disponível"
       ],
       [
@@ -825,10 +825,10 @@ const SALES_TABLES = {
         "Rio/Centro",
         "165 m²",
         "2",
-        "R$ 255.248,47",
-        "R$ 10.493,55",
-        "R$ 163.359,02",
-        "R$ 1.701.656,48",
+        "R$ 256.243,66",
+        "R$ 10.534,46",
+        "R$ 163.995,94",
+        "R$ 1.708.291,06",
         "Disponível"
       ],
       [
@@ -836,10 +836,10 @@ const SALES_TABLES = {
         "Alameda/Olímpico",
         "147 m²",
         "2",
-        "R$ 231.067,04",
-        "R$ 9.499,42",
-        "R$ 147.882,90",
-        "R$ 1.540.446,92",
+        "R$ 231.967,94",
+        "R$ 9.536,46",
+        "R$ 148.459,48",
+        "R$ 1.546.452,96",
         "Disponível"
       ],
       [
@@ -847,10 +847,10 @@ const SALES_TABLES = {
         "Rio/Olímpico",
         "147 m²",
         "2",
-        "R$ 227.083,12",
-        "R$ 9.335,64",
-        "R$ 145.333,20",
-        "R$ 1.513.887,49",
+        "R$ 227.968,50",
+        "R$ 9.372,04",
+        "R$ 145.899,84",
+        "R$ 1.519.789,98",
         "Disponível"
       ],
       [
@@ -858,10 +858,10 @@ const SALES_TABLES = {
         "Rio/Centro",
         "165 m²",
         "2",
-        "R$ 250.847,64",
-        "R$ 10.312,63",
-        "R$ 160.542,49",
-        "R$ 1.672.317,57",
+        "R$ 251.825,67",
+        "R$ 10.352,83",
+        "R$ 161.168,43",
+        "R$ 1.678.837,77",
         "Disponível"
       ],
       [
@@ -869,10 +869,10 @@ const SALES_TABLES = {
         "Rio/Olímpico",
         "147 m²",
         "2",
-        "R$ 223.099,21",
-        "R$ 9.171,86",
-        "R$ 142.783,49",
-        "R$ 1.487.328,06",
+        "R$ 223.969,05",
+        "R$ 9.207,62",
+        "R$ 143.340,19",
+        "R$ 1.493.127,00",
         "Disponível"
       ],
       [
@@ -880,10 +880,10 @@ const SALES_TABLES = {
         "Alameda/Olímpico",
         "147 m²",
         "2",
-        "R$ 223.099,21",
-        "R$ 9.171,86",
-        "R$ 142.783,49",
-        "R$ 1.487.328,06",
+        "R$ 223.969,05",
+        "R$ 9.207,62",
+        "R$ 143.340,19",
+        "R$ 1.493.127,00",
         "Disponível"
       ],
       [
@@ -891,10 +891,10 @@ const SALES_TABLES = {
         "Rio/Olímpico",
         "147 m²",
         "2",
-        "R$ 219.115,29",
-        "R$ 9.008,07",
-        "R$ 140.233,79",
-        "R$ 1.460.768,63",
+        "R$ 219.969,60",
+        "R$ 9.043,19",
+        "R$ 140.780,55",
+        "R$ 1.466.464,02",
         "Disponível"
       ],
       [
@@ -902,10 +902,10 @@ const SALES_TABLES = {
         "Rio/Centro",
         "165 m²",
         "2",
-        "R$ 242.045,96",
-        "R$ 9.950,78",
-        "R$ 154.909,42",
-        "R$ 1.613.639,76",
+        "R$ 242.989,68",
+        "R$ 9.989,58",
+        "R$ 155.513,39",
+        "R$ 1.619.931,18",
         "Reservada"
       ],
       [
@@ -913,10 +913,10 @@ const SALES_TABLES = {
         "Alameda/Olímpico",
         "147 m²",
         "2",
-        "R$ 219.115,29",
-        "R$ 9.008,07",
-        "R$ 140.233,79",
-        "R$ 1.460.768,63",
+        "R$ 219.969,60",
+        "R$ 9.043,19",
+        "R$ 140.780,55",
+        "R$ 1.466.464,02",
         "Disponível"
       ],
       [
@@ -924,10 +924,10 @@ const SALES_TABLES = {
         "Rio/Olímpico",
         "147 m²",
         "2",
-        "R$ 215.131,38",
-        "R$ 8.844,29",
-        "R$ 137.684,08",
-        "R$ 1.434.209,20",
+        "R$ 215.970,16",
+        "R$ 8.878,77",
+        "R$ 138.220,90",
+        "R$ 1.439.801,03",
         "Disponível"
       ],
       [
@@ -935,10 +935,10 @@ const SALES_TABLES = {
         "Rio/Olímpico",
         "147 m²",
         "2",
-        "R$ 211.147,47",
-        "R$ 8.680,51",
-        "R$ 135.134,38",
-        "R$ 1.407.649,77",
+        "R$ 211.970,71",
+        "R$ 8.714,35",
+        "R$ 135.661,25",
+        "R$ 1.413.138,05",
         "Disponível"
       ],
       [
@@ -946,10 +946,10 @@ const SALES_TABLES = {
         "Alameda/Olímpico",
         "147 m²",
         "2",
-        "R$ 207.163,55",
-        "R$ 8.516,72",
-        "R$ 132.584,67",
-        "R$ 1.381.090,34",
+        "R$ 207.971,26",
+        "R$ 8.549,93",
+        "R$ 133.101,61",
+        "R$ 1.386.475,07",
         "Disponível"
       ],
       [
@@ -957,10 +957,10 @@ const SALES_TABLES = {
         "Alameda/Olímpico",
         "147 m²",
         "2",
-        "R$ 199.195,72",
-        "R$ 8.189,16",
-        "R$ 127.485,26",
-        "R$ 1.327.971,48",
+        "R$ 199.972,37",
+        "R$ 8.221,09",
+        "R$ 127.982,31",
+        "R$ 1.333.149,11",
         "Disponível"
       ],
       [
@@ -968,14 +968,14 @@ const SALES_TABLES = {
         "Alameda/Olímpico",
         "147 m²",
         "2",
-        "R$ 187.243,98",
-        "R$ 7.697,81",
-        "R$ 119.836,15",
-        "R$ 1.248.293,19",
+        "R$ 187.974,02",
+        "R$ 7.727,82",
+        "R$ 120.303,38",
+        "R$ 1.253.160,16",
         "Disponível"
       ]
     ],
-    "note": "Residencial Gard. 25 apartamentos na tabela: 24 disponíveis e a 2303 reservada — a 1502, reservada desde setembro, voltou a ficar disponível. Valores atrelados ao CUB (ref. nov/2026: R$ 3.182,95) — de outubro para novembro nenhuma unidade foi reprecificada: as 25 cotas são as mesmas e o total subiu só o índice, +0,35%. Condição: 15% de entrada, 37% em 60 parcelas e 48% em 5 reforços. Apartamentos de 3 suítes, 2 vagas (com opção de vaga extra), venezianas elétricas nos dormitórios; coberturas com 4 vagas. Também disponíveis, fora da lista: a vaga extra nº 33 (31,5336 CUB; R$ 100.023,38 pelo CUB de outubro, na mesma condição: entrada de R$ 15.003,51 + 60x de R$ 616,81 + 5 reforços de R$ 9.602,24) e, pelos valores de setembro, que não vieram nas listas seguintes, depósitos tipo 1 a 3 (R$ 13.772,72 / R$ 17.215,90 / R$ 20.659,08) e 14 celeiros de 100 m² (R$ 1.252.032,83 cada). A marcação de reservada vem da cor da linha no PDF, não do texto: o fundo verde é o mesmo do rótulo \"Unidade Reservada\" da legenda. Endereço: Rua Bonifácio da Cunha 98, Jardim Blumenau.",
+    "note": "Residencial Gard. 25 apartamentos na tabela de dezembro, os mesmos de novembro: 24 disponíveis e a 2303 reservada. Valores atrelados ao CUB (ref. dez/2026: R$ 3.195,36) — de novembro para dezembro nenhuma unidade foi reprecificada: as 25 cotas são as mesmas e o total subiu só o índice, +0,39%. Condição: 15% de entrada, 37% em 60 parcelas e 48% em 5 reforços. Apartamentos de 3 suítes, 2 vagas (com opção de vaga extra), venezianas elétricas nos dormitórios; coberturas com 4 vagas. Também disponíveis, fora da lista: a vaga extra nº 33 (31,5336 CUB; R$ 100.761,27 pelo CUB de dezembro, na mesma condição: entrada de R$ 15.114,19 + 60x de R$ 621,36 + 5 reforços de R$ 9.673,08) e, pelos valores de setembro, que não vieram nas listas seguintes, depósitos tipo 1 a 3 (R$ 13.772,72 / R$ 17.215,90 / R$ 20.659,08) e 14 celeiros de 100 m² (R$ 1.252.032,83 cada). A marcação de reservada vem da cor da linha no PDF, não do texto: o fundo verde é o mesmo do rótulo \"Unidade Reservada\" da legenda. Endereço: Rua Bonifácio da Cunha 98, Jardim Blumenau.",
     "summary": {
       "bits": [
         {
@@ -1014,14 +1014,14 @@ const SALES_TABLES = {
   "Egon Belz": {
     "folderId": "1Ig1UoYH8Hk6mh2kRocGjoylX9e3L5Auq",
     "source": "Forma de integralização residencial (Castelo)",
-    "ref": "Novembro/2026 · CUB R$ 3.182,95",
+    "ref": "Dezembro/2026 · CUB R$ 3.195,36",
     "unitCol": 0,
     "columns": [
       "Unidade",
       "Área",
       "Garagens",
       "Entrada (40%)",
-      "Parcela mensal (11x)",
+      "Parcela mensal (10x)",
       "Reforços (2x)",
       "Valor total",
       "Situação"
@@ -1031,54 +1031,44 @@ const SALES_TABLES = {
         "1412",
         "70,00 m²",
         "1",
-        "R$ 193.714,23",
-        "R$ 8.805,19",
-        "R$ 96.857,11",
-        "R$ 484.285,57",
+        "R$ 194.469,50",
+        "R$ 9.723,48",
+        "R$ 97.234,75",
+        "R$ 486.173,75",
         "Disponível"
       ],
       [
         "1402",
         "73,00 m²",
         "1",
-        "R$ 200.758,38",
-        "R$ 9.125,38",
-        "R$ 100.379,19",
-        "R$ 501.895,95",
+        "R$ 201.541,12",
+        "R$ 10.077,06",
+        "R$ 100.770,56",
+        "R$ 503.852,80",
         "Disponível"
       ],
       [
         "1202",
         "73,00 m²",
         "1",
-        "R$ 194.911,05",
-        "R$ 8.859,59",
-        "R$ 97.455,53",
-        "R$ 487.277,63",
+        "R$ 195.670,99",
+        "R$ 9.783,55",
+        "R$ 97.835,49",
+        "R$ 489.177,47",
         "Disponível"
-      ],
-      [
-        "1111",
-        "70,00 m²",
-        "1",
-        "R$ 191.447,82",
-        "R$ 8.702,17",
-        "R$ 95.723,91",
-        "R$ 478.619,55",
-        "Revenda"
       ],
       [
         "1011",
         "69,50 m²",
         "1",
-        "R$ 181.324,27",
-        "R$ 8.242,01",
-        "R$ 90.662,13",
-        "R$ 453.310,67",
+        "R$ 182.031,23",
+        "R$ 9.101,56",
+        "R$ 91.015,62",
+        "R$ 455.078,08",
         "Disponível"
       ]
     ],
-    "note": "Residencial Egon Belz. Apenas unidades residenciais — as salas comerciais têm tabela própria e ficam fora desta lista. Cinco unidades em novembro, as mesmas de outubro: quatro disponíveis e a 1111 em revenda. Nenhuma foi reprecificada: as cinco cotas se repetiram e o total subiu só o CUB, +0,35%. Condição: 40% de entrada + 11 parcelas mensais (20%) + 2 reforços semestrais (20% cada). O parcelamento encurtou de 12 para 11 parcelas, porque a integralização vai até a entrega. Valores atrelados ao CUB (ref. nov/2026: R$ 3.182,95). Em CUBs: 1412 = 152,1499; 1402 = 157,6826; 1202 = 153,0899; 1111 = 150,3698; 1011 = 142,4184. Prédio com piscina, 3 elevadores, academia, coworking, pub, lavanderia, espaço gourmet, aquecedor solar coletivo, piso vinílico e fechadura digital. Endereço: Almirante Tamandaré 570, Vila Nova.",
+    "note": "Residencial Egon Belz. Apenas unidades residenciais — as salas comerciais têm tabela própria e ficam fora desta lista. Quatro unidades em dezembro, todas disponíveis: a 1111, que estava em revenda, saiu da tabela. Nenhuma foi reprecificada: as quatro cotas se repetiram e o total subiu só o CUB, +0,39%. Condição: 40% de entrada + 10 parcelas mensais (20%) + 2 reforços semestrais (20% cada). O parcelamento encurtou de 11 para 10 parcelas, porque a integralização vai até a entrega. Valores atrelados ao CUB (ref. dez/2026: R$ 3.195,36). Em CUBs: 1412 = 152,1499; 1402 = 157,6826; 1202 = 153,0899; 1011 = 142,4184. Upgrade de vaga simples para dupla: R$ 42.614,60 (13,3364 CUB), na mesma condição (entrada de R$ 17.045,84 + 10x de R$ 852,29 + 2 semestrais de R$ 8.522,92). Prédio com piscina, 3 elevadores, academia, coworking, pub, lavanderia, espaço gourmet, aquecedor solar coletivo, piso vinílico e fechadura digital. Endereço: Almirante Tamandaré 570, Vila Nova.",
     "summary": {
       "bits": [
         {
@@ -1100,7 +1090,7 @@ const SALES_TABLES = {
           "col": 3
         },
         {
-          "label": "11 parcelas",
+          "label": "10 parcelas",
           "col": 4
         },
         {
