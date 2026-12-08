@@ -133,6 +133,12 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   `DADOS` (`e` e `cm`; `cm` pode ficar vazio) e no `local` do `DETALHES` e no `.dw-loc` do relatório atual
   e dos 20 congelados que têm endereço (o 16/06 não tem). Os relatórios novos deveriam vir assim, mas o de 17/11, o de 24/11, o de 01/12 e o de 08/12 vieram com número (e o de 17/11 com captador Jaison; o de 08/12 com Jaison e Giliane no `CAP_ROSTER` e no filtro): a limpeza e a troca entraram no script da semana (`av1711-aplica.js`, que também pega "Ap102" sem espaço);
   confira antes de emendar o `DADOS`. Script: `oculta.js`, no scratchpad da sessão de 12/11.
+  **Endereço sem rua** (Felipe, 08/12/2026): a rua também saiu, de todos os imóveis — no `DADOS` o `e` ficou `""` (o
+  painel junta `[e, cm]` com `filter(Boolean)`), e no `local`/`.dw-loc` do relatório atual e dos congelados o primeiro
+  trecho foi tirado ("Rua X · Maison · Bairro" virou "Maison · Bairro"). Apartamento, cobertura e terreno em condomínio
+  ficam só com o condomínio: "Terreno · High Park", "Loft · Edifício One", "Cobertura · Vale do Loire" e "Torre A · San
+  Paolo" viraram o nome sozinho. Casa em condomínio segue "Casa · Golden Park". Semana nova: tire a rua antes de emendar
+  (script `semrua.js`, scratchpad da sessão de 08/12).
   **Jaison saiu da ZELT** (Felipe, 16/11/2026): os 22 imóveis que ele captou passaram para **ZELT** — no
   `DADOS` (`cap`) e nos relatórios (ficha, tabela, ranking, destaques, `EXEMPLO`); o nome dele saiu do
   `CAP_ROSTER` e do filtro de captador. **As avaliações que ele fez nos imóveis dos outros ficaram** (`AVALIACOES`,
@@ -318,10 +324,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 21.597.401 bytes):
+Hash de referência (32 payloads, 21.550.613 bytes):
 
 ```
-3DFC6BEDC895924EDE4EE56A9B441086359657D756D1218E176AD13CE1360095
+C36D4A177FB1CA13E05BA848C28264ED38FCDF730992BEF4A03D0C60B94B6376
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
