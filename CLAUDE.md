@@ -43,11 +43,11 @@ HUB/
 ├─ .gitattributes      * -text  (impede LF→CRLF; o Windows tem autocrlf=true)
 └─ src/
    ├─ hub.html         shell do hub (84 KB). Marcador <!--@PAYLOADS@-->
-   ├─ order.txt        os 31 nomes, um por linha, NA ORDEM de injeção
+   ├─ order.txt        os 32 nomes, um por linha, NA ORDEM de injeção
    ├─ assets/fonts/    8 fontes TTF em base64, COMPARTILHADAS — nunca ler
    ├─ vendor/          pdf-lib (512 KB) e html2canvas (193 KB) — nunca ler
    ├─ tools/           ferramentas (arquivo único OU pasta)
-   └─ frozen/          24 relatórios históricos em base64 — nunca ler; editar só por script
+   └─ frozen/          25 relatórios históricos em base64 — nunca ler; editar só por script
 ```
 
 **`src/frozen/` não é intocável, é ilegível.** Cada `.b64` é uma linha de 500 a
@@ -131,7 +131,7 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   "Rua X · Maison · Bairro"; Ap/Apto/Sl/Lt/Lote com número somem, "Casa 02"/"Sobrado 01"/"Loft 02 e 03"
   ficam só "Casa"/"Sobrado"/"Loft". O nome do prédio fica, mesmo com número ("Hugel 642"). Valeu no
   `DADOS` (`e` e `cm`; `cm` pode ficar vazio) e no `local` do `DETALHES` e no `.dw-loc` do relatório atual
-  e dos 20 congelados que têm endereço (o 16/06 não tem). Os relatórios novos deveriam vir assim, mas o de 17/11, o de 24/11 e o de 01/12 vieram com número (e o de 17/11 com captador Jaison): a limpeza e a troca entraram no script da semana (`av1711-aplica.js`, que também pega "Ap102" sem espaço);
+  e dos 20 congelados que têm endereço (o 16/06 não tem). Os relatórios novos deveriam vir assim, mas o de 17/11, o de 24/11, o de 01/12 e o de 08/12 vieram com número (e o de 17/11 com captador Jaison; o de 08/12 com Jaison e Giliane no `CAP_ROSTER` e no filtro): a limpeza e a troca entraram no script da semana (`av1711-aplica.js`, que também pega "Ap102" sem espaço);
   confira antes de emendar o `DADOS`. Script: `oculta.js`, no scratchpad da sessão de 12/11.
   **Jaison saiu da ZELT** (Felipe, 16/11/2026): os 22 imóveis que ele captou passaram para **ZELT** — no
   `DADOS` (`cap`) e nos relatórios (ficha, tabela, ranking, destaques, `EXEMPLO`); o nome dele saiu do
@@ -318,10 +318,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (31 payloads, 20.735.385 bytes):
+Hash de referência (32 payloads, 21.597.401 bytes):
 
 ```
-DF9C4822458EAF5CE3644860A3394205D69C70F0204B4D6EBC86A4D20C7F2003
+3DFC6BEDC895924EDE4EE56A9B441086359657D756D1218E176AD13CE1360095
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
