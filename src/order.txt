@@ -29,4 +29,3 @@ comparativo
 gerador
 simulador
 arquivos
-captacoes

@@ -43,7 +43,7 @@ HUB/
 ├─ .gitattributes      * -text  (impede LF→CRLF; o Windows tem autocrlf=true)
 └─ src/
    ├─ hub.html         shell do hub (84 KB). Marcador <!--@PAYLOADS@-->
-   ├─ order.txt        os 32 nomes, um por linha, NA ORDEM de injeção
+   ├─ order.txt        os 31 nomes, um por linha, NA ORDEM de injeção
    ├─ assets/fonts/    8 fontes TTF em base64, COMPARTILHADAS — nunca ler
    ├─ vendor/          pdf-lib (512 KB) e html2canvas (193 KB) — nunca ler
    ├─ tools/           ferramentas (arquivo único OU pasta)
@@ -251,7 +251,8 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   raiz do repo, fora do payload, e abrem em aba nova. Desde 20/10/2026 não tem card: abre pela
   caixinha de correspondência (`.hero-mail`, `data-tool="arquivos"`) no topo do hub, à esquerda
   de "Simulação e Pré Aprovação"; abaixo de 640px a caixinha mostra o nome ao lado do ícone.
-- **captacoes** — Captações × Angariações (entrou em 20/10/2026 no lugar do card de
+- **captacoes** — **fora do hub desde 09/12/2026** (Felipe pediu para remover): o card saiu do `hub.html` e o nome
+  saiu do `order.txt`; o fonte `tools/captacoes.html` ficou no repo. Para voltar, reponha os dois. Era Captações × Angariações (entrou em 20/10/2026 no lugar do card de
   arquivos): ranking por corretor de angariações vendidas, carteira, tempo de cadastro,
   qualidade, leads por imóvel e % sem procura. É o HTML que o Felipe manda, inteiro, mais o
   bloco de voltar ao hub (`SELETOR = "header img"`); os dados ficam no `const D` do próprio
@@ -324,10 +325,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 21.551.705 bytes):
+Hash de referência (31 payloads, 21.501.411 bytes):
 
 ```
-36DCDD6EFB4205BD8CC05D00E04FB337D76AEFE41815CD37229E17A576B423D1
+AA3B5F47A4FBE85DDD5E8D24F72CE5ED14EC6063392B8C73948B05E03EF5FD76
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
