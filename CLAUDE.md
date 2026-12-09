@@ -324,10 +324,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 21.550.613 bytes):
+Hash de referência (32 payloads, 21.551.705 bytes):
 
 ```
-C36D4A177FB1CA13E05BA848C28264ED38FCDF730992BEF4A03D0C60B94B6376
+36DCDD6EFB4205BD8CC05D00E04FB337D76AEFE41815CD37229E17A576B423D1
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
