@@ -325,10 +325,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (31 payloads, 21.501.411 bytes):
+Hash de referência (31 payloads, 21.501.495 bytes):
 
 ```
-AA3B5F47A4FBE85DDD5E8D24F72CE5ED14EC6063392B8C73948B05E03EF5FD76
+F328B7910E796A8844C5B01988AAF1EFFC6371CFF147B7FC94867CCEA6F67E29
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
@@ -652,7 +652,7 @@ número da unidade e o `entrega` do grupo substitui o da tabela (`"ENTREGUE"` vi
 para morar"). Quando a entrega difere entre blocos, o card usa a do bloco ainda em obra.
 
 O **Scire Fortaleza** (Scire, Fortaleza, entrou em 27/10/2026) foi o primeiro: Bloco B (Fase I)
-entregue e Bloco A com entrega 12/2026 (o card usa 12/2026). 11 unidades de 2 dormitórios,
+entregue e Bloco A com entrega 12/2026; **os dois blocos entregues em 10/12/2026** (Felipe), card ENTREGUE. 11 unidades de 2 dormitórios,
 regra dos Tulum. A condição fecha ao centavo nas duas partes:
 ato + chaves + pós-chaves + financiamento (80%) = valor com desconto, e tabela − desconto =
 valor. Na série de preços a
@@ -662,7 +662,7 @@ Scire não tem logo cadastrado.
 Só o **Scire Fortaleza** leva "Scire" no nome (pedido do Felipe em 27/10/2026): Norden, Solare e
 Terrasse ficam sem o prefixo nos cards, nas tabelas, nas séries e no `DRIVE_LINKS`.
 
-O **Norden** (Itoupava Norte, entrega 12/2026, mesmo dia) segue o mesmo modelo: 14
+O **Norden** (Itoupava Norte, entrega 12/2026, mesmo dia), **entregue em 10/12/2026** (Felipe; card ENTREGUE, grupos com `entrega: "ENTREGUE"`), segue o mesmo modelo: 14
 unidades de 2 dormitórios com 1 suíte, 3 no Bloco B (Fase I: ato 4% + 80x pós-chaves 16% +
 financiamento 80% em 31/10) e 11 no Bloco C (Fase II: ato 2,5% + chaves 1,5% + 80x 16% +
 financiamento 80% em 30/11). O empreendimento tem 3 blocos, mas o A não tem unidade na tabela.

@@ -7090,15 +7090,16 @@ const SALES_TABLES = {
       },
       {
         "ini": 3,
-        "titulo": "Bloco A — conclusão da obra prevista para novembro/2026",
+        "titulo": "Bloco A — obra concluída e entregue",
         "rotulo": "Bloco A",
         "sub": "Ato (1x) em 10/10/2026 + parcela de chaves (1x) em 10/11/2026 + 80 parcelas mensais pós-chaves a partir de 10/12/2026 + financiamento (1x) em 30/11/2026.",
         "parcelaRotulos": {
           "Parcela pós-chaves (76x / 80x)": "Parcela pós-chaves (80x)"
-        }
+        },
+        "entrega": "ENTREGUE"
       }
     ],
-    "note": "Scire Fortaleza, da Scire Empreendimentos, no bairro Fortaleza — tabela de outubro/2026: 11 unidades, 3 no Bloco B (Fase I, já entregue) e 8 no Bloco A (conclusão prevista para novembro/2026; entrega 12/2026). Todas de 2 dormitórios, de 55,86 a 60,72 m², com 1 vaga; as 1301, 1401 e 1501 do Bloco A têm suíte, as de 55,86 e 57,45 m² têm demi-suíte e as de 58,05 m² não têm. O pós-chaves é de 76 parcelas no Bloco B e de 80 no Bloco A, e o financiamento é pago em 1x em 30/11/2026. Empreendimento registrado sob o R-1 da matrícula 49.230 do Cartório de Registro de Imóveis de Blumenau. As parcelas mais o financiamento fecham o valor ao centavo.",
+    "note": "Scire Fortaleza, da Scire Empreendimentos, no bairro Fortaleza — tabela de outubro/2026: 11 unidades, 3 no Bloco B (Fase I, já entregue) e 8 no Bloco A (entregue em dezembro/2026). Todas de 2 dormitórios, de 55,86 a 60,72 m², com 1 vaga; as 1301, 1401 e 1501 do Bloco A têm suíte, as de 55,86 e 57,45 m² têm demi-suíte e as de 58,05 m² não têm. O pós-chaves é de 76 parcelas no Bloco B e de 80 no Bloco A, e o financiamento é pago em 1x em 30/11/2026. Empreendimento registrado sob o R-1 da matrícula 49.230 do Cartório de Registro de Imóveis de Blumenau. As parcelas mais o financiamento fecham o valor ao centavo.",
     "summary": {
       "tipoDefault": "Apartamento",
       "bits": [
@@ -7315,16 +7316,18 @@ const SALES_TABLES = {
         "ini": 0,
         "titulo": "Bloco B (Fase I)",
         "rotulo": "Bloco B",
-        "sub": "Ato (1x) em 10/10/2026 + 80 parcelas mensais pós-chaves a partir de 10/11/2026 + financiamento (1x) em 31/10/2026."
+        "sub": "Ato (1x) em 10/10/2026 + 80 parcelas mensais pós-chaves a partir de 10/11/2026 + financiamento (1x) em 31/10/2026.",
+        "entrega": "ENTREGUE"
       },
       {
         "ini": 3,
         "titulo": "Bloco C (Fase II)",
         "rotulo": "Bloco C",
-        "sub": "Ato (1x) em 10/10/2026 + parcela de chaves (1x) em 10/11/2026 + 80 parcelas mensais pós-chaves a partir de 10/12/2026 + financiamento (1x) em 30/11/2026."
+        "sub": "Ato (1x) em 10/10/2026 + parcela de chaves (1x) em 10/11/2026 + 80 parcelas mensais pós-chaves a partir de 10/12/2026 + financiamento (1x) em 30/11/2026.",
+        "entrega": "ENTREGUE"
       }
     ],
-    "note": "Norden, da Scire Empreendimentos, na Itoupava Norte — tabela de outubro/2026: 14 unidades, 3 no Bloco B (Fase I) e 11 no Bloco C (Fase II); o Bloco A não tem unidade na tabela. Entrega 12/2026. Todas de 2 dormitórios com 1 suíte, de 57,00 ou 58,60 m², com 1 vaga (as do Bloco B cobertas; a 102 do Bloco C descoberta). O financiamento é pago em 1x: em 31/10/2026 no Bloco B e em 30/11/2026 no Bloco C. As parcelas mais o financiamento fecham o valor ao centavo.",
+    "note": "Norden, da Scire Empreendimentos, na Itoupava Norte — tabela de outubro/2026: 14 unidades, 3 no Bloco B (Fase I) e 11 no Bloco C (Fase II); o Bloco A não tem unidade na tabela. Entregue em dezembro/2026 (os dois blocos). Todas de 2 dormitórios com 1 suíte, de 57,00 ou 58,60 m², com 1 vaga (as do Bloco B cobertas; a 102 do Bloco C descoberta). O financiamento é pago em 1x: em 31/10/2026 no Bloco B e em 30/11/2026 no Bloco C. As parcelas mais o financiamento fecham o valor ao centavo.",
     "summary": {
       "tipoDefault": "Apartamento",
       "bits": [
