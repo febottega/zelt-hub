@@ -147,6 +147,9 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   **Giliane saiu da ZELT** (Felipe, 02/12/2026): mesmo roteiro — os 13 imóveis dela passaram para ZELT
   no `DADOS` e nos relatórios, o nome saiu do `CAP_ROSTER` e do filtro, as avaliações que ela fez ficaram
   (script `giliane.js`, com os ajustes para o nome de 7 letras e para a linha dela ser a última das captações).
+  **Daniela saiu da ZELT** (Felipe, 10/12/2026): mesmo roteiro — os 36 imóveis dela no `DADOS` (37 registros nos
+  relatórios; um foi reavaliado) passaram para ZELT, o nome saiu do `CAP_ROSTER` e do filtro, as avaliações que ela fez
+  ficaram. O Captações já estava fora do hub e não foi mexido (script `daniela.js`).
   ZELT e Maria Helena ficam fora da tabela por corretor (`CV_FORA`), a pedido do Felipe; os
   imóveis deles continuam na visão geral e na busca.
 - **avaliacao** + 24 arquivados — relatórios semanais paginados; os antigos em `frozen/`.
@@ -325,10 +328,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (31 payloads, 21.501.495 bytes):
+Hash de referência (31 payloads, 21.496.951 bytes):
 
 ```
-F328B7910E796A8844C5B01988AAF1EFFC6371CFF147B7FC94867CCEA6F67E29
+25F25EC42EE8AC740EB97CF16CB649BEB6FC4CEECC4E4A39AEC310E5E8E64303
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
