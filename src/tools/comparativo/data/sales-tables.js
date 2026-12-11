@@ -5102,7 +5102,7 @@ const SALES_TABLES = {
   "Tulum - Studios": {
     "folderId": "15XiT_Sg4FvhcHBzDcaRLIrsZScNh_rpw",
     "source": "Tabela de vendas (Hill)",
-    "ref": "Tabela de 30/11/2026",
+    "ref": "Tabela de 11/12/2026",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -5557,7 +5557,7 @@ const SALES_TABLES = {
         "Disponível"
       ]
     ],
-    "note": "Unidades de 1 dormitório: 40 na tabela de 30/11/2026, todas disponíveis. Saiu a 1402 (49,55 m², que estava reservada); os preços não mudaram. Em novembro tinha saído a 1409. A 505, com 70,66 m², e a 1302 e a 1402, com 49,55 m², são de 1 dormitório, maiores que os studios de 34 a 36 m², e puxam a faixa de área desta tabela. Os apartamentos de 2 dormitórios estão na tabela \"Tulum - 2 dormitórios\". A tabela de 30/11/2026 tem 59 unidades nas duas tipologias: 57 disponíveis e 2 reservadas. Condição: o total em 72x, pago durante a obra direto com a construtora — entrada de 15% + 72 parcelas mensais + 6 reforços, que somam o total com diferença de no máximo R$ 0,38 (arredondamento das parcelas). Quitando na entrega das chaves, desconto de 6,09% sobre o total em 72x; quitando à vista, desconto de 13,04%. Desde novembro/2026 a tabela da construtora não traz mais a coluna de valor à vista, só o percentual; as colunas \"À vista\" e \"Na entrega das chaves\" são calculadas aqui: à vista = total em 72x ÷ 1,15 (13,04% de desconto) e chaves = à vista + 8% (6,09% de desconto), a mesma regra que a construtora usava quando publicava os valores. O card do comparativo usa o total em 72x. Valores já com uma vaga de garagem inclusa, de cerca de 11 m² de área privativa; vagas reservadas podem ser negociadas em conversa com a construtora. Lançamento exclusivo ZELT; a tabela 00 é de setembro/2026. Entrega prevista: dezembro/2030.",
+    "note": "Unidades de 1 dormitório: 40 na tabela de 11/12/2026, todas disponíveis, as mesmas e com os mesmos preços da de 30/11/2026. Na de 30/11 tinha saído a 1402 (49,55 m², que estava reservada). Em novembro tinha saído a 1409. A 505, com 70,66 m², e a 1302 e a 1402, com 49,55 m², são de 1 dormitório, maiores que os studios de 34 a 36 m², e puxam a faixa de área desta tabela. Os apartamentos de 2 dormitórios estão na tabela \"Tulum - 2 dormitórios\". A tabela de 11/12/2026 tem 58 unidades nas duas tipologias, todas disponíveis. Condição: o total em 72x, pago durante a obra direto com a construtora — entrada de 15% + 72 parcelas mensais + 6 reforços, que somam o total com diferença de no máximo R$ 0,38 (arredondamento das parcelas). Quitando na entrega das chaves, desconto de 6,09% sobre o total em 72x; quitando à vista, desconto de 13,04%. Desde novembro/2026 a tabela da construtora não traz mais a coluna de valor à vista, só o percentual; as colunas \"À vista\" e \"Na entrega das chaves\" são calculadas aqui: à vista = total em 72x ÷ 1,15 (13,04% de desconto) e chaves = à vista + 8% (6,09% de desconto), a mesma regra que a construtora usava quando publicava os valores. O card do comparativo usa o total em 72x. Valores já com uma vaga de garagem inclusa, de cerca de 11 m² de área privativa; vagas reservadas podem ser negociadas em conversa com a construtora. Lançamento exclusivo ZELT; a tabela 00 é de setembro/2026. Entrega prevista: dezembro/2030.",
     "summary": {
       "tipoDefault": "Studio (1 dormitório)",
       "situacao": "Disponível",
@@ -5603,7 +5603,7 @@ const SALES_TABLES = {
   "Tulum - 2 dormitórios": {
     "folderId": "15XiT_Sg4FvhcHBzDcaRLIrsZScNh_rpw",
     "source": "Tabela de vendas (Hill)",
-    "ref": "Tabela de 30/11/2026",
+    "ref": "Tabela de 11/12/2026",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -5626,7 +5626,7 @@ const SALES_TABLES = {
         "R$ 86.582,06",
         "R$ 3.928,26",
         "R$ 34.632,83",
-        "Reservada"
+        "Disponível"
       ],
       [
         "502",
@@ -5739,17 +5739,6 @@ const SALES_TABLES = {
         "Disponível"
       ],
       [
-        "1102",
-        "65,19 m²",
-        "R$ 628.366,41",
-        "R$ 581.820,75",
-        "R$ 669.093,86",
-        "R$ 100.364,08",
-        "R$ 4.553,56",
-        "R$ 40.145,63",
-        "Reservada (vaga 29, simples)"
-      ],
-      [
         "1106",
         "65,19 m²",
         "R$ 628.366,41",
@@ -5827,7 +5816,7 @@ const SALES_TABLES = {
         "Disponível"
       ]
     ],
-    "note": "Apartamentos de 2 dormitórios: 19 na tabela de 30/11/2026, 17 disponíveis e 2 reservados — 501 e 1102 (vaga 29, simples). As mesmas unidades, e só a 1102 mudou de preço: subiu 2,41%, de R$ 653.350,48 para R$ 669.093,86 no total em 72x. Na tabela de novembro só tinha mudado a 701 subiu 10,84%, de R$ 574.904,90 para R$ 637.243,98 no total em 72x (de R$ 9.736 para R$ 10.792/m²) — a mesma alta que a 506 e a 602 tiveram em 19/10/2026. Em 19/10/2026 entrou a 1401 e subiram a 506 e a 602 (+10,84%) e a 607 (+2,41%); em 30/09/2026 entraram 506, 602, 607, 701 e 1102 e saiu o 707. O 506 tem 91,70 m² (área confirmada pelo Felipe em 30/09/2026), bem acima dos 59 a 81 m² dos outros, e entra no card como as demais — é ela que leva a faixa de área até 91,70 m². Em 11/09/2026 as unidades 505, 1302 e 1402 saíram daqui para a tabela de 1 dormitório. Os studios estão na tabela \"Tulum - Studios\". Condição: o total em 72x, pago durante a obra direto com a construtora — entrada de 15% + 72 parcelas mensais + 6 reforços, que somam o total com diferença de no máximo R$ 0,38 (arredondamento das parcelas). Quitando na entrega das chaves, desconto de 6,09% sobre o total em 72x; quitando à vista, desconto de 13,04%. Desde novembro/2026 a tabela da construtora não traz mais a coluna de valor à vista, só o percentual; as colunas \"À vista\" e \"Na entrega das chaves\" são calculadas aqui: à vista = total em 72x ÷ 1,15 (13,04% de desconto) e chaves = à vista + 8% (6,09% de desconto), a mesma regra que a construtora usava quando publicava os valores. O card do comparativo usa o total em 72x. Valores já com uma vaga de garagem inclusa, de cerca de 11 m² de área privativa; vagas reservadas podem ser negociadas em conversa com a construtora. Lançamento exclusivo ZELT; a tabela 00 é de setembro/2026. Entrega prevista: dezembro/2030.",
+    "note": "Apartamentos de 2 dormitórios: 18 na tabela de 11/12/2026, todos disponíveis. Saiu a 1102 (65,19 m², que estava reservada) e a 501, que estava reservada, voltou a ficar disponível; os preços não mudaram. Na tabela de 30/11/2026 só a 1102 tinha mudado de preço: subiu 2,41%, de R$ 653.350,48 para R$ 669.093,86 no total em 72x. Na tabela de novembro só tinha mudado a 701 subiu 10,84%, de R$ 574.904,90 para R$ 637.243,98 no total em 72x (de R$ 9.736 para R$ 10.792/m²) — a mesma alta que a 506 e a 602 tiveram em 19/10/2026. Em 19/10/2026 entrou a 1401 e subiram a 506 e a 602 (+10,84%) e a 607 (+2,41%); em 30/09/2026 entraram 506, 602, 607, 701 e 1102 e saiu o 707. O 506 tem 91,70 m² (área confirmada pelo Felipe em 30/09/2026), bem acima dos 59 a 81 m² dos outros, e entra no card como as demais — é ela que leva a faixa de área até 91,70 m². Em 11/09/2026 as unidades 505, 1302 e 1402 saíram daqui para a tabela de 1 dormitório. Os studios estão na tabela \"Tulum - Studios\". Condição: o total em 72x, pago durante a obra direto com a construtora — entrada de 15% + 72 parcelas mensais + 6 reforços, que somam o total com diferença de no máximo R$ 0,38 (arredondamento das parcelas). Quitando na entrega das chaves, desconto de 6,09% sobre o total em 72x; quitando à vista, desconto de 13,04%. Desde novembro/2026 a tabela da construtora não traz mais a coluna de valor à vista, só o percentual; as colunas \"À vista\" e \"Na entrega das chaves\" são calculadas aqui: à vista = total em 72x ÷ 1,15 (13,04% de desconto) e chaves = à vista + 8% (6,09% de desconto), a mesma regra que a construtora usava quando publicava os valores. O card do comparativo usa o total em 72x. Valores já com uma vaga de garagem inclusa, de cerca de 11 m² de área privativa; vagas reservadas podem ser negociadas em conversa com a construtora. Lançamento exclusivo ZELT; a tabela 00 é de setembro/2026. Entrega prevista: dezembro/2030.",
     "summary": {
       "tipoDefault": "Apartamento 2 dormitórios",
       "situacao": "Disponível",

@@ -1200,7 +1200,7 @@ const PRICE_HISTORY = {
     },
   "Tulum - Studios": {
    datas: ["2026-09","2026-10","2026-11","2026-12"],
-   fontes: ["Tabela set/2026 · tabela 00 (lançamento)","Tabela out/2026 · situação de 19/10","Tabela nov/2026","Tabela de 30/11/2026"],
+   fontes: ["Tabela set/2026 · tabela 00 (lançamento)","Tabela out/2026 · situação de 19/10","Tabela nov/2026","Tabelas de 30/11 e 11/12/2026"],
    obs: "Studios de 1 dormitório do Tulum, 9 das 42 disponíveis. Base: o total em 72x, a mesma dos cards e a mesma regra das outras séries (o total da condição principal). Só existe um levantamento até agora — a tabela 00, de lançamento, de setembro/2026 —, então ainda não há variação para medir: a aba compara a mesma unidade entre tabelas e precisa de dois pontos. O empreendimento entra na comparação quando chegar a tabela de outubro. A amostra não é a tabela inteira: são unidades escolhidas para cobrir todas as áreas do tipo, os extremos de preço e o maior espalhamento de andares, do jeito que as outras séries longas fazem. Preço de tabela fechada com uma vaga inclusa; o total não é indexado ao CUB, só as parcelas. Em out/2026 (situação de 19/10) os preços se repetiram em todas as unidades. Em nov/2026 nenhum studio mudou de preço, e na tabela de 30/11/2026 também não (só saiu a 1402, que estava reservada).",
    unidades: {
     "504": [368501.4,368501.4,368501.4,368501.4],
@@ -1216,7 +1216,7 @@ const PRICE_HISTORY = {
   },
   "Tulum - 2 dormitórios": {
    datas: ["2026-09","2026-10","2026-11","2026-12"],
-   fontes: ["Tabela set/2026 · tabela 00 (lançamento)","Tabela out/2026 · situação de 19/10","Tabela nov/2026","Tabela de 30/11/2026"],
+   fontes: ["Tabela set/2026 · tabela 00 (lançamento)","Tabela out/2026 · situação de 19/10","Tabela nov/2026","Tabelas de 30/11 e 11/12/2026"],
    obs: "Apartamentos de 2 dormitórios do Tulum, 5 dos 14 disponíveis. Base: o total em 72x, a mesma dos cards e a mesma regra das outras séries (o total da condição principal). Só existe um levantamento até agora — a tabela 00, de lançamento, de setembro/2026 —, então ainda não há variação para medir: a aba compara a mesma unidade entre tabelas e precisa de dois pontos. O empreendimento entra na comparação quando chegar a tabela de outubro. A amostra não é a tabela inteira: são unidades escolhidas para cobrir todas as áreas do tipo, os extremos de preço e o maior espalhamento de andares, do jeito que as outras séries longas fazem. Preço de tabela fechada com uma vaga inclusa; o total não é indexado ao CUB, só as parcelas. Em out/2026 (situação de 19/10) entraram na série 506, 602 e 607, as três que subiram de preço (+10,84%, +10,84% e +2,41%), e a 1401, que entrou na tabela; as cinco originais ficaram iguais e a 707 saiu da tabela em 30/09. Em nov/2026 só a 701 mudou: +10,84%, a mesma alta que a 506 e a 602 tiveram em outubro — por isso ela entrou na amostra, com o valor de outubro. Na tabela de 30/11/2026 só a 1102, reservada, mudou: +2,41% (R$ 653.350,48 para R$ 669.093,86); entrou na amostra pelo mesmo motivo, com o valor de novembro.",
    unidades: {
     "507": [630213.8,630213.8,630213.8,630213.8],
