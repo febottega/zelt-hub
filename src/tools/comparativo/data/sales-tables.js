@@ -1963,7 +1963,7 @@ const SALES_TABLES = {
   "Princess Tower": {
     "folderId": "1GCOItkxK0vCnbI1yKp_ACFwy7XekOJfk",
     "source": "Planilha de valores e condições (Speranzini)",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -2127,16 +2127,6 @@ const SALES_TABLES = {
         "R$ 1.089.000,00"
       ],
       [
-        "1302",
-        "118,95 m²",
-        "—",
-        "3",
-        "R$ 150.000,00",
-        "R$ 36.000,00",
-        "R$ 10.120,00",
-        "R$ 1.089.000,00"
-      ],
-      [
         "1401",
         "118,51 m²",
         "—",
@@ -2204,16 +2194,6 @@ const SALES_TABLES = {
         "R$ 133.000,00",
         "R$ 30.000,00",
         "R$ 7.373,33",
-        "R$ 836.000,00"
-      ],
-      [
-        "703",
-        "118,51 m²",
-        "—",
-        "3",
-        "R$ 140.000,00",
-        "R$ 30.000,00",
-        "R$ 7.280,00",
         "R$ 836.000,00"
       ],
       [
@@ -2297,7 +2277,7 @@ const SALES_TABLES = {
         "R$ 1.155.000,00"
       ]
     ],
-    "note": "Tabela a preço fechado de novembro/2026 — restam 32 unidades. Em relação a setembro saíram a 701 e a 1003; os preços seguem iguais. Mudou a condição: entrada + 5 reforços semestrais (jun/27, dez/27, jun/28, dez/28 e jun/29) + 75 parcelas, no lugar de 6 reforços (de dez/26 a jun/29). Os reforços ficaram maiores e somam o mesmo: R$ 36.000,00 nos finais 01 e 02 (eram 6 de R$ 30.000,00) e R$ 30.000,00 nos finais 03 e 04 (eram 6 de R$ 25.000,00); entrada e parcela não mudaram. Parcelas corrigidas pela variação do CUB ponderado, no dia 05 do mês seguinte. Entrega prevista: dezembro/2029. Preço com 01 vaga dupla + 01 vaga simples; para 03 vagas simples acrescentar R$ 25.000,00 no preço final. Vagas sujeitas a disponibilidade; as vagas 51 e 52 ficam no pavimento térreo. As áreas foram mantidas da revisão de abril/2026, porque as tabelas seguintes não trazem coluna de área. Unidades sujeitas a conferência no fechamento, há vários corretores negociando.",
+    "note": "Tabela a preço fechado de dezembro/2026 — restam 30 unidades. Em relação a novembro saíram a 703 e a 1302; os preços e a condição seguem iguais. De setembro para novembro tinham saído a 701 e a 1003. Em novembro mudou a condição: entrada + 5 reforços semestrais (jun/27, dez/27, jun/28, dez/28 e jun/29) + 75 parcelas, no lugar de 6 reforços (de dez/26 a jun/29). Os reforços ficaram maiores e somam o mesmo: R$ 36.000,00 nos finais 01 e 02 (eram 6 de R$ 30.000,00) e R$ 30.000,00 nos finais 03 e 04 (eram 6 de R$ 25.000,00); entrada e parcela não mudaram. Parcelas corrigidas pela variação do CUB ponderado, no dia 05 do mês seguinte. Entrega prevista: dezembro/2029. Preço com 01 vaga dupla + 01 vaga simples; para 03 vagas simples acrescentar R$ 25.000,00 no preço final. Vagas sujeitas a disponibilidade; as vagas 51 e 52 ficam no pavimento térreo. As áreas foram mantidas da revisão de abril/2026, porque as tabelas seguintes não trazem coluna de área. Unidades sujeitas a conferência no fechamento, há vários corretores negociando.",
     "summary": {
       "bits": [
         {
