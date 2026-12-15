@@ -1683,7 +1683,7 @@ const SALES_TABLES = {
   "Sunset Boulevard": {
     "folderId": "1d5VUoalANoJlegsMHvKhcIdP0IILacIP",
     "source": "Tabela da construtora (Speranzini)",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -1694,14 +1694,6 @@ const SALES_TABLES = {
       "Valor total"
     ],
     "rows": [
-      [
-        "502",
-        "156,20 m²",
-        "R$ 280.000,00",
-        "R$ 130.000,00",
-        "R$ 14.615,38",
-        "R$ 1.360.000,00"
-      ],
       [
         "602",
         "156,20 m²",
@@ -1815,7 +1807,7 @@ const SALES_TABLES = {
         "R$ 1.694.000,00"
       ]
     ],
-    "note": "Tabela de novembro/2026 — 15 unidades, todas com 156,20 m² de área privativa, as mesmas de setembro e com os mesmos preços (congelados desde abril). Mudou a condição: entrada de R$ 280.000,00 + um reforço de R$ 130.000,00 em jun/27 + 65 parcelas, no lugar de R$ 250.000,00 + dois reforços de R$ 100.000,00 (dez/26 e jun/27) + 65 parcelas — no 602, por exemplo, a parcela foi de R$ 14.000,00 para R$ 14.615,38. Entrada + reforço + 65 parcelas devolvem o total em todas as linhas (diferença máxima de R$ 0,30, arredondamento da parcela). Entrega prevista: novembro/2027. Preço dos apartamentos com 01 vaga dupla, 01 vaga simples e 01 box; para 03 vagas simples de garagem e box, acrescentar R$ 30.000,00 no preço final. Depósitos independentes: 21, 22, 23, 24, 25, 26 e 28. Vagas simples sobrando: 89 e 90. Vagas em vermelho na tabela original são para 2 veículos (gaveta); sujeitas a disponibilidade. A área privativa foi mantida da revisão anterior, porque a tabela nova não traz coluna de área.",
+    "note": "Tabela de dezembro/2026 — 14 unidades, todas com 156,20 m² de área privativa. Em relação a novembro saiu a 502; os preços (congelados desde abril) e a condição seguem iguais. Em novembro mudou a condição: entrada de R$ 280.000,00 + um reforço de R$ 130.000,00 em jun/27 + 65 parcelas, no lugar de R$ 250.000,00 + dois reforços de R$ 100.000,00 (dez/26 e jun/27) + 65 parcelas — no 602, por exemplo, a parcela foi de R$ 14.000,00 para R$ 14.615,38. Entrada + reforço + 65 parcelas devolvem o total em todas as linhas (diferença máxima de R$ 0,30, arredondamento da parcela). Entrega prevista: novembro/2027. Preço dos apartamentos com 01 vaga dupla, 01 vaga simples e 01 box; para 03 vagas simples de garagem e box, acrescentar R$ 30.000,00 no preço final. Depósitos independentes: 21, 22, 23, 24, 25, 26 e 28. Vagas simples sobrando: 89 e 90. Vagas em vermelho na tabela original são para 2 veículos (gaveta); sujeitas a disponibilidade. A área privativa foi mantida da revisão anterior, porque a tabela nova não traz coluna de área.",
     "summary": {
       "bits": [
         {
