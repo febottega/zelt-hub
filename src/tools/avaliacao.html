@@ -2206,7 +2206,7 @@ function localPublico(s, code){
   var cod = String(code||'').toUpperCase();
   if(/^(AP|CO|TE)/.test(cod)){
     var semTipo = rest.filter(function(p){ return !tipo.test(p); });
-    if(semTipo.length >= 2) return semTipo.slice(0, -1).join(' · ');
+    if(semTipo.length >= 2) return semTipo.join(' · ');
   }
   return rest.join(' · ');
 }

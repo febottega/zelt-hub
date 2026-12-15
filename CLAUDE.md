@@ -142,7 +142,8 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   **A ficha usa o `localPublico`** (relatórios desde 17/11), que montava o endereço jogando fora o primeiro trecho
   por ser a rua; sem rua, a ficha do 15/12 perdia o condomínio. Em 15/12/2026 a função passou a tirar o primeiro
   trecho só quando ele é rua, no atual e nos quatro congelados que a têm (script `localpub.js`). Semana nova: confira
-  se o relatório veio com o `localPublico` antigo e reaplique o script.
+  se o relatório veio com o `localPublico` antigo e reaplique o script. O do 15/12 também tirava o bairro dos aptos e
+  terrenos (`semTipo.slice(0, -1)`); o Felipe quer **condomínio · bairro** (15/12/2026), então virou `semTipo.join`.
   **Jaison saiu da ZELT** (Felipe, 16/11/2026): os 22 imóveis que ele captou passaram para **ZELT** — no
   `DADOS` (`cap`) e nos relatórios (ficha, tabela, ranking, destaques, `EXEMPLO`); o nome dele saiu do
   `CAP_ROSTER` e do filtro de captador. **As avaliações que ele fez nos imóveis dos outros ficaram** (`AVALIACOES`,
@@ -332,10 +333,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.732.535 bytes):
+Hash de referência (32 payloads, 22.732.519 bytes):
 
 ```
-AFCDB6EA5434CE0867B9618FEA6760072194E5E2824DD8F35FDB06940F79D083
+BD14726336F85EF33E07FEAFC78E1AB202D3636E3A076B5EE4380A5D0C3113E9
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
