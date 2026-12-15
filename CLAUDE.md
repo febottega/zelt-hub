@@ -43,11 +43,11 @@ HUB/
 ├─ .gitattributes      * -text  (impede LF→CRLF; o Windows tem autocrlf=true)
 └─ src/
    ├─ hub.html         shell do hub (84 KB). Marcador <!--@PAYLOADS@-->
-   ├─ order.txt        os 31 nomes, um por linha, NA ORDEM de injeção
+   ├─ order.txt        os 32 nomes, um por linha, NA ORDEM de injeção
    ├─ assets/fonts/    8 fontes TTF em base64, COMPARTILHADAS — nunca ler
    ├─ vendor/          pdf-lib (512 KB) e html2canvas (193 KB) — nunca ler
    ├─ tools/           ferramentas (arquivo único OU pasta)
-   └─ frozen/          25 relatórios históricos em base64 — nunca ler; editar só por script
+   └─ frozen/          26 relatórios históricos em base64 — nunca ler; editar só por script
 ```
 
 **`src/frozen/` não é intocável, é ilegível.** Cada `.b64` é uma linha de 500 a
@@ -131,7 +131,7 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   "Rua X · Maison · Bairro"; Ap/Apto/Sl/Lt/Lote com número somem, "Casa 02"/"Sobrado 01"/"Loft 02 e 03"
   ficam só "Casa"/"Sobrado"/"Loft". O nome do prédio fica, mesmo com número ("Hugel 642"). Valeu no
   `DADOS` (`e` e `cm`; `cm` pode ficar vazio) e no `local` do `DETALHES` e no `.dw-loc` do relatório atual
-  e dos 20 congelados que têm endereço (o 16/06 não tem). Os relatórios novos deveriam vir assim, mas o de 17/11, o de 24/11, o de 01/12 e o de 08/12 vieram com número (e o de 17/11 com captador Jaison; o de 08/12 com Jaison e Giliane no `CAP_ROSTER` e no filtro): a limpeza e a troca entraram no script da semana (`av1711-aplica.js`, que também pega "Ap102" sem espaço);
+  e dos 20 congelados que têm endereço (o 16/06 não tem). Os relatórios novos deveriam vir assim, mas o de 17/11, o de 24/11, o de 01/12, o de 08/12 e o de 15/12 vieram com número (o de 15/12 também com a rua e com Daniela, Giliane e Jaison no `CAP_ROSTER` e no filtro) (e o de 17/11 com captador Jaison; o de 08/12 com Jaison e Giliane no `CAP_ROSTER` e no filtro): a limpeza e a troca entraram no script da semana (`av1711-aplica.js`, que também pega "Ap102" sem espaço);
   confira antes de emendar o `DADOS`. Script: `oculta.js`, no scratchpad da sessão de 12/11.
   **Endereço sem rua** (Felipe, 08/12/2026): a rua também saiu, de todos os imóveis — no `DADOS` o `e` ficou `""` (o
   painel junta `[e, cm]` com `filter(Boolean)`), e no `local`/`.dw-loc` do relatório atual e dos congelados o primeiro
@@ -152,7 +152,7 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   ficaram. O Captações já estava fora do hub e não foi mexido (script `daniela.js`).
   ZELT e Maria Helena ficam fora da tabela por corretor (`CV_FORA`), a pedido do Felipe; os
   imóveis deles continuam na visão geral e na busca.
-- **avaliacao** + 24 arquivados — relatórios semanais paginados; os antigos em `frozen/`.
+- **avaliacao** + 25 arquivados — relatórios semanais paginados; os antigos em `frozen/`.
   Desde 26/10/2026 as abas "Relatório / Comparativo" de cada relatório (`.tabbar`, radios
   `#rad-rel`/`#rad-cmp`) e o `#tab-comparativo` ficam escondidos: o painel emenda o
   `CSS_SEM_CMP` no texto do HTML ao abrir (`semComparativo`), o que vale também para os arquivados.
@@ -328,10 +328,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (31 payloads, 21.497.099 bytes):
+Hash de referência (32 payloads, 22.731.499 bytes):
 
 ```
-C08AB44362F44CBF03961F6F4A322B013B1D9D00C285303DE75DD1185A63936D
+81D22B60BAC7A6BD2F742F92681B9642E0F6B873A4695444A18AC46E9BEA1FE2
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
