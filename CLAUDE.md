@@ -139,6 +139,10 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   ficam só com o condomínio: "Terreno · High Park", "Loft · Edifício One", "Cobertura · Vale do Loire" e "Torre A · San
   Paolo" viraram o nome sozinho. Casa em condomínio segue "Casa · Golden Park". Semana nova: tire a rua antes de emendar
   (script `semrua.js`, scratchpad da sessão de 08/12).
+  **A ficha usa o `localPublico`** (relatórios desde 17/11), que montava o endereço jogando fora o primeiro trecho
+  por ser a rua; sem rua, a ficha do 15/12 perdia o condomínio. Em 15/12/2026 a função passou a tirar o primeiro
+  trecho só quando ele é rua, no atual e nos quatro congelados que a têm (script `localpub.js`). Semana nova: confira
+  se o relatório veio com o `localPublico` antigo e reaplique o script.
   **Jaison saiu da ZELT** (Felipe, 16/11/2026): os 22 imóveis que ele captou passaram para **ZELT** — no
   `DADOS` (`cap`) e nos relatórios (ficha, tabela, ranking, destaques, `EXEMPLO`); o nome dele saiu do
   `CAP_ROSTER` e do filtro de captador. **As avaliações que ele fez nos imóveis dos outros ficaram** (`AVALIACOES`,
@@ -328,10 +332,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.731.499 bytes):
+Hash de referência (32 payloads, 22.732.535 bytes):
 
 ```
-81D22B60BAC7A6BD2F742F92681B9642E0F6B873A4695444A18AC46E9BEA1FE2
+AFCDB6EA5434CE0867B9618FEA6760072194E5E2824DD8F35FDB06940F79D083
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que

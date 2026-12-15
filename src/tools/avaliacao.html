@@ -2182,7 +2182,8 @@ var DETALHES = {
 };
 function localPublico(s, code){
   if(!s) return s;
-  var parts = String(s).split(/\s*·\s*/).slice(1), rest = [];
+  var parts = String(s).split(/\s*·\s*/), rest = [];
+  if(/^(rua|r\.|avenida|av\.?|alameda|al\.|rodovia|rod\.|travessa|tv\.|servid[aã]o|estrada|via|rotat[oó]ria|largo|pra[cç]a)(\s|$)/i.test(parts[0])) parts = parts.slice(1);
   var unidade = /^(ap|apto|apt|apartamento|sl|sala|salas|casa|lt|lote|lotes|loft|loja|sobrado|cobertura|unidade|box|galp[aã]o)(?=[\s\d.\-\/]|$)/i;
   var tipo = /^(terreno|casa( geminada| comercial)?|sobrado|loft|pr[eé]dio( comercial)?|galp[aã]o|ch[aá]cara|s[ií]tio|sala|loja|cobertura)$/i;
   for(var i=0;i<parts.length;i++){
