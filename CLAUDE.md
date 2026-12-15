@@ -148,6 +148,9 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   saiu — do `AVALIACOES` e do consenso no `EXEMPLO` (o `gerar()` refaz a página dele no load), que ficou na média dos 6
   (R$ 1.175.000, gap −6,0%, leve ajuste); no painel, o registro e o KPI da semana. A nota ficou a de 7, porque as notas
   individuais não vêm no relatório. Script `cintia2338.js`.
+  O relatório de 15/12 foi refeito no mesmo dia com 9 corretores (Vanessa Hostin e Rafael Krüger responderam depois): a semana
+  foi trocada no lugar (sem arquivar) e o CA2338 ficou na média dos 8 sem a Cíntia, R$ 1.187.500, gap −5,0%, leve ajuste.
+  O relatório novo já veio com o `semTipo.join`, mas com o `localPublico` antigo. Script `av1512b.js`.
   **Jaison saiu da ZELT** (Felipe, 16/11/2026): os 22 imóveis que ele captou passaram para **ZELT** — no
   `DADOS` (`cap`) e nos relatórios (ficha, tabela, ranking, destaques, `EXEMPLO`); o nome dele saiu do
   `CAP_ROSTER` e do filtro de captador. **As avaliações que ele fez nos imóveis dos outros ficaram** (`AVALIACOES`,
@@ -337,10 +340,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.732.799 bytes):
+Hash de referência (32 payloads, 22.751.815 bytes):
 
 ```
-C6444C51337ACEB9215FEBAD49B4DCA656B58FFE30E7284A6FCCC00BFBE7708D
+A7F57ECE4004128BD83412983FC10524A8FDE09A9BCC13A117245D78AC1F4AF1
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
