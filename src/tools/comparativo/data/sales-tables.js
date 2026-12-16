@@ -329,7 +329,7 @@ const SALES_TABLES = {
   },
   "Villa Toscana": {
     "source": "Tabela da construtora (Andraus)",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -347,37 +347,37 @@ const SALES_TABLES = {
         "1201",
         "2 vagas",
         "106,24 m²",
-        "R$ 995.751,26",
-        "R$ 1.075.411,36",
-        "R$ 376.393,98",
-        "R$ 64.524,68",
-        "R$ 16.848,11",
+        "R$ 995.634,69",
+        "R$ 1.079.605,47",
+        "R$ 377.861,91",
+        "R$ 64.776,33",
+        "R$ 16.913,82",
         "Disponível"
       ],
       [
         "1203",
         "3 vagas",
         "106,91 m²",
-        "R$ 1.054.430,52",
-        "R$ 1.138.784,96",
-        "R$ 398.574,73",
-        "R$ 68.327,10",
-        "R$ 17.840,96",
+        "R$ 1.058.542,79",
+        "R$ 1.143.226,22",
+        "R$ 400.129,18",
+        "R$ 68.593,57",
+        "R$ 17.910,54",
         "Revenda"
       ],
       [
         "1402",
         "4 vagas",
         "287,93 m²",
-        "R$ 3.522.744,68",
-        "R$ 3.804.564,26",
-        "R$ 1.331.597,49",
-        "R$ 228.273,86",
-        "R$ 59.604,84",
+        "R$ 3.536.483,39",
+        "R$ 3.819.402,06",
+        "R$ 1.336.790,72",
+        "R$ 229.164,12",
+        "R$ 59.837,30",
         "Disponível"
       ]
     ],
-    "note": "Villa Toscana Residence Club (entregue). Parcelas corrigidas por INPC-IBGE + 0,90% a.m., vencimento dia 8. Liberado financiamento bancário. Aceita automóvel como parte do pagamento. Vaga extra: R$ 70.000,00 (consultar disponibilidade). Apto tipo: 106,91 m² privativos + 66,20 m² de comum = 173,11 m², mais 31,09 m² de duas vagas — total aprox. 204,20 m². Cobertura Duplex 1402: boxes 44/44A/44B/44C, 287,93 m² privativos, área total aprox. 523,92 m² com as quatro vagas. Em outubro/2026 as mesmas unidades, com todos os valores 0,41% acima de setembro e entrada (35%) e anuais (6%) fechando ao centavo sobre o parcelado. Em novembro/2026 as mesmas três unidades, com todos os valores 0,35% acima de outubro. A coluna \"30 parcelas\" é o saldo de 47% dividido por 30 (calculada, não vem impressa na tabela); entrada + 3 anuais + 30 parcelas devolvem o parcelado com diferença de no máximo R$ 0,13, do arredondamento.",
+    "note": "Villa Toscana Residence Club (entregue). Parcelas corrigidas por INPC-IBGE + 0,90% a.m., vencimento dia 8. Liberado financiamento bancário. Aceita automóvel como parte do pagamento. Vaga extra: R$ 70.000,00 (consultar disponibilidade). Apto tipo: 106,91 m² privativos + 66,20 m² de comum = 173,11 m², mais 31,09 m² de duas vagas — total aprox. 204,20 m². Cobertura Duplex 1402: boxes 44/44A/44B/44C, 287,93 m² privativos, área total aprox. 523,92 m² com as quatro vagas. Em outubro/2026 as mesmas unidades, com todos os valores 0,41% acima de setembro e entrada (35%) e anuais (6%) fechando ao centavo sobre o parcelado. Em novembro/2026 as mesmas três unidades, com todos os valores 0,35% acima de outubro. Em dezembro/2026 as mesmas três, com o parcelado 0,39% acima de novembro; o à vista subiu 0,39% na 1203 e na 1402 e ficou praticamente igual na 1201 (−0,01%). Bônus de R$ 10.000,00 ao corretor responsável pela venda. A coluna \"30 parcelas\" é o saldo de 47% dividido por 30 (calculada, não vem impressa na tabela); entrada + 3 anuais + 30 parcelas devolvem o parcelado com diferença de no máximo R$ 0,13, do arredondamento.",
     "summary": {
       "bits": [
         {
@@ -417,7 +417,7 @@ const SALES_TABLES = {
   },
   "Grand Park": {
     "source": "Tabela da construtora (Andraus)",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -435,15 +435,15 @@ const SALES_TABLES = {
         "1803",
         "2 vagas",
         "111,09 m²",
-        "R$ 1.081.561,47",
-        "R$ 1.168.086,39",
-        "R$ 408.830,24",
-        "R$ 70.085,18",
-        "R$ 18.300,02",
+        "R$ 998.779,56",
+        "R$ 1.172.641,92",
+        "R$ 410.424,67",
+        "R$ 70.358,52",
+        "R$ 18.371,39",
         "Revenda"
       ]
     ],
-    "note": "Grand Park Residence Club (entregue). Parcelas corrigidas por INPC-IBGE + 0,90% a.m., vencimento dia 8. Liberado financiamento bancário. A cobertura 1801 foi vendida em agosto/2026 — restou apenas o apto tipo 1803, em revenda. Apto tipo (5º ao 17º pav.): 111,09 m² privativos + 25,82 m² das duas vagas + 67,36 m² de área comum, total aprox. 204,27 m². A cobertura 1801 tinha 222,18 m² privativos e área total aprox. 376,20 m². Em outubro/2026 a mesma unidade, com todos os valores 0,41% acima de setembro e entrada (35%) e anuais (6%) fechando ao centavo sobre o parcelado. Em novembro/2026 a mesma unidade, com todos os valores 0,35% acima de outubro. A coluna \"30 parcelas\" é o saldo de 47% dividido por 30 (calculada, não vem impressa na tabela); entrada + 3 anuais + 30 parcelas devolvem o parcelado com diferença de R$ 0,01.",
+    "note": "Grand Park Residence Club (entregue). Parcelas corrigidas por INPC-IBGE + 0,90% a.m., vencimento dia 8. Liberado financiamento bancário. A cobertura 1801 foi vendida em agosto/2026 — restou apenas o apto tipo 1803, em revenda. Apto tipo (5º ao 17º pav.): 111,09 m² privativos + 25,82 m² das duas vagas + 67,36 m² de área comum, total aprox. 204,27 m². A cobertura 1801 tinha 222,18 m² privativos e área total aprox. 376,20 m². Em outubro/2026 a mesma unidade, com todos os valores 0,41% acima de setembro e entrada (35%) e anuais (6%) fechando ao centavo sobre o parcelado. Em novembro/2026 a mesma unidade, com todos os valores 0,35% acima de outubro. Em dezembro/2026 o parcelado subiu 0,39%, mas o à vista caiu 7,65% (de R$ 1.081.561,47 para R$ 998.779,56), como veio na tabela. Bônus de R$ 10.000,00 ao corretor responsável pela venda. A coluna \"30 parcelas\" é o saldo de 47% dividido por 30 (calculada, não vem impressa na tabela); entrada + 3 anuais + 30 parcelas devolvem o parcelado com diferença de R$ 0,01.",
     "summary": {
       "bits": [
         {
@@ -483,7 +483,7 @@ const SALES_TABLES = {
   },
   "Carbono": {
     "source": "Tabela da construtora (Andraus) · Investidores",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -499,27 +499,15 @@ const SALES_TABLES = {
     ],
     "rows": [
       [
-        "509",
-        "Double Loft (2 dorm./garden)",
-        "1 vaga",
-        "121,15 m²",
-        "R$ 843.978,94",
-        "R$ 918.177,89",
-        "R$ 321.362,26",
-        "R$ 55.090,67",
-        "R$ 14.384,79",
-        "Disponível"
-      ],
-      [
         "807",
         "—",
         "1 vaga",
         "36,05 m²",
-        "R$ 519.995,33",
-        "R$ 545.995,09",
-        "R$ 191.098,28",
-        "R$ 32.759,71",
-        "R$ 8.553,92",
+        "R$ 522.023,31",
+        "R$ 548.124,47",
+        "R$ 191.843,57",
+        "R$ 32.887,47",
+        "R$ 8.587,28",
         "Disponível"
       ],
       [
@@ -527,11 +515,11 @@ const SALES_TABLES = {
         "Sacada, home office, dep./dorm.",
         "1 vaga",
         "57,41 m²",
-        "R$ 728.673,61",
-        "R$ 772.107,29",
-        "R$ 270.237,55",
-        "R$ 46.326,44",
-        "R$ 12.096,35",
+        "R$ 731.515,44",
+        "R$ 775.091,21",
+        "R$ 271.281,92",
+        "R$ 46.505,47",
+        "R$ 12.143,10",
         "Disponível"
       ],
       [
@@ -539,11 +527,11 @@ const SALES_TABLES = {
         "Dif. sacada",
         "1 vaga",
         "38,18 m²",
-        "R$ 508.300,68",
-        "R$ 539.715,71",
-        "R$ 188.900,50",
-        "R$ 32.382,94",
-        "R$ 8.455,55",
+        "R$ 510.283,05",
+        "R$ 541.797,20",
+        "R$ 189.629,02",
+        "R$ 32.507,83",
+        "R$ 8.488,16",
         "Revenda"
       ],
       [
@@ -551,11 +539,11 @@ const SALES_TABLES = {
         "Dif. sacada",
         "1 vaga",
         "49,86 m²",
-        "R$ 646.720,76",
-        "R$ 678.056,80",
-        "R$ 237.319,88",
-        "R$ 40.683,41",
-        "R$ 10.622,89",
+        "R$ 649.242,97",
+        "R$ 680.705,12",
+        "R$ 238.246,79",
+        "R$ 40.842,31",
+        "R$ 10.664,38",
         "Disponível"
       ],
       [
@@ -563,15 +551,39 @@ const SALES_TABLES = {
         "Grand Duplex com sacada",
         "1 vaga",
         "68,73 m²",
-        "R$ 833.428,28",
-        "R$ 887.099,70",
-        "R$ 310.484,89",
-        "R$ 53.225,98",
-        "R$ 13.897,90",
+        "R$ 836.678,65",
+        "R$ 890.512,59",
+        "R$ 311.679,41",
+        "R$ 53.430,76",
+        "R$ 13.951,36",
+        "Disponível"
+      ],
+      [
+        "903",
+        "100% mobiliado",
+        "1 vaga",
+        "32,00 m²",
+        "R$ 620.242,38",
+        "R$ 651.254,50",
+        "R$ 227.939,08",
+        "R$ 39.075,27",
+        "R$ 10.202,99",
+        "Disponível"
+      ],
+      [
+        "905",
+        "100% mobiliado",
+        "1 vaga",
+        "34,56 m²",
+        "R$ 623.391,98",
+        "R$ 654.561,58",
+        "R$ 229.096,55",
+        "R$ 39.273,69",
+        "R$ 10.254,80",
         "Disponível"
       ]
     ],
-    "note": "Tabela de investidores. Parcelas corrigidas por INPC-IBGE + 0,90% a.m., vencimento dia 8. Cada unidade tem 1 vaga exclusiva. Empreendimento concluído, com convenção preparada para locação por temporada (apps). Registro de incorporação R-2-52.614. Em setembro/2026 a tabela caiu de dez para sete unidades: saíram a 1102 e as duas 100% mobiliadas, a 903 e a 905 — com elas sai também a única referência de aluguel que tínhamos aqui (as mobiliadas eram as que constavam na lista de locação). O desconto do à vista sobre o parcelado varia muito por unidade, de 4,62% na 1006 a 8,16% na 509 — vale conferir unidade por unidade em vez de assumir um percentual único. Em outubro/2026 as mesmas sete unidades: o à vista subiu exatamente 0,41% em todas sobre setembro; o parcelado subiu entre 0,40% e 0,41%, e entrada (35%) e anuais (6%) seguem o parcelado ao centavo. Em novembro/2026 saiu a 1108 (revenda) e ficaram seis unidades. O à vista subiu 0,76% em cinco delas e 1,97% na 509, que foi reprecificada; o parcelado acompanhou (+0,75% a +0,76%, e +1,90% na 509). A tabela de novembro passou a trazer a condição detalhada — entrada de 35% + 3 anuais de 6% + saldo de 47% em 30 parcelas —, e a coluna \"30 parcelas\" é esse saldo dividido por 30 (calculada, não vem impressa na tabela); entrada + 3 anuais + 30 parcelas devolvem o parcelado com diferença de no máximo R$ 0,13, do arredondamento.",
+    "note": "Tabela de investidores. Parcelas corrigidas por INPC-IBGE + 0,90% a.m., vencimento dia 8. Cada unidade tem 1 vaga exclusiva. Empreendimento concluído, com convenção preparada para locação por temporada (apps). Registro de incorporação R-2-52.614. Em setembro/2026 a tabela caiu de dez para sete unidades: saíram a 1102 e as duas 100% mobiliadas, a 903 e a 905 — com elas sai também a única referência de aluguel que tínhamos aqui (as mobiliadas eram as que constavam na lista de locação). O desconto do à vista sobre o parcelado varia muito por unidade, de 4,62% na 1006 a 8,16% na 509 — vale conferir unidade por unidade em vez de assumir um percentual único. Em outubro/2026 as mesmas sete unidades: o à vista subiu exatamente 0,41% em todas sobre setembro; o parcelado subiu entre 0,40% e 0,41%, e entrada (35%) e anuais (6%) seguem o parcelado ao centavo. Em novembro/2026 saiu a 1108 (revenda) e ficaram seis unidades. O à vista subiu 0,76% em cinco delas e 1,97% na 509, que foi reprecificada; o parcelado acompanhou (+0,75% a +0,76%, e +1,90% na 509). A tabela de novembro passou a trazer a condição detalhada — entrada de 35% + 3 anuais de 6% + saldo de 47% em 30 parcelas —, e a coluna \"30 parcelas\" é esse saldo dividido por 30 (calculada, não vem impressa na tabela); entrada + 3 anuais + 30 parcelas devolvem o parcelado com diferença de no máximo R$ 0,13, do arredondamento. Em dezembro/2026 saiu a 509 (Double Loft) e voltaram as duas 100% mobiliadas, a 903 (32,00 m²) e a 905 (34,56 m²), agora com sete unidades; as que seguiam na tabela subiram 0,39% (à vista e parcelado). Mobiliadas para locação (verificar disponibilidade): 901 (33,00 m²) R$ 3.200,00/mês, 903 e 905 R$ 3.100,00/mês. Bônus de R$ 10.000,00 ao corretor responsável pela venda.",
     "summary": {
       "bits": [
         {
