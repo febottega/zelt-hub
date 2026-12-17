@@ -294,10 +294,13 @@ no fluxo, embaixo do botão.
 apresentação e o "Role para explorar"; o topo é uma faixa baixa (logo à esquerda, botões à direita) e as ferramentas
 aparecem logo no início. Ao lado do logo fica o `#heroSig` (`.hero-brand`), para "Hub de ferramentas" em assinatura
 animada (estilo Signature do Spell UI: cada letra desenhada por traço + máscara, `pathLength="1"` e `--dl` por letra).
-A letra é a Mrs Saint Delafield (Google Fonts, licença OFL), convertida em paths por script (`sigpaths.js` + `sigsvg.js`, scratchpad
-da sessão de 12/11); a fonte não entra no hub. Com "reduzir movimento" ligado no sistema, assinatura e gradiente aparecem parados. O fundo do topo é um **gradiente animado em WebGL2** (`#heroGrad`, shader do Animated Gradient do
-Spell UI, preset Plasma com as cores da ZELT: laranja `#ff9e36` sobre navy); pausa fora da tela, com ferramenta aberta
-e com a aba escondida; sem WebGL2 fica a aurora de antes. **Sair de uma ferramenta não repete a intro** (Felipe,
+A letra é a Hurricane (Google Fonts, licença OFL; escolhida pelo Felipe em 17/12/2026 no lugar da Mrs Saint Delafield, por parecer mais a assinatura de referência), convertida em paths por script (`sigpaths.js` + `sigsvg.js`, scratchpad
+da sessão de 12/11); a fonte não entra no hub. Assinatura e gradiente animam sempre, mesmo com "reduzir movimento" ligado no sistema (pedido do Felipe). O **gradiente animado em WebGL2** (`#preGrad`, shader do Animated Gradient do Spell UI, preset Prism com as cores da
+ZELT: navy `#100e1d`, laranja `#ff9e36` e branco no lugar de preto, azul e branco) fica na **tela de abertura**, atrás do logo (Felipe, 17/12/2026: no topo ele não quis;
+o topo voltou à aurora). O script fica logo depois do `#preloader`, para rodar desde o carregamento, e para quando a
+abertura some; a abertura segura 1 s depois do load (era 0,35 s) para o efeito aparecer. Os números são os do preset
+Prism do Spell (o shader foi conferido com o original, `spell.sh/r/animated-gradient.json`); como o Prism começa quase
+todo escuro, o relógio parte de 2 s, quando as faixas já estão na tela. **Sair de uma ferramenta não repete a intro** (Felipe,
 17/12/2026): o `zeltReplayIntro` foi removido e a página fica onde estava; a intro só roda ao abrir ou recarregar.
 
 Zero bibliotecas externas em runtime além do que está em `vendor/`. Gráficos são
@@ -350,10 +353,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.794.890 bytes):
+Hash de referência (32 payloads, 22.826.688 bytes):
 
 ```
-E6E797FD796677D415C160DEF22440E5297E4D8A5CDA812CF218C57C1DCBE860
+CFA5E9D1BC3146B5536D6CC81D749F371178B3D56084EE905C6A5A8E61DD8BEE
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
