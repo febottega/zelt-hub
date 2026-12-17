@@ -241,6 +241,10 @@ html.zelt-direto .hero-sig .sig-s,html.zelt-direto .hero-sig .sig-m{animation:no
   backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
 }
 .hero-menu-lista[hidden]{display:none}
+/* com a lista aberta o topo fica por cima dos cards e deixa a lista passar da borda (Felipe, 17/12/2026);
+   os efeitos de fundo ficam recortados no .hero-fx */
+.hero-fx{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.hero.menu-aberto{overflow:visible;z-index:30}
 .hero-menu-item{
   font-family:var(--font-display);font-weight:500;font-size:13px;
   letter-spacing:.08em;text-transform:uppercase;color:var(--navy-100);
@@ -600,6 +604,7 @@ body.tool-open{overflow:hidden}
 </script>
 
 <header class="hero" id="hero">
+  <div class="hero-fx">
   <div class="hero-aurora" aria-hidden="true"></div>
   <div class="particles" aria-hidden="true">
     <span class="particle"></span><span class="particle"></span><span class="particle"></span>
@@ -611,6 +616,7 @@ body.tool-open{overflow:hidden}
     <div class="blade"></div>
     <div class="blade"></div>
     <div class="blade"></div>
+  </div>
   </div>
   <div class="hero-inner" id="heroInner">
     <div class="hero-top">
@@ -640,6 +646,7 @@ body.tool-open{overflow:hidden}
           lista.hidden = !sim;
           btn.setAttribute('aria-expanded', sim ? 'true' : 'false');
           box.classList.toggle('aberto', sim);
+          document.getElementById('hero').classList.toggle('menu-aberto', sim);
         }
         btn.addEventListener('click', function(ev){ ev.stopPropagation(); abre(lista.hidden); });
         lista.addEventListener('click', function(ev){ if(ev.target.closest('a')) abre(false); });
