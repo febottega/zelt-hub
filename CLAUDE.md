@@ -169,7 +169,7 @@ Seis cards. Cinco são payloads embutidos; o **Painel de Pauta** é externo
   `#rad-rel`/`#rad-cmp`) e o `#tab-comparativo` ficam escondidos: o painel emenda o
   `CSS_SEM_CMP` no texto do HTML ao abrir (`semComparativo`), o que vale também para os arquivados.
 - **comparativo** — 75 empreendimentos. Abas: comparativo, custo-benefício, tabelas de vendas,
-  investimentos (a aba **Mudanças** e o `price-changes.js` foram excluídos em 05/11/2026, a pedido
+  variação (a aba **Investimentos** passou a se chamar **Variação** em 17/12/2026, a pedido do Felipe; a URL segue `#comparativo/investimentos`; a aba **Mudanças** e o `price-changes.js` foram excluídos em 05/11/2026, a pedido
   do Felipe: ninguém usava; o link antigo `#comparativo/mudancas` abre o comparativo). **Toda mudança no comparativo atualiza a data em
   dois lugares**: o `#updated-date` do cabeçalho (`tools/comparativo/layout.html`,
   `DD/MM/AAAA`) e o chip do card "Empreendimentos" no `hub.html` (`Atualizado em DD/MM`).
@@ -354,10 +354,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.832.943 bytes):
+Hash de referência (32 payloads, 22.832.939 bytes):
 
 ```
-5BCC1F30900BABCC2EE0A9A363ECAC1F469749A5890C0B4309B25F5A7D68F7CC
+80FA769ADA0967FAF8D6E76CB1DBD2B0E490F69B2059A495CD6E0C1890FF3951
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
