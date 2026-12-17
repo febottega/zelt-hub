@@ -285,7 +285,7 @@ Obra"** (`#heroSim`, `.hero-menu`), que abre uma lista com três links externos 
 **Simulação e Pré Aprovação** (store.bpotech.com.br), **Calculadora de Poder de Compra**
 (sbcreditoimobiliario.com/parceiros) — os dois de crédito da SB, que antes eram botões
 separados — e **Calculadora de Juros de Obra** (uweradloff.github.io/simulador-zelt/).
-A lista fecha no clique fora, no Esc e ao escolher um link; aberta, ela passa por cima dos cards (o `.hero` ganha `menu-aberto`: `overflow:visible` e `z-index:30`, e os efeitos de fundo ficam recortados no `.hero-fx` — Felipe, 17/12/2026). À direita dele, desde 13/11/2026,
+A lista fecha no clique fora, no Esc e ao escolher um link; aberta, só ela passa por cima dos cards (o `.hero` ganha `menu-aberto`: `overflow:visible`, e o `.hero-inner`, de fundo transparente, sobe a `z-index:4`, acima do `.tools-wrap`; o fundo do topo fica atrás dos cards — com `z-index` no `.hero` inteiro o cabeçalho cobria o alto dos cards. Os efeitos de fundo ficam recortados no `.hero-fx`. Felipe, 17/12/2026). À direita dele, desde 13/11/2026,
 o botão **Tulum Interativo** (`.hero-link`, aba nova) leva a tulum-experiencia-3d.uwe.chatgpt.site. Abaixo de 760px a caixa desce
 para uma linha própria e abaixo de 640px os botões ficam um sobre o outro e a lista abre
 no fluxo, embaixo do botão.
@@ -354,10 +354,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.827.229 bytes):
+Hash de referência (32 payloads, 22.827.379 bytes):
 
 ```
-A1DDD03FD483DA297B53EA59A8517027C8711FC7867A6810FA48B9F296408D02
+2EE2F5CE8DA29731318E2F71E6CF649FF81D5CDC53EC1BE150C5462AED492AD3
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que

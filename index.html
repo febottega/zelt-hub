@@ -241,10 +241,12 @@ html.zelt-direto .hero-sig .sig-s,html.zelt-direto .hero-sig .sig-m{animation:no
   backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
 }
 .hero-menu-lista[hidden]{display:none}
-/* com a lista aberta o topo fica por cima dos cards e deixa a lista passar da borda (Felipe, 17/12/2026);
+/* com a lista aberta so a lista passa por cima dos cards: o .hero-inner (fundo transparente) sobe acima do .tools-wrap
+   e o .hero deixa a lista passar da borda; o fundo do topo continua atras dos cards (Felipe, 17/12/2026);
    os efeitos de fundo ficam recortados no .hero-fx */
 .hero-fx{position:absolute;inset:0;overflow:hidden;pointer-events:none}
-.hero.menu-aberto{overflow:visible;z-index:30}
+.hero.menu-aberto{overflow:visible}
+.hero.menu-aberto .hero-inner{z-index:4}
 .hero-menu-item{
   font-family:var(--font-display);font-weight:500;font-size:13px;
   letter-spacing:.08em;text-transform:uppercase;color:var(--navy-100);
