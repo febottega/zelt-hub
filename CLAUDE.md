@@ -290,6 +290,16 @@ o botão **Tulum Interativo** (`.hero-link`, aba nova) leva a tulum-experiencia-
 para uma linha própria e abaixo de 640px os botões ficam um sobre o outro e a lista abre
 no fluxo, embaixo do botão.
 
+**Topo compacto** (Felipe, 17/12/2026): saíram o título grande "Hub de ferramentas ZELT Imóveis", o texto de
+apresentação e o "Role para explorar"; o topo é uma faixa baixa (logo à esquerda, botões à direita) e as ferramentas
+aparecem logo no início. Ao lado do logo fica o `#heroSig` (`.hero-brand`), para "Hub de ferramentas" em assinatura
+animada (estilo Signature do Spell UI: cada letra desenhada por traço + máscara, `pathLength="1"` e `--dl` por letra).
+A letra é a Mrs Saint Delafield (Google Fonts, licença OFL), convertida em paths por script (`sigpaths.js` + `sigsvg.js`, scratchpad
+da sessão de 12/11); a fonte não entra no hub. Com "reduzir movimento" ligado no sistema, assinatura e gradiente aparecem parados. O fundo do topo é um **gradiente animado em WebGL2** (`#heroGrad`, shader do Animated Gradient do
+Spell UI, preset Plasma com as cores da ZELT: laranja `#ff9e36` sobre navy); pausa fora da tela, com ferramenta aberta
+e com a aba escondida; sem WebGL2 fica a aurora de antes. **Sair de uma ferramenta não repete a intro** (Felipe,
+17/12/2026): o `zeltReplayIntro` foi removido e a página fica onde estava; a intro só roda ao abrir ou recarregar.
+
 Zero bibliotecas externas em runtime além do que está em `vendor/`. Gráficos são
 HTML/CSS/SVG próprios.
 
@@ -340,10 +350,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.752.735 bytes):
+Hash de referência (32 payloads, 22.794.890 bytes):
 
 ```
-FA585702CB653DC351ABDBA3D651D11E4A405734C938BF837081FF9FF58BE00E
+E6E797FD796677D415C160DEF22440E5297E4D8A5CDA812CF218C57C1DCBE860
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
