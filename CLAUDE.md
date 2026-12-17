@@ -298,10 +298,10 @@ A letra é a Hurricane (Google Fonts, licença OFL; escolhida pelo Felipe em 17/
 da sessão de 12/11); a fonte não entra no hub. Assinatura e gradiente animam sempre, mesmo com "reduzir movimento" ligado no sistema (pedido do Felipe). O **gradiente animado em WebGL2** (`#preGrad`, shader do Animated Gradient do Spell UI, preset Prism com as cores da
 ZELT: navy `#100e1d`, laranja `#ff9e36` e branco no lugar de preto, azul e branco) fica na **tela de abertura**, atrás do logo (Felipe, 17/12/2026: no topo ele não quis;
 o topo voltou à aurora). O script fica logo depois do `#preloader`, para rodar desde o carregamento, e para quando a
-abertura some; a abertura segura 1 s depois do load (era 0,35 s) para o efeito aparecer. Os números são os do preset
+abertura some; a abertura dura o de sempre (0,35 s depois do load, fallback 2,2 s). Os números são os do preset
 Prism do Spell (o shader foi conferido com o original, `spell.sh/r/animated-gradient.json`); como o Prism começa quase
-todo escuro e a faixa entra pelo canto de cima à direita até ~2,5 s, o relógio parte do zero (como no Spell) e a
-abertura espera até 3,2 s depois do início do gradiente (`zeltGradT0`), além de 1 s depois do load; o fallback é 6 s. **Sair de uma ferramenta não repete a intro** (Felipe,
+todo escuro e a faixa entra pelo canto de cima à direita até ~2,5 s, o relógio parte do zero (como no Spell); a
+abertura não espera o Prism: se ele não terminou, é cortado (Felipe, 17/12/2026: o tempo é o do logo). **Sair de uma ferramenta não repete a intro** (Felipe,
 17/12/2026): o `zeltReplayIntro` foi removido e a página fica onde estava; a intro só roda ao abrir ou recarregar.
 
 Zero bibliotecas externas em runtime além do que está em `vendor/`. Gráficos são
@@ -354,10 +354,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.826.987 bytes):
+Hash de referência (32 payloads, 22.826.835 bytes):
 
 ```
-EA710505715EA960FFA48CF28AB3AFB64C27CF01C3D177DC92327FD29BCD065F
+82E3C747BC8441E70912EF36A2DC794D141A328A08ECDFDE0A25EDD1365289AD
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que

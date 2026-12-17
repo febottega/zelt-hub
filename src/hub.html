@@ -574,9 +574,8 @@ body.tool-open{overflow:hidden}
     gl.viewport(0, 0, w, h); gl.uniform2f(U.R, w, h); gl.uniform1f(U.PR, dpr);
   }
   /* como no Spell, o relogio parte do zero: a faixa entra pelo canto de cima a direita e toma a tela em ~2,5 s.
-     A abertura espera esse tempo (zeltGradT0, no bloco do preloader) - Felipe, 17/12/2026 */
+     A abertura NAO espera: dura o de sempre e corta o Prism onde estiver - Felipe, 17/12/2026 */
   var t0 = performance.now(), raf = 0;
-  window.zeltGradT0 = t0;
   var parado = false; /* anima sempre, a pedido do Felipe (17/12/2026) */
   function quadro(now){
     raf = 0;
@@ -875,11 +874,10 @@ body.tool-open{overflow:hidden}
   window.zeltDireto = direto;
 
   if (!direto) {
-    /* segura 1 s depois do load e, com o gradiente, ate 3,2 s depois de ele comecar (a entrada do Prism) */
-    var espera = function(){ var g = window.zeltGradT0; return Math.max(1000, g ? g + 3200 - performance.now() : 0); };
-    if (document.readyState === 'complete') { setTimeout(start, espera()); }
-    else { window.addEventListener('load', function(){ setTimeout(start, espera()); }); }
-    setTimeout(start, 6000); /* fallback duro */
+    /* tempo da abertura de sempre (o do logo); o Prism nao segura a cortina - se nao terminou, e cortado */
+    if (document.readyState === 'complete') { setTimeout(start, 350); }
+    else { window.addEventListener('load', function(){ setTimeout(start, 350); }); }
+    setTimeout(start, 2200); /* fallback duro */
   }
   /* a cortina nunca pode ficar de pe para sempre */
   window.zeltAbreCortina = function(){
