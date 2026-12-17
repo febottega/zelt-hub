@@ -354,10 +354,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.827.379 bytes):
+Hash de referência (32 payloads, 22.832.943 bytes):
 
 ```
-2EE2F5CE8DA29731318E2F71E6CF649FF81D5CDC53EC1BE150C5462AED492AD3
+5BCC1F30900BABCC2EE0A9A363ECAC1F469749A5890C0B4309B25F5A7D68F7CC
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
@@ -627,6 +627,12 @@ chaves (−6,09%)"** e **"À vista (−13,04%)"** (esta voltou em 23/11/2026, a 
 valores à vista saem redondos). As duas vão nas `alternativas` do resumo, chaves e depois à vista.
 
 O **Lago di Garda** (lotes) tem a condição desde 11/11/2026 (Felipe): entrada de 20% + até 120 parcelas fixas com juros de 1% a.m. A parcela é calculada pela Tabela Price sobre os 80% (não vem na tabela). Com os juros, entrada + 120 parcelas dá mais que o investimento; a coluna "Total pago em 120x" chegou a existir e saiu a pedido do Felipe no mesmo dia. O "Investimento" segue como base do card.
+
+O **Vista 43** (Novo Rumo) saiu da lista de espera em 17/12/2026: a tabela de lançamento subiu 3,5% sobre a tabela zero de
+dezembro (dez unidades 6,605%) e fecha ato + parcelas + reforços ao centavo nas 87 linhas. A **L3004** (177,47 m²) entrou só na
+tabela, fora do card de 2 dormitórios, até a Novo Rumo dizer que tipo de unidade é; o studio garden **S0702** (terraço) também
+fica fora dos cards. Studio sem vaga aparece como "Sem vaga" (o resumo diz "Vaga: …"). O ponto de dez/2026 das séries passou a
+ser a tabela de lançamento. Script `v43-aplica.js`, scratchpad da sessão de 12/11.
 
 O **Amani 53** (Mestra, entrou em 23/09/2026) tem a entrega só com o ano, `"2031"`,
 porque a construtora não informa o mês. O `entregaAno` do `app.js` antes só

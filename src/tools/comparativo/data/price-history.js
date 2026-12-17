@@ -1044,51 +1044,51 @@ const PRICE_HISTORY = {
         "Tabela zero 09-26 (lista de espera)",
         "Tabela 09-26 com o CUB de out/2026 (+0,41%)",
         "Tabela 09-26 com o CUB de nov/2026 (+0,35%)",
-        "Tabela zero dez/2026 com o CUB de dez/2026 (+0,39%)"
+        "Tabela de lançamento dez/2026 (17/12)"
       ],
-      "obs": "Unidades de 2 dormitórios do Vista 43, 8 das 59 da tabela — uma de cada área distinta, para a amostra cobrir a planta inteira (79,02 m², 79,27 m², 79,81 m², 80,06 m², 80,10 m², 86,57 m², 86,80 m², 88,32 m²). Base: o valor total da condição padrão, a mesma dos cards e a mesma regra das outras séries. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. Vale lembrar que são preços referenciais: o empreendimento ainda não está disponível para comercialização. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação. O quarto, dez/2026, é a tabela zero de dezembro: todas subiram exatamente 0,3899%, o CUB do mês, sem reprecificação; a L1003 saiu da tabela.",
+      "obs": "Unidades de 2 dormitórios do Vista 43, 8 das 59 da tabela — uma de cada área distinta, para a amostra cobrir a planta inteira (79,02 m², 79,27 m², 79,81 m², 80,06 m², 80,10 m², 86,57 m², 86,80 m², 88,32 m²). Base: o valor total da condição padrão, a mesma dos cards e a mesma regra das outras séries. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. Vale lembrar que são preços referenciais: o empreendimento ainda não está disponível para comercialização. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação. O quarto, dez/2026, é a tabela zero de dezembro: todas subiram exatamente 0,3899%, o CUB do mês, sem reprecificação; a L1003 saiu da tabela. Em 17/12/2026 o ponto de dez/2026 passou a ser a tabela de lançamento, que substituiu a tabela zero do mês: as unidades que já estavam subiram 3,5% (algumas 6,605%), e as que voltaram à tabela ganharam o valor de dezembro.",
       "unidades": {
         "L3103": [
           972081.73,
           976106.84,
           979488.79,
-          983307.72
+          1017723.49
         ],
         "L1003": [
           886988.05,
           890660.81,
           893746.71,
-          null
+          928634.44
         ],
         "L3102": [
           978886.1,
           982939.38,
           986345,
-          990190.66
+          1024847.33
         ],
         "L1002": [
           893163.57,
           896861.9,
           899969.29,
-          903478.18
+          935099.92
         ],
         "L1001": [
           895123.54,
           898829.99,
           901944.2,
-          905460.79
+          937151.92
         ],
         "L1004": [
           956845.75,
           960807.77,
           964136.71,
-          967895.78
+          1001772.13
         ],
         "L1901": [
           1028887.97,
           1033148.29,
           1036727.87,
-          1040769.97
+          1077196.92
         ],
         "L3404": [
           1077429.58,
@@ -1109,9 +1109,9 @@ const PRICE_HISTORY = {
         "Tabela zero 09-26 (lista de espera)",
         "Tabela 09-26 com o CUB de out/2026 (+0,41%)",
         "Tabela 09-26 com o CUB de nov/2026 (+0,35%)",
-        "Tabela zero dez/2026 com o CUB de dez/2026 (+0,39%)"
+        "Tabela de lançamento dez/2026 (17/12)"
       ],
-      "obs": "Studios do Vista 43, 5 dos 55 do tipo — uma unidade de cada área distinta (26,85 m², 27,67 m², 29,53 m², 37,14 m², 40,26 m²). Base: o valor total da condição padrão, a mesma dos cards. As unidades com terraço ficam de fora, como nos cards. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. Em nov/2026 nenhuma das cinco estava mais na tabela, então a amostra ganhou a S1205 (26,85 m², com vaga) e a S1311 (40,26 m²), com os valores de outubro e novembro. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação. O quarto, dez/2026, é a tabela zero de dezembro: todas subiram exatamente 0,3899%, o CUB do mês, sem reprecificação.",
+      "obs": "Studios do Vista 43, 5 dos 55 do tipo — uma unidade de cada área distinta (26,85 m², 27,67 m², 29,53 m², 37,14 m², 40,26 m²). Base: o valor total da condição padrão, a mesma dos cards. As unidades com terraço ficam de fora, como nos cards. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. Em nov/2026 nenhuma das cinco estava mais na tabela, então a amostra ganhou a S1205 (26,85 m², com vaga) e a S1311 (40,26 m²), com os valores de outubro e novembro. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação. O quarto, dez/2026, é a tabela zero de dezembro: todas subiram exatamente 0,3899%, o CUB do mês, sem reprecificação. Em 17/12/2026 o ponto de dez/2026 passou a ser a tabela de lançamento, que substituiu a tabela zero do mês: as unidades que já estavam subiram 3,5% (algumas 6,605%), e as que voltaram à tabela ganharam o valor de dezembro.",
       "unidades": {
         "S1004": [
           288402.51,
@@ -1123,7 +1123,7 @@ const PRICE_HISTORY = {
           297210.33,
           298440.99,
           null,
-          null
+          311165.12
         ],
         "S3005": [
           402312.93,
@@ -1141,19 +1141,19 @@ const PRICE_HISTORY = {
           433729.18,
           null,
           null,
-          null
+          454093.89
         ],
         "S1205": [
           null,
           352205.23,
           353425.53,
-          354803.5
+          378238.27
         ],
         "S1311": [
           null,
           446393.15,
           447939.78,
-          449686.25
+          479388.03
         ]
       }
     },
@@ -1168,27 +1168,27 @@ const PRICE_HISTORY = {
         "Tabela zero 09-26 (lista de espera)",
         "Tabela 09-26 com o CUB de out/2026 (+0,41%)",
         "Tabela 09-26 com o CUB de nov/2026 (+0,35%)",
-        "Tabela zero dez/2026 com o CUB de dez/2026 (+0,39%)"
+        "Tabela de lançamento dez/2026 (17/12)"
       ],
-      "obs": "Loft duplex do Vista 43, 4 dos 28 do tipo — uma unidade de cada área distinta (46,84 m², 48,83 m², 50,32 m², 50,64 m²). Base: o valor total da condição padrão, a mesma dos cards. As unidades com terraço ficam de fora, como nos cards. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação. O quarto, dez/2026, é a tabela zero de dezembro: todas subiram exatamente 0,3899%, o CUB do mês, sem reprecificação; a S2208 voltou à tabela com o valor da tabela zero corrigido pelo CUB (+1,15% sobre setembro).",
+      "obs": "Loft duplex do Vista 43, 4 dos 28 do tipo — uma unidade de cada área distinta (46,84 m², 48,83 m², 50,32 m², 50,64 m²). Base: o valor total da condição padrão, a mesma dos cards. As unidades com terraço ficam de fora, como nos cards. O segundo ponto, out/2026, é a mesma tabela com o CUB de outubro: todas as unidades subiram exatamente 0,4141%, sem reprecificação. As da amostra que saíram da tabela ficam sem valor nesse mês. O terceiro ponto, nov/2026, é a mesma tabela com o CUB de novembro: todas subiram exatamente 0,3465%, de novo sem reprecificação. O quarto, dez/2026, é a tabela zero de dezembro: todas subiram exatamente 0,3899%, o CUB do mês, sem reprecificação; a S2208 voltou à tabela com o valor da tabela zero corrigido pelo CUB (+1,15% sobre setembro). Em 17/12/2026 o ponto de dez/2026 passou a ser a tabela de lançamento, que substituiu a tabela zero do mês: as unidades que já estavam subiram 3,5% (algumas 6,605%), e as que voltaram à tabela ganharam o valor de dezembro.",
       "unidades": {
         "S1804": [
           504237.73,
           506325.63,
           508079.91,
-          510060.86
+          527912.99
         ],
         "S1802": [
           523323.62,
           525490.55,
           527311.24,
-          529367.17
+          547895.02
         ],
         "S2208": [
           547678.05,
           null,
           null,
-          554002.85
+          573392.95
         ],
         "S1801": [
           541655.49,
