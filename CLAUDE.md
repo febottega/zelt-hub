@@ -300,7 +300,8 @@ ZELT: navy `#100e1d`, laranja `#ff9e36` e branco no lugar de preto, azul e branc
 o topo voltou à aurora). O script fica logo depois do `#preloader`, para rodar desde o carregamento, e para quando a
 abertura some; a abertura segura 1 s depois do load (era 0,35 s) para o efeito aparecer. Os números são os do preset
 Prism do Spell (o shader foi conferido com o original, `spell.sh/r/animated-gradient.json`); como o Prism começa quase
-todo escuro, o relógio parte de 2 s, quando as faixas já estão na tela. **Sair de uma ferramenta não repete a intro** (Felipe,
+todo escuro e a faixa entra pelo canto de cima à direita até ~2,5 s, o relógio parte do zero (como no Spell) e a
+abertura espera até 3,2 s depois do início do gradiente (`zeltGradT0`), além de 1 s depois do load; o fallback é 6 s. **Sair de uma ferramenta não repete a intro** (Felipe,
 17/12/2026): o `zeltReplayIntro` foi removido e a página fica onde estava; a intro só roda ao abrir ou recarregar.
 
 Zero bibliotecas externas em runtime além do que está em `vendor/`. Gráficos são
@@ -353,10 +354,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.826.688 bytes):
+Hash de referência (32 payloads, 22.826.987 bytes):
 
 ```
-CFA5E9D1BC3146B5536D6CC81D749F371178B3D56084EE905C6A5A8E61DD8BEE
+EA710505715EA960FFA48CF28AB3AFB64C27CF01C3D177DC92327FD29BCD065F
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que

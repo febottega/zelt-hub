@@ -573,9 +573,10 @@ body.tool-open{overflow:hidden}
     if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
     gl.viewport(0, 0, w, h); gl.uniform2f(U.R, w, h); gl.uniform1f(U.PR, dpr);
   }
-  /* o Prism comeca quase todo escuro e as faixas aparecem por volta de 2,5 s; como a abertura e curta, o relogio
-     ja parte desse ponto (Felipe, 17/12/2026) */
-  var t0 = performance.now() - 2000, raf = 0;
+  /* como no Spell, o relogio parte do zero: a faixa entra pelo canto de cima a direita e toma a tela em ~2,5 s.
+     A abertura espera esse tempo (zeltGradT0, no bloco do preloader) - Felipe, 17/12/2026 */
+  var t0 = performance.now(), raf = 0;
+  window.zeltGradT0 = t0;
   var parado = false; /* anima sempre, a pedido do Felipe (17/12/2026) */
   function quadro(now){
     raf = 0;
@@ -874,9 +875,11 @@ body.tool-open{overflow:hidden}
   window.zeltDireto = direto;
 
   if (!direto) {
-    if (document.readyState === 'complete') { setTimeout(start, 1000); }
-    else { window.addEventListener('load', function(){ setTimeout(start, 1000); }); }
-    setTimeout(start, 3000); /* fallback duro */
+    /* segura 1 s depois do load e, com o gradiente, ate 3,2 s depois de ele comecar (a entrada do Prism) */
+    var espera = function(){ var g = window.zeltGradT0; return Math.max(1000, g ? g + 3200 - performance.now() : 0); };
+    if (document.readyState === 'complete') { setTimeout(start, espera()); }
+    else { window.addEventListener('load', function(){ setTimeout(start, espera()); }); }
+    setTimeout(start, 6000); /* fallback duro */
   }
   /* a cortina nunca pode ficar de pe para sempre */
   window.zeltAbreCortina = function(){
