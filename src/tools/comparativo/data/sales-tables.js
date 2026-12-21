@@ -8610,6 +8610,7 @@ const SALES_TABLES = {
     }
   },
   "Vangard - Studio": {
+    "folderId": "1OVBqYuJOuwf8O0uo5mOWAdAXDGR52SKs",
     "source": "Tabela de vendas (Scire Empreendimentos)",
     "ref": "Novembro/2026 · tabela zero (não aprovada)",
     "unitCol": 0,
@@ -9270,6 +9271,7 @@ const SALES_TABLES = {
     ]
   },
   "Vangard - 1 dormitório": {
+    "folderId": "1OVBqYuJOuwf8O0uo5mOWAdAXDGR52SKs",
     "source": "Tabela de vendas (Scire Empreendimentos)",
     "ref": "Novembro/2026 · tabela zero (não aprovada)",
     "unitCol": 0,
@@ -9885,6 +9887,7 @@ const SALES_TABLES = {
     ]
   },
   "Vangard - 2 dormitórios": {
+    "folderId": "1OVBqYuJOuwf8O0uo5mOWAdAXDGR52SKs",
     "source": "Tabela de vendas (Scire Empreendimentos)",
     "ref": "Novembro/2026 · tabela zero (não aprovada)",
     "unitCol": 0,

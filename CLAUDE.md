@@ -354,10 +354,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.832.939 bytes):
+Hash de referência (32 payloads, 22.833.563 bytes):
 
 ```
-80FA769ADA0967FAF8D6E76CB1DBD2B0E490F69B2059A495CD6E0C1890FF3951
+C94C682F04F2F347895FD5EB1FE64756069D77BB3D7B4D289BD1ABBDE5D1251D
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
@@ -733,6 +733,7 @@ como no Solare, e o `troca` escreve "(coberta)"/"(descoberta)"; as vagas PCD (ap
 Em 1366px a tabela cabe sem rolar. A condição do card é curta, "Direta em 72x ou
 financiamento" (Felipe, 19/11: a versão com todas as parcelas poluía o card). Dados lidos por script
 (`vangard-le.js` + `vangard-aplica.js`, scratchpad da sessão de 12/11).
+A pasta do Drive (1OVBqYuJ…) entrou em 21/12/2026 no `folderId` das três tabelas e no `DRIVE_LINKS`.
 
 O **Palazzo Fontana** (Alleati, Victor Konder, entrega 11/2031, entrou em 24/11/2026): 14 unidades de 4
 suítes, um por andar, 3 vagas + depósito; obra por administração (SPE), valores em cotas de CUB (valor = cota ×

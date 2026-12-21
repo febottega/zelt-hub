@@ -68,7 +68,10 @@ const DRIVE_LINKS = {
   "Terrasse - 2 dormitórios": "https://drive.google.com/drive/folders/1y0JH0Tp12PbHP-W1lD32ayzGdRTuh9mU",
   "Palazzo Fontana": "https://drive.google.com/drive/folders/1OfEJYTNHmAM8CUt9eP-AXDNsq0poabcw",
   "Alameda Sky": "https://drive.google.com/drive/folders/16tl8kRO9iG0Ojy-de2Us_4DOtnomZWYt",
-  "Villaggio Treviso": "https://drive.google.com/drive/folders/1RLOudeck3dBTWh0PMG6tNtRaThBOV6Pd"
+  "Villaggio Treviso": "https://drive.google.com/drive/folders/1RLOudeck3dBTWh0PMG6tNtRaThBOV6Pd",
+  "Vangard - Studio": "https://drive.google.com/drive/folders/1OVBqYuJOuwf8O0uo5mOWAdAXDGR52SKs",
+  "Vangard - 1 dormitório": "https://drive.google.com/drive/folders/1OVBqYuJOuwf8O0uo5mOWAdAXDGR52SKs",
+  "Vangard - 2 dormitórios": "https://drive.google.com/drive/folders/1OVBqYuJOuwf8O0uo5mOWAdAXDGR52SKs"
 };
 const driveLinkFor = d => DRIVE_LINKS[d.empreendimento] || null;
 /* Em que tabela de vendas o card cai. Quase sempre e a de mesmo nome, mas uma
