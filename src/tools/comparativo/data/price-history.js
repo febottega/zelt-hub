@@ -585,8 +585,8 @@ const PRICE_HISTORY = {
     "1108": [480800.31,489649.39,503187.97,507968.25,509187.38,511275.04,null,null]
    }
   },
-  "DUO - Torre 1": {"datas": ["2025-12", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "fontes": ["Tabela dez/2025", "Tabela mar/2026", "Tabela abr/2026 (rev. 426.2, 20/04)", "Tabela mai/2026 (13/05)", "Tabela jun/2026 (02/06)", "Tabela jul/2026 (10/07)", "Tabela ago/2026 (04/08)", "Tabela set/2026", "Tabela out/2026", "Tabela nov/2026"], "obs": "Série pela coluna de 60 meses, a mesma condição dos cards. Três fases distintas: de dez/25 a mar/26 o preço ficou praticamente parado (+0,65% em três meses, só CUB); em abr/26 a Cetor fez uma reprecificação comercial para baixo, unidade por unidade (a 1702 caiu 4,25% e a 2802 caiu 6,61%, enquanto a 2101 não foi tocada); de abr/26 em diante volta a subir pelo CUB, cerca de 0,9% ao mês. As unidades 2802 e 2902 ganharam uma terceira vaga entre jun e ago/26, entao parte da diferença nessas duas é composição de garagem e não preço. A 2101 trocou de vagas (94/95 para 137/138) mantendo duas. A 1502 voltou à tabela em ago/26 só na condição à vista e por isso não entra na série. Em out/2026 todas subiram 0,4141% (CUB do mês). Em nov/2026 todas subiram 0,3465% (CUB do mês); a 1502 (DUO EXTRA) seguiu pelo mesmo valor.", "unidades": {"1702": [1950620.26, 1963333.35, 1879827.47, 1896152.16, 1916047.5, 1931747.17, 1950076.87, 1954804.72, 1962899, 1969699.92], "2101": [2659936.72, 2677272.76, 2685467.81, 2708788.8, 2737210.71, 2759638.82, 2785824.1, 2792578.17, 2804141.42, 2813857.03], "2802": [2571272.16, 2588030.33, 2416921.03, 2419851.33, 2445241.57, 2465277.35, 2488669.53, 2494703.17, 2505033, 2513712.28], "2902": [2659936.72, 2677272.76, 2595952.22, 2618495.84, 2645970.35, 2667650.86, 2692963.3, 2699492.23, 2710670.04, 2720061.79]}},
-  "DUO - Torre 2": {"datas": ["2025-12", "2026-03", "2026-04", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"], "fontes": ["Tabela dez/2025", "Tabela mar/2026", "Tabela abr/2026 (rev. 426.2, 20/04)", "Tabela jun/2026 (02/06)", "Tabela jul/2026 (10/07)", "Tabela ago/2026 (04/08)", "Tabela set/2026", "Tabela out/2026", "Tabela nov/2026"], "obs": "Série pela coluna de 60 meses, a mesma condição dos cards. Mesmo movimento da Torre 1: parada de dez/25 a mar/26 (+0,65%, só CUB), reprecificação comercial para baixo em abr/26 (a 1203 caiu 9,21% e a 1503 caiu 8,95%) e alta pelo CUB de abr/26 em diante. Três unidades escaparam do corte e subiram direto do início ao fim: 304, 1903 e 3004, todas +4,73% em oito meses. Maio/26 foi excluído da série: naquela tabela a coluna da Torre 2 traz todos os valores multiplicados por um fator constante de 0,8057, o que é troca de base e não movimento de preço - abril e junho fecham entre si sem ela. As unidades 2703 e 2804 ganharam uma terceira vaga entre jun e ago/26, entao parte da diferença nessas duas é garagem e não preço. Em out/2026 doze unidades subiram 0,4141% (CUB) e a 2804 baixou 0,33%, para o mesmo valor da 2802 da torre 1. Em nov/2026 todas subiram 0,3465% (CUB do mês).", "unidades": {"304": [3040261.35, 3060076.14, 3069442.94, 3128584.17, 3154219.11, 3184148.43, 3191868.22, 3205084.81, 3216189.58], "1203": [2057017.73, 2070424.26, 1879827.47, 1916047.5, 1931747.17, 1950076.87, 1973421.91, 1981593.27, 1988458.97], "1403": [2163415.2, 2177515.18, 1969343.06, 2007287.85, 2023735.13, 2042937.67, 2047890.66, 2056370.38, 2063495.15], "1503": [2305278.49, 2320303.06, 2112568.01, 2153272.42, 2170915.87, 2191514.96, 2196828.16, 2205924.59, 2213567.53], "1903": [2589005.07, 2605878.82, 2613855.34, 2664218.42, 2686048.45, 2711535.46, 2718109.42, 2729364.32, 2738820.84], "2004": [2092483.55, 2106121.24, 1969343.06, 2007287.85, 2023735.13, 2042937.67, 2047890.66, 2056370.38, 2063495.15], "2103": [2659936.72, 2677272.76, 2506436.63, 2554730.0, 2575662.9, 2600102.49, 2792578.17, 2804141.42, 2813857.03], "2703": [2872731.66, 2891454.58, 2685467.81, 2737210.71, 2759638.82, 2785824.1, 2792578.17, 2804141.42, 2813857.03], "2803": [2943663.3, 2962848.52, 2774983.41, 2828451.07, 2851626.78, 2878684.91, 2885664.11, 2897612.8, 2907652.26], "2804": [2571272.16, 2588030.33, 2416921.03, 2463489.64, 2483674.94, 2507241.69, 2513320.35, 2505033, 2513712.28], "2903": [3014594.95, 3034242.46, 2954014.59, 3010931.78, 3035602.7, 3064406.51, 3071835.99, 3084555.57, 3095242.73], "2904": [2659936.72, 2677272.76, 2595952.22, 2645970.35, 2667650.86, 2692963.3, 2699492.23, 2710670.04, 2720061.79], "3004": [5492058.54, 5527852.82, 5544773.42, 5651608.68, 5697916.73, 5751982.34, 5765927.69, 5789802.72, 5809862.85]}},
+  "DUO - Torre 1": {"datas": ["2025-12", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"], "fontes": ["Tabela dez/2025", "Tabela mar/2026", "Tabela abr/2026 (rev. 426.2, 20/04)", "Tabela mai/2026 (13/05)", "Tabela jun/2026 (02/06)", "Tabela jul/2026 (10/07)", "Tabela ago/2026 (04/08)", "Tabela set/2026", "Tabela out/2026", "Tabela nov/2026", "Tabela dez/2026 e jan/2027"], "obs": "Série pela coluna de 60 meses, a mesma condição dos cards. Três fases distintas: de dez/25 a mar/26 o preço ficou praticamente parado (+0,65% em três meses, só CUB); em abr/26 a Cetor fez uma reprecificação comercial para baixo, unidade por unidade (a 1702 caiu 4,25% e a 2802 caiu 6,61%, enquanto a 2101 não foi tocada); de abr/26 em diante volta a subir pelo CUB, cerca de 0,9% ao mês. As unidades 2802 e 2902 ganharam uma terceira vaga entre jun e ago/26, entao parte da diferença nessas duas é composição de garagem e não preço. A 2101 trocou de vagas (94/95 para 137/138) mantendo duas. A 1502 voltou à tabela em ago/26 só na condição à vista e por isso não entra na série. Em out/2026 todas subiram 0,4141% (CUB do mês). Em nov/2026 todas subiram 0,3465% (CUB do mês); a 1502 (DUO EXTRA) seguiu pelo mesmo valor. Em dez/2026 e jan/2027 (mesma tabela) as quatro unidades em 60 meses subiram 5,91% sobre novembro, reprecificação comercial; a 1502 (DUO EXTRA) segue fora da série.", "unidades": {"1702": [1950620.26, 1963333.35, 1879827.47, 1896152.16, 1916047.5, 1931747.17, 1950076.87, 1954804.72, 1962899, 1969699.92, 2086076.73], "2101": [2659936.72, 2677272.76, 2685467.81, 2708788.8, 2737210.71, 2759638.82, 2785824.1, 2792578.17, 2804141.42, 2813857.03, 2980109.62], "2802": [2571272.16, 2588030.33, 2416921.03, 2419851.33, 2445241.57, 2465277.35, 2488669.53, 2494703.17, 2505033, 2513712.28, 2662231.26], "2902": [2659936.72, 2677272.76, 2595952.22, 2618495.84, 2645970.35, 2667650.86, 2692963.3, 2699492.23, 2710670.04, 2720061.79, 2880772.63]}},
+  "DUO - Torre 2": {"datas": ["2025-12", "2026-03", "2026-04", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"], "fontes": ["Tabela dez/2025", "Tabela mar/2026", "Tabela abr/2026 (rev. 426.2, 20/04)", "Tabela jun/2026 (02/06)", "Tabela jul/2026 (10/07)", "Tabela ago/2026 (04/08)", "Tabela set/2026", "Tabela out/2026", "Tabela nov/2026", "Tabela dez/2026 e jan/2027"], "obs": "Série pela coluna de 60 meses, a mesma condição dos cards. Mesmo movimento da Torre 1: parada de dez/25 a mar/26 (+0,65%, só CUB), reprecificação comercial para baixo em abr/26 (a 1203 caiu 9,21% e a 1503 caiu 8,95%) e alta pelo CUB de abr/26 em diante. Três unidades escaparam do corte e subiram direto do início ao fim: 304, 1903 e 3004, todas +4,73% em oito meses. Maio/26 foi excluído da série: naquela tabela a coluna da Torre 2 traz todos os valores multiplicados por um fator constante de 0,8057, o que é troca de base e não movimento de preço - abril e junho fecham entre si sem ela. As unidades 2703 e 2804 ganharam uma terceira vaga entre jun e ago/26, entao parte da diferença nessas duas é garagem e não preço. Em out/2026 doze unidades subiram 0,4141% (CUB) e a 2804 baixou 0,33%, para o mesmo valor da 2802 da torre 1. Em nov/2026 todas subiram 0,3465% (CUB do mês). Em dez/2026 e jan/2027 (mesma tabela) as treze unidades subiram 5,91% sobre novembro, o mesmo reajuste da Torre 1.", "unidades": {"304": [3040261.35, 3060076.14, 3069442.94, 3128584.17, 3154219.11, 3184148.43, 3191868.22, 3205084.81, 3216189.58, 3406213.39], "1203": [2057017.73, 2070424.26, 1879827.47, 1916047.5, 1931747.17, 1950076.87, 1973421.91, 1981593.27, 1988458.97, 2105944.13], "1403": [2163415.2, 2177515.18, 1969343.06, 2007287.85, 2023735.13, 2042937.67, 2047890.66, 2056370.38, 2063495.15, 2185413.72], "1503": [2305278.49, 2320303.06, 2112568.01, 2153272.42, 2170915.87, 2191514.96, 2196828.16, 2205924.59, 2213567.53, 2344352.9], "1903": [2589005.07, 2605878.82, 2613855.34, 2664218.42, 2686048.45, 2711535.46, 2718109.42, 2729364.32, 2738820.84, 2900640.03], "2004": [2092483.55, 2106121.24, 1969343.06, 2007287.85, 2023735.13, 2042937.67, 2047890.66, 2056370.38, 2063495.15, 2185413.72], "2103": [2659936.72, 2677272.76, 2506436.63, 2554730.0, 2575662.9, 2600102.49, 2792578.17, 2804141.42, 2813857.03, 2980109.62], "2703": [2872731.66, 2891454.58, 2685467.81, 2737210.71, 2759638.82, 2785824.1, 2792578.17, 2804141.42, 2813857.03, 2980109.62], "2803": [2943663.3, 2962848.52, 2774983.41, 2828451.07, 2851626.78, 2878684.91, 2885664.11, 2897612.8, 2907652.26, 3079446.6], "2804": [2571272.16, 2588030.33, 2416921.03, 2463489.64, 2483674.94, 2507241.69, 2513320.35, 2505033, 2513712.28, 2662231.26], "2903": [3014594.95, 3034242.46, 2954014.59, 3010931.78, 3035602.7, 3064406.51, 3071835.99, 3084555.57, 3095242.73, 3278120.58], "2904": [2659936.72, 2677272.76, 2595952.22, 2645970.35, 2667650.86, 2692963.3, 2699492.23, 2710670.04, 2720061.79, 2880772.63], "3004": [5492058.54, 5527852.82, 5544773.42, 5651608.68, 5697916.73, 5751982.34, 5765927.69, 5789802.72, 5809862.85, 6153130.02]}},
   "Terraço Sky": {
     "datas": [
       "2026-01",
@@ -594,7 +594,8 @@ const PRICE_HISTORY = {
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "fontes": [
       "Tabela jan/2026",
@@ -602,9 +603,10 @@ const PRICE_HISTORY = {
       "Tabela ago/2026 (04/08)",
       "Tabela set/2026",
       "Tabela out/2026",
-      "Tabela nov/2026"
+      "Tabela nov/2026",
+      "Tabela dez/2026 e jan/2027"
     ],
-    "obs": "Série pela coluna de 60 meses, a mesma condição usada nos cards. A cobertura 2101 é reajustada pelo CUB; os aptos 604 e 704 têm preço fechado em reais e não subiram. Em janeiro só a cobertura estava na tabela, por isso os aptos começam em julho. Em out/2026 o à vista da 2101 ficou parado em R$ 2.999.000,00 e as condições parceladas subiram 0,4141% (CUB). Em nov/2026 a 2101 subiu 0,3465% (CUB do mês) nas duas condições parceladas; a tabela não trouxe mais o à vista de R$ 2.999.000,00.",
+    "obs": "Série pela coluna de 60 meses, a mesma condição usada nos cards. A cobertura 2101 é reajustada pelo CUB; os aptos 604 e 704 têm preço fechado em reais e não subiram. Em janeiro só a cobertura estava na tabela, por isso os aptos começam em julho. Em out/2026 o à vista da 2101 ficou parado em R$ 2.999.000,00 e as condições parceladas subiram 0,4141% (CUB). Em nov/2026 a 2101 subiu 0,3465% (CUB do mês) nas duas condições parceladas; a tabela não trouxe mais o à vista de R$ 2.999.000,00. Em dez/2026 e jan/2027 (mesma tabela) a 2101 subiu 0,9127% nas duas condições parceladas, o mesmo fator do Bothanic e do Imperial Park.",
     "unidades": {
       "2101": [
         3499512.74,
@@ -612,7 +614,8 @@ const PRICE_HISTORY = {
         3660511.88,
         3551019.27,
         3565723.01,
-        3578077.29
+        3578077.29,
+        3610733.52
       ],
       "604": [
         null,
@@ -620,12 +623,14 @@ const PRICE_HISTORY = {
         880000.0,
         880000.0,
         null,
+        null,
         null
       ],
       "704": [
         null,
         900000.0,
         900000.0,
+        null,
         null,
         null,
         null
@@ -713,7 +718,8 @@ const PRICE_HISTORY = {
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "fontes": [
       "Tabela nov/2025",
@@ -722,9 +728,10 @@ const PRICE_HISTORY = {
       "Tabela ago/2026 (04/08)",
       "Tabela set/2026",
       "Tabela out/2026",
-      "Tabela nov/2026"
+      "Tabela nov/2026",
+      "Tabela dez/2026 e jan/2027"
     ],
-    "obs": "Série pela coluna de 60 meses, a mesma condição usada nos cards. Valores contratuais em CUB, reajustados pela variação positiva do CUB/SC — a evolução acompanha o índice, sem reprecificação comercial. As vagas do apto 1602 mudaram de 96 e 97 para 112 e 113 entre março e julho, sem efeito no preço. Em out/2026 todas subiram 0,4141% (CUB do mês). Em nov/2026 todas subiram 0,3465% (CUB do mês).",
+    "obs": "Série pela coluna de 60 meses, a mesma condição usada nos cards. Valores contratuais em CUB, reajustados pela variação positiva do CUB/SC — a evolução acompanha o índice, sem reprecificação comercial. As vagas do apto 1602 mudaram de 96 e 97 para 112 e 113 entre março e julho, sem efeito no preço. Em out/2026 todas subiram 0,4141% (CUB do mês). Em nov/2026 todas subiram 0,3465% (CUB do mês). Em dez/2026 e jan/2027 (mesma tabela) todas subiram 0,9127% sobre novembro.",
     "unidades": {
       "201": [
         1578698.72,
@@ -733,7 +740,8 @@ const PRICE_HISTORY = {
         1656618.52,
         1660634.9,
         1667511.1,
-        1673288.58
+        1673288.58,
+        1688560.28
       ],
       "1501": [
         1955997.78,
@@ -742,7 +750,8 @@ const PRICE_HISTORY = {
         2052539.93,
         2057516.19,
         2066035.77,
-        2073194.03
+        2073194.03,
+        2092115.56
       ],
       "1602": [
         1744101.45,
@@ -751,7 +760,8 @@ const PRICE_HISTORY = {
         1830185.03,
         1834622.21,
         1842218.85,
-        1848601.65
+        1848601.65,
+        1865473.38
       ],
       "1702": [
         1833542.55,
@@ -760,7 +770,8 @@ const PRICE_HISTORY = {
         1924040.68,
         1928705.4,
         1936691.61,
-        1943401.73
+        1943401.73,
+        1961138.68
       ],
       "1802": [
         1900623.38,
@@ -769,7 +780,8 @@ const PRICE_HISTORY = {
         1994432.41,
         1999267.8,
         2007546.18,
-        2014501.79
+        2014501.79,
+        2032887.66
       ],
       "1901": [
         4858950.98,
@@ -778,7 +790,8 @@ const PRICE_HISTORY = {
         5098774.13,
         5111135.82,
         5132299.54,
-        5150081.6
+        5150081.6,
+        5197085.12
       ]
     }
   },
@@ -789,7 +802,8 @@ const PRICE_HISTORY = {
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "fontes": [
       "Tabela mar/2026",
@@ -797,9 +811,10 @@ const PRICE_HISTORY = {
       "Tabela ago/2026 (04/08)",
       "Tabela set/2026",
       "Tabela out/2026",
-      "Tabela nov/2026"
+      "Tabela nov/2026",
+      "Tabela dez/2026 e jan/2027"
     ],
-    "obs": "Série pela coluna de 60 meses, a mesma condição usada nos cards. Valores contratuais em CUB, reajustados pela variação positiva do CUB/SC — a evolução acompanha o índice, sem reprecificação comercial. Usada a coluna de preço cheio; as colunas promocionais da planilha original (JAN-FEV-MAR e ABR-MAI-JUN) já venceram e não entram na série. Em out/2026 todas subiram 0,4141% (CUB do mês). Em nov/2026 todas subiram 0,3465% (CUB do mês) e a 203 saiu da tabela.",
+    "obs": "Série pela coluna de 60 meses, a mesma condição usada nos cards. Valores contratuais em CUB, reajustados pela variação positiva do CUB/SC — a evolução acompanha o índice, sem reprecificação comercial. Usada a coluna de preço cheio; as colunas promocionais da planilha original (JAN-FEV-MAR e ABR-MAI-JUN) já venceram e não entram na série. Em out/2026 todas subiram 0,4141% (CUB do mês). Em nov/2026 todas subiram 0,3465% (CUB do mês) e a 203 saiu da tabela. Em dez/2026 e jan/2027 (mesma tabela) as 16 disponíveis subiram 0,9127% sobre novembro; a 203 segue fora.",
     "unidades": {
       "203": [
         1486930.84,
@@ -807,6 +822,7 @@ const PRICE_HISTORY = {
         1547219.18,
         1550970.33,
         1557392.44,
+        null,
         null
       ],
       "204": [
@@ -815,7 +831,8 @@ const PRICE_HISTORY = {
         1839679.71,
         1844139.91,
         1851775.95,
-        1858191.87
+        1858191.87,
+        1875151.12
       ],
       "303": [
         1516969.85,
@@ -823,7 +840,8 @@ const PRICE_HISTORY = {
         1578476.14,
         1582303.06,
         1588854.92,
-        1594359.88
+        1594359.88,
+        1608911.21
       ],
       "403": [
         1531989.35,
@@ -831,7 +849,8 @@ const PRICE_HISTORY = {
         1594104.61,
         1597969.43,
         1604586.15,
-        1610145.62
+        1610145.62,
+        1624841.02
       ],
       "503": [
         1547008.85,
@@ -839,7 +858,8 @@ const PRICE_HISTORY = {
         1609733.09,
         1613635.79,
         1620317.39,
-        1625931.36
+        1625931.36,
+        1640770.83
       ],
       "603": [
         1562028.36,
@@ -847,7 +867,8 @@ const PRICE_HISTORY = {
         1625361.57,
         1629302.16,
         1636048.63,
-        1641717.1
+        1641717.1,
+        1656700.65
       ],
       "703": [
         1577047.86,
@@ -855,7 +876,8 @@ const PRICE_HISTORY = {
         1640990.04,
         1644968.53,
         1651779.86,
-        1657502.84
+        1657502.84,
+        1672630.46
       ],
       "803": [
         1592067.36,
@@ -863,7 +885,8 @@ const PRICE_HISTORY = {
         1656618.52,
         1660634.9,
         1667511.1,
-        1673288.58
+        1673288.58,
+        1688560.28
       ],
       "1203": [
         1802340.41,
@@ -871,7 +894,8 @@ const PRICE_HISTORY = {
         1875417.19,
         1879964.03,
         1887748.42,
-        1894288.96
+        1894288.96,
+        1911577.67
       ],
       "1303": [
         1802340.41,
@@ -879,7 +903,8 @@ const PRICE_HISTORY = {
         1875417.19,
         1879964.03,
         1887748.42,
-        1894288.96
+        1894288.96,
+        1911577.67
       ],
       "1304": [
         1623573.0,
@@ -887,7 +912,8 @@ const PRICE_HISTORY = {
         1689401.57,
         1693497.43,
         1700509.71,
-        1706401.52
+        1706401.52,
+        1721975.43
       ],
       "1504": [
         1731811.2,
@@ -895,7 +921,8 @@ const PRICE_HISTORY = {
         1802028.34,
         1806397.25,
         1813877.02,
-        1820161.62
+        1820161.62,
+        1836773.79
       ],
       "1603": [
         1952535.44,
@@ -903,7 +930,8 @@ const PRICE_HISTORY = {
         2031701.96,
         2036627.7,
         2045060.78,
-        2052146.38
+        2052146.38,
+        2070875.81
       ],
       "1604": [
         1758870.75,
@@ -911,7 +939,8 @@ const PRICE_HISTORY = {
         1830185.03,
         1834622.21,
         1842218.85,
-        1848601.65
+        1848601.65,
+        1865473.38
       ],
       "1704": [
         1826519.63,
@@ -919,7 +948,8 @@ const PRICE_HISTORY = {
         1900576.77,
         1905184.6,
         1913073.42,
-        1919701.71
+        1919701.71,
+        1937222.35
       ],
       "1803": [
         2102730.48,
@@ -927,7 +957,8 @@ const PRICE_HISTORY = {
         2187986.72,
         2193291.37,
         2202373.15,
-        2210003.79
+        2210003.79,
+        2230173.95
       ],
       "1804": [
         1894168.5,
@@ -935,7 +966,8 @@ const PRICE_HISTORY = {
         1970968.5,
         1975747.0,
         1983927.99,
-        1990801.77
+        1990801.77,
+        2008971.33
       ]
     }
   },
@@ -950,7 +982,8 @@ const PRICE_HISTORY = {
       "2026-08",
       "2026-09",
       "2026-10",
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "fontes": [
       "Tabela out/2025",
@@ -962,9 +995,10 @@ const PRICE_HISTORY = {
       "Tabela ago/2026 (04/08)",
       "Tabela set/2026",
       "Tabela out/2026",
-      "Tabela nov/2026"
+      "Tabela nov/2026",
+      "Tabela dez/2026 e jan/2027"
     ],
-    "obs": "Série pela coluna à vista, a mesma usada nos cards. O preço ficou praticamente parado entre outubro/2025 e abril/2026, subiu levemente em junho e julho, e caiu forte em agosto, quando a Cetor passou a rotular a coluna como \"ESPECIAL\". A queda leva os lotes 19, 20 e 21 para abaixo do valor de outubro/2025 — não é devolução de valorização acumulada, é redução real. A planilha traz \"fim: 31/06/2026\" como validade dessa condição, data inválida e já vencida: confirmar com a construtora se o preço reduzido segue valendo. Os lotes 7, 12, 22, 23 e 28 saíram da tabela ao longo do período. Em out/2026 todas subiram 0,4141% (CUB do mês). Em nov/2026 todos subiram 0,3465% (CUB do mês).",
+    "obs": "Série pela coluna à vista, a mesma usada nos cards. O preço ficou praticamente parado entre outubro/2025 e abril/2026, subiu levemente em junho e julho, e caiu forte em agosto, quando a Cetor passou a rotular a coluna como \"ESPECIAL\". A queda leva os lotes 19, 20 e 21 para abaixo do valor de outubro/2025 — não é devolução de valorização acumulada, é redução real. A planilha traz \"fim: 31/06/2026\" como validade dessa condição, data inválida e já vencida: confirmar com a construtora se o preço reduzido segue valendo. Os lotes 7, 12, 22, 23 e 28 saíram da tabela ao longo do período. Em out/2026 todas subiram 0,4141% (CUB do mês). Em nov/2026 todos subiram 0,3465% (CUB do mês). Em dez/2026 e jan/2027 (mesma tabela) todos subiram 0,9127% sobre novembro, nas três condições.",
     "unidades": {
       "19": [
         500780.83,
@@ -976,7 +1010,8 @@ const PRICE_HISTORY = {
         422721.63,
         406709.55,
         408393.61,
-        409808.59
+        409808.59,
+        413548.81
       ],
       "20": [
         500780.83,
@@ -988,7 +1023,8 @@ const PRICE_HISTORY = {
         422721.63,
         406709.55,
         408393.61,
-        409808.59
+        409808.59,
+        413548.81
       ],
       "21": [
         500780.83,
@@ -1000,7 +1036,8 @@ const PRICE_HISTORY = {
         422721.63,
         406709.55,
         408393.61,
-        409808.59
+        409808.59,
+        413548.81
       ],
       "31": [
         500780.83,
@@ -1012,7 +1049,8 @@ const PRICE_HISTORY = {
         489738.47,
         482967.59,
         484967.41,
-        486647.7
+        486647.7,
+        491089.21
       ],
       "32": [
         500780.83,
@@ -1024,7 +1062,8 @@ const PRICE_HISTORY = {
         489738.47,
         482967.59,
         484967.41,
-        486647.7
+        486647.7,
+        491089.21
       ]
     }
   },

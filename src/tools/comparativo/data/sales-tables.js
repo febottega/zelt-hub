@@ -1116,7 +1116,7 @@ const SALES_TABLES = {
   "Imperial Park": {
     "folderId": "1-LRwkJkBx_HoeBMq93gjetb77mp1d1HS",
     "source": "Tabela da construtora (Cetor)",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026 e Janeiro/2027",
     "unitCol": 0,
     "columns": [
       "Lote",
@@ -1131,44 +1131,44 @@ const SALES_TABLES = {
         "19",
         "14,21 m",
         "316,56 m²",
-        "R$ 409.808,59",
-        "R$ 452.704,61",
-        "R$ 488.920,98"
+        "R$ 413.548,81",
+        "R$ 456.836,34",
+        "R$ 493.383,24"
       ],
       [
         "20",
         "12,41 m",
         "294,27 m²",
-        "R$ 409.808,59",
-        "R$ 452.704,61",
-        "R$ 488.920,98"
+        "R$ 413.548,81",
+        "R$ 456.836,34",
+        "R$ 493.383,24"
       ],
       [
         "21",
         "12,41 m",
         "293,37 m²",
-        "R$ 409.808,59",
-        "R$ 452.704,61",
-        "R$ 488.920,98"
+        "R$ 413.548,81",
+        "R$ 456.836,34",
+        "R$ 493.383,24"
       ],
       [
         "31",
         "12,50 m",
         "285,68 m²",
-        "R$ 486.647,70",
-        "R$ 537.586,73",
-        "R$ 580.593,67"
+        "R$ 491.089,21",
+        "R$ 542.493,15",
+        "R$ 585.892,60"
       ],
       [
         "32",
         "12,50 m",
         "284,76 m²",
-        "R$ 486.647,70",
-        "R$ 537.586,73",
-        "R$ 580.593,67"
+        "R$ 491.089,21",
+        "R$ 542.493,15",
+        "R$ 585.892,60"
       ]
     ],
-    "note": "Loteamento — 5 lotes disponíveis, os mesmos de outubro. Em novembro os cinco subiram exatamente 0,3465% nas três condições, a variação do CUB do mês, sem reprecificação: lotes 19, 20 e 21 a R$ 409.808,59 à vista (especial), R$ 452.704,61 em 12 meses e R$ 488.920,98 em 36 meses; lotes 31 e 32 a R$ 486.647,70, R$ 537.586,73 e R$ 580.593,67. A razão entre as colunas se manteve (36 meses = 1,08 × 12 meses). Atenção: a coluna de à vista segue rotulada como \"ESPECIAL\" — confirmar com a Cetor se o preço especial continua valendo antes de ofertar. Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
+    "note": "Loteamento — 5 lotes disponíveis, os mesmos de novembro. A tabela vale para dezembro/2026 e janeiro/2027: os cinco subiram 0,9127% nas três condições sobre novembro, o mesmo fator das outras tabelas da Cetor neste ciclo (Bothanic, Terraço Sky), sem reprecificação: lotes 19, 20 e 21 a R$ 413.548,81 à vista (especial), R$ 456.836,34 em 12 meses e R$ 493.383,24 em 36 meses; lotes 31 e 32 a R$ 491.089,21, R$ 542.493,15 e R$ 585.892,60. A razão entre as colunas se manteve (36 meses = 1,08 × 12 meses). Atenção: a coluna de à vista segue rotulada como \"ESPECIAL\" e o cabeçalho da planilha ainda traz \"fim: 31/06/2026\", data inválida e já vencida — confirmar com a Cetor se o preço especial continua valendo antes de ofertar. Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
     "summary": {
       "tipoDefault": "Lote",
       "andar": false,
@@ -1201,7 +1201,7 @@ const SALES_TABLES = {
   "Terraço Sky": {
     "folderId": "1Vt5PunscKc8s8e3NQZM2A-oxvnYJ1_ks",
     "source": "Tabela da construtora (Cetor)",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026 e Janeiro/2027",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -1215,11 +1215,11 @@ const SALES_TABLES = {
         "2101",
         "301,76 m²",
         "74, 128, 129 D",
-        "R$ 3.290.002,06",
-        "R$ 3.578.077,29"
+        "R$ 3.320.029,10",
+        "R$ 3.610.733,52"
       ]
     ],
-    "note": "Resta a cobertura 2101 (com piscina, 301,76 m², 4 vagas: 74, 128 e 129 dupla). Em novembro as duas condições parceladas subiram exatamente 0,3465%, a variação do CUB do mês: 36 meses ou financiamento R$ 3.290.002,06 e 60 meses R$ 3.578.077,29. A tabela de novembro não traz mais o à vista de campanha (R$ 2.999.000,00 em setembro e outubro), por isso a coluna saiu. Os aptos 604 e 704 saíram da tabela em setembro. Vagas avulsas à venda (36x / 48x), conforme a tabela de agosto — os prints seguintes não trazem esse bloco: vaga 45 R$ 69.917,73 / R$ 76.039,78; vaga 57 R$ 83.901,28 / R$ 91.247,74; vaga 61 dupla R$ 90.892,71 / R$ 98.851,35; vagas 69 e 73 R$ 69.917,73 / R$ 76.039,78; vaga 76 R$ 73.413,62 / R$ 79.841,77; vaga 77 dupla R$ 90.892,71 / R$ 98.851,35. Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
+    "note": "Resta a cobertura 2101 (com piscina, 301,76 m², 4 vagas: 74, 128 e 129 dupla). A tabela vale para dezembro/2026 e janeiro/2027: as duas condições parceladas subiram 0,9127% sobre novembro, o mesmo fator do Bothanic e do Imperial Park: 36 meses ou financiamento R$ 3.320.029,10 e 60 meses R$ 3.610.733,52. A razão 60x/36x se manteve (1,0875608). Os aptos 604 e 704 saíram da tabela em setembro. A tabela de dezembro/janeiro voltou a trazer as vagas avulsas (36x / 48x), que os prints de setembro a novembro não mostravam: vaga 45 R$ 71.265,84 / R$ 77.505,93; vaga 57 R$ 85.519,00 / R$ 93.007,12; vaga 61 dupla R$ 92.645,24 / R$ 100.757,33; vagas 69 e 73 R$ 71.265,84 / R$ 77.505,93; vaga 76 R$ 74.829,13 / R$ 81.381,23; vaga 77 dupla R$ 92.645,24 / R$ 100.757,33. A razão 48x/36x das vagas segue a mesma da cobertura. Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
     "summary": {
       "bits": [
         {
@@ -1245,7 +1245,7 @@ const SALES_TABLES = {
   "Bothanic - torre A": {
     "folderId": "1IG3ZM4gNMpMW1wkVMov0ruhiPok0mcF3",
     "source": "Tabela da construtora (Cetor) · Torre A",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026 e Janeiro/2027",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -1261,51 +1261,51 @@ const SALES_TABLES = {
         "156,07 m²",
         "224,65 m²",
         "110, 111",
-        "R$ 1.579.843,89",
-        "R$ 1.673.288,58"
+        "R$ 1.594.262,74",
+        "R$ 1.688.560,28"
       ],
       [
         "1501",
         "156,07 m²",
         "224,65 m²",
         "29, 30",
-        "R$ 1.957.416,64",
-        "R$ 2.073.194,03"
+        "R$ 1.975.281,50",
+        "R$ 2.092.115,56"
       ],
       [
         "1602",
         "140,59 m²",
         "202,37 m²",
         "112, 113",
-        "R$ 1.745.366,61",
-        "R$ 1.848.601,65"
+        "R$ 1.761.296,14",
+        "R$ 1.865.473,38"
       ],
       [
         "1702",
         "140,59 m²",
         "202,37 m²",
         "22 (c/ box 01), 23",
-        "R$ 1.834.872,59",
-        "R$ 1.943.401,73"
+        "R$ 1.851.619,02",
+        "R$ 1.961.138,68"
       ],
       [
         "1802",
         "140,59 m²",
         "202,37 m²",
         "24, 25 (c/ box)",
-        "R$ 1.902.002,07",
-        "R$ 2.014.501,79"
+        "R$ 1.919.361,18",
+        "R$ 2.032.887,66"
       ],
       [
         "1901",
         "327,56 m²",
         "458,07 m²",
         "52 (c/ box 13), 53, 54 (c/ box 15)",
-        "R$ 4.862.475,62",
-        "R$ 5.150.081,60"
+        "R$ 4.906.854,24",
+        "R$ 5.197.085,12"
       ]
     ],
-    "note": "Torre A — entrega prevista 30/09/2028. Valores contratuais em CUB, reajustados pela variação positiva do CUB/SC; valores e condições podem mudar sem aviso. Em novembro as seis unidades subiram exatamente 0,3465% nas duas colunas, o índice do mês, sem reprecificação. Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
+    "note": "Torre A — entrega prevista 30/09/2028. Valores contratuais em CUB, reajustados pela variação positiva do CUB/SC; valores e condições podem mudar sem aviso. A tabela vale para dezembro/2026 e janeiro/2027: as seis unidades subiram 0,9127% nas duas colunas sobre novembro, sem reprecificação. A razão 60x/36x se manteve (1,0591481). A 201 continua gêmea da 803 da torre B, e a 1602 da 1604. Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
     "summary": {
       "bits": [
         {
@@ -1336,7 +1336,7 @@ const SALES_TABLES = {
   "Bothanic - torre B": {
     "folderId": "1IG3ZM4gNMpMW1wkVMov0ruhiPok0mcF3",
     "source": "Tabela especial de lançamento (Cetor) · Torre B",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026 e Janeiro/2027",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -1350,116 +1350,116 @@ const SALES_TABLES = {
         "204",
         "193,54 m²",
         "56, 57",
-        "R$ 1.754.421,26",
-        "R$ 1.858.191,87"
+        "R$ 1.770.433,43",
+        "R$ 1.875.151,12"
       ],
       [
         "303",
         "156,07 m²",
         "136, 138",
-        "R$ 1.505.322,95",
-        "R$ 1.594.359,88"
+        "R$ 1.519.061,66",
+        "R$ 1.608.911,21"
       ],
       [
         "403",
         "156,07 m²",
         "137, 139",
-        "R$ 1.520.227,14",
-        "R$ 1.610.145,62"
+        "R$ 1.534.101,88",
+        "R$ 1.624.841,02"
       ],
       [
         "503",
         "156,07 m²",
         "134, 135",
-        "R$ 1.535.131,33",
-        "R$ 1.625.931,36"
+        "R$ 1.549.142,09",
+        "R$ 1.640.770,83"
       ],
       [
         "603",
         "156,07 m²",
         "133, 156",
-        "R$ 1.550.035,51",
-        "R$ 1.641.717,10"
+        "R$ 1.564.182,31",
+        "R$ 1.656.700,65"
       ],
       [
         "703",
         "156,07 m²",
         "131, 132",
-        "R$ 1.564.939,70",
-        "R$ 1.657.502,84"
+        "R$ 1.579.222,52",
+        "R$ 1.672.630,46"
       ],
       [
         "803",
         "156,07 m²",
         "127, 128",
-        "R$ 1.579.843,89",
-        "R$ 1.673.288,58"
+        "R$ 1.594.262,74",
+        "R$ 1.688.560,28"
       ],
       [
         "1203",
         "156,07 m²",
         "20, 21",
-        "R$ 1.788.502,52",
-        "R$ 1.894.288,96"
+        "R$ 1.804.825,74",
+        "R$ 1.911.577,67"
       ],
       [
         "1303",
         "156,07 m²",
         "18, 19",
-        "R$ 1.788.502,52",
-        "R$ 1.894.288,96"
+        "R$ 1.804.825,74",
+        "R$ 1.911.577,67"
       ],
       [
         "1304",
         "140,59 m²",
         "73, 74",
-        "R$ 1.611.107,64",
-        "R$ 1.706.401,52"
+        "R$ 1.625.811,82",
+        "R$ 1.721.975,43"
       ],
       [
         "1504",
         "140,59 m²",
         "77, 78",
-        "R$ 1.718.514,81",
-        "R$ 1.820.161,62"
+        "R$ 1.734.199,27",
+        "R$ 1.836.773,79"
       ],
       [
         "1603",
         "156,07 m²",
         "124, 125 (c/ box 27) — 3 carros",
-        "R$ 1.937.544,39",
-        "R$ 2.052.146,38"
+        "R$ 1.955.227,88",
+        "R$ 2.070.875,81"
       ],
       [
         "1604",
         "140,59 m²",
         "79, 80",
-        "R$ 1.745.366,61",
-        "R$ 1.848.601,65"
+        "R$ 1.761.296,14",
+        "R$ 1.865.473,38"
       ],
       [
         "1704",
         "140,59 m²",
         "89, 90",
-        "R$ 1.812.496,09",
-        "R$ 1.919.701,71"
+        "R$ 1.829.038,30",
+        "R$ 1.937.222,35"
       ],
       [
         "1803",
         "156,07 m²",
         "67 (dupla), 68",
-        "R$ 2.086.586,27",
-        "R$ 2.210.003,79"
+        "R$ 2.105.630,03",
+        "R$ 2.230.173,95"
       ],
       [
         "1804",
         "140,59 m²",
         "87, 93",
-        "R$ 1.879.625,58",
-        "R$ 1.990.801,77"
+        "R$ 1.896.780,46",
+        "R$ 2.008.971,33"
       ]
     ],
-    "note": "Torre B — entrega prevista 30/09/2029. 16 unidades disponíveis: a 203 saiu da tabela em novembro. Valores contratuais em CUB, reajustados pela variação positiva do CUB/SC: em novembro todas subiram exatamente 0,3465% nas duas colunas, sem reprecificação. Preços de tabela cheia. As vagas da 1504 (77 e 78), que não estavam legíveis no print de outubro, vieram confirmadas na tabela de novembro; a 603 segue com a 133 e a 156, e a 1603 com a 124 e a 125 mais o box 27, para 3 carros. Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
+    "note": "Torre B — entrega prevista 30/09/2029. 16 unidades disponíveis. A 203 aparece na planilha com a linha em verde e sem valores — confirmar se foi vendida; em novembro ela já tinha saído da tabela. Valores contratuais em CUB, reajustados pela variação positiva do CUB/SC: a tabela vale para dezembro/2026 e janeiro/2027, e as 16 subiram 0,9127% nas duas colunas sobre novembro, sem reprecificação. Preços de tabela cheia. A razão 60x/36x se manteve (1,0591481). A 803 continua gêmea da 201 da torre A, e a 1604 da 1602. Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
     "summary": {
       "bits": [
         {
@@ -1485,7 +1485,7 @@ const SALES_TABLES = {
   "DUO - Torre 1": {
     "folderId": "1P0v-dXRIuTq-nFrR8dFkNO-trR3POrmg",
     "source": "Tabela da construtora (Cetor) · Torre 1",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026 e Janeiro/2027",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -1502,14 +1502,14 @@ const SALES_TABLES = {
         "233,04 m²",
         "238 (dupla)",
         "—",
-        "R$ 1.532.676,14"
+        "R$ 1.620.000,00"
       ],
       [
         "1702",
         "159,75 m²",
         "233,04 m²",
         "153, 154",
-        "R$ 1.969.699,92",
+        "R$ 2.086.076,73",
         "—"
       ],
       [
@@ -1517,7 +1517,7 @@ const SALES_TABLES = {
         "159,75 m²",
         "233,04 m²",
         "137, 138",
-        "R$ 2.813.857,03",
+        "R$ 2.980.109,62",
         "—"
       ],
       [
@@ -1525,7 +1525,7 @@ const SALES_TABLES = {
         "159,75 m²",
         "233,04 m²",
         "74 (c/ dep.), 98, 99",
-        "R$ 2.513.712,28",
+        "R$ 2.662.231,26",
         "—"
       ],
       [
@@ -1533,11 +1533,11 @@ const SALES_TABLES = {
         "159,75 m²",
         "233,04 m²",
         "82 (c/ dep.), 83, 84",
-        "R$ 2.720.061,79",
+        "R$ 2.880.772,63",
         "—"
       ]
     ],
-    "note": "Torre 1 — término previsto 30/11/2026. Valores contratuais em CUB, reajustados pela variação positiva do CUB/SC: em novembro as quatro unidades com preço em 60 meses subiram exatamente 0,3465%, o índice do mês. O desconto de outubro para pagamento em 6 meses não veio na tabela de novembro e saiu. A unidade 1502 segue em bloco separado (DUO EXTRA), em 48 meses e pelo mesmo valor desde agosto. Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
+    "note": "Torre 1 — término previsto 30/11/2026, data já vencida e inalterada. A tabela vale para dezembro/2026 e janeiro/2027. As quatro unidades com preço em 60 meses subiram 5,91% sobre novembro (fator 1,0590835), reprecificação comercial e não só CUB. A unidade 1502 segue em bloco separado (DUO EXTRA), em 48 meses: passou de R$ 1.532.676,14 para R$ 1.620.000,00 (+5,70%), o primeiro reajuste dela desde agosto. Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
     "summary": {
       "bits": [
         {
@@ -1568,7 +1568,7 @@ const SALES_TABLES = {
   "DUO - Torre 2": {
     "folderId": "1P0v-dXRIuTq-nFrR8dFkNO-trR3POrmg",
     "source": "Tabela da construtora (Cetor) · Torre 2",
-    "ref": "Novembro/2026",
+    "ref": "Dezembro/2026 e Janeiro/2027",
     "unitCol": 0,
     "columns": [
       "Unidade",
@@ -1583,94 +1583,94 @@ const SALES_TABLES = {
         "339,50 m²",
         "454,02 m²",
         "24, 239 D (c/ box)",
-        "R$ 3.216.189,58"
+        "R$ 3.406.213,39"
       ],
       [
         "1203",
         "159,75 m²",
         "233,04 m²",
         "104, 105",
-        "R$ 1.988.458,97"
+        "R$ 2.105.944,13"
       ],
       [
         "1403",
         "159,75 m²",
         "233,04 m²",
         "94, 95",
-        "R$ 2.063.495,15"
+        "R$ 2.185.413,72"
       ],
       [
         "1503",
         "159,75 m²",
         "233,04 m²",
         "100, 101",
-        "R$ 2.213.567,53"
+        "R$ 2.344.352,90"
       ],
       [
         "1903",
         "159,75 m²",
         "233,04 m²",
         "202, 203",
-        "R$ 2.738.820,84"
+        "R$ 2.900.640,03"
       ],
       [
         "2004",
         "159,75 m²",
         "233,04 m²",
         "175, 176",
-        "R$ 2.063.495,15"
+        "R$ 2.185.413,72"
       ],
       [
         "2103",
         "159,75 m²",
         "233,04 m²",
         "173, 174",
-        "R$ 2.813.857,03"
+        "R$ 2.980.109,62"
       ],
       [
         "2703",
         "159,75 m²",
         "233,04 m²",
         "81, 171, 172",
-        "R$ 2.813.857,03"
+        "R$ 2.980.109,62"
       ],
       [
         "2803",
         "159,75 m²",
         "233,04 m²",
         "216, 166 D (c/ box)",
-        "R$ 2.907.652,26"
+        "R$ 3.079.446,60"
       ],
       [
         "2804",
         "159,75 m²",
         "233,04 m²",
         "89, 90, 91",
-        "R$ 2.513.712,28"
+        "R$ 2.662.231,26"
       ],
       [
         "2903",
         "159,75 m²",
         "233,04 m²",
         "233, 232 D",
-        "R$ 3.095.242,73"
+        "R$ 3.278.120,58"
       ],
       [
         "2904",
         "159,75 m²",
         "233,04 m²",
         "78 (c/ dep.), 221, 222",
-        "R$ 2.720.061,79"
+        "R$ 2.880.772,63"
       ],
       [
         "3004",
         "319,50 m²",
         "453,92 m²",
         "18, 240 D (c/ box)",
-        "R$ 5.809.862,85"
+        "R$ 6.153.130,02"
       ]
     ],
-    "note": "Torre 2 — término previsto 30/11/2028. Valores em 60 meses, contratuais em CUB e reajustados pela variação positiva do CUB/SC. As treze unidades são as mesmas de outubro e todas subiram exatamente 0,3465% em novembro, o índice do mês. A 304 aparece com as vagas 24 e 239 dupla com box (em outubro eram a 22 e a 239). Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
+    "note": "Torre 2 — término previsto 30/11/2028. Valores em 60 meses, contratuais em CUB. A tabela vale para dezembro/2026 e janeiro/2027: as treze unidades são as mesmas de novembro e todas subiram 5,91% (fator 1,0590835), o mesmo reajuste da Torre 1. A 2803 aparece destacada em amarelo na planilha, sem legenda de cor — confirmar o status; segue na tabela como disponível. Gêmeas conferidas: 2103 e 2703 iguais à 2101 da Torre 1; 2804 igual à 2802; 2904 igual à 2902; 1403 igual à 2004. Venda e comissão validadas somente com proposta por escrito e após pagamento de 10% do valor do negócio.",
     "summary": {
       "bits": [
         {
