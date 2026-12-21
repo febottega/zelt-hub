@@ -2518,5 +2518,33 @@ const DATA = [
     "terreno": false,
     "sold": false,
     "id": 83
+  },
+  {
+    "tipo": "Terreno",
+    "construtora": "Master",
+    "empreendimento": "Ponta da Vila",
+    "bairro": "Ponta Aguda",
+    "unidade": null,
+    "config": "Terreno",
+    "vagas": "-",
+    "vagasN": null,
+    "apriv": 479.05,
+    "atotal": 1281.45,
+    "faixaArea": true,
+    "vmin": 910195.0,
+    "vmax": 2434755.0,
+    "media": 1271166.49,
+    "rpriv": 1897.47,
+    "rtotal": null,
+    "entrega": "03/2027",
+    "entregaKey": 24327,
+    "pronto": false,
+    "condicao": "Entrada 20% + até 60x",
+    "correcao": "IPCA + 0,5% a.m.",
+    "quartos": [],
+    "suites": [],
+    "terreno": true,
+    "sold": false,
+    "id": 84
   }
 ];

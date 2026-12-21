@@ -2512,5 +2512,16 @@ const PRICE_HISTORY = {
         1463838.71
       ]
     }
+  },
+  "Ponta da Vila": {
+   datas: ["2024-06", "2026-07", "2026-12"],
+   fontes: ["Planilha de vendas 18/06/2024 (R$ 1.575/m²)", "Tabela jul/2026 (R$ 1.803/m²)", "Mapa de disponibilidade 08/12/2026 (R$ 1.900/m²)"],
+   obs: "Lotes de áreas diferentes do Ponta da Vila, da menor faixa à maior. A incorporadora cobra o mesmo R$/m² em todos os lotes, então cada ponto é a área vezes o R$/m² daquela tabela: R$ 1.575 em jun/2024, R$ 1.803 em jul/2026 e R$ 1.900 em dez/2026 (as tabelas antigas estão na pasta do Drive). Alguns destes lotes podem não estar mais disponíveis.",
+   unidades: {
+    "1": [870628.5, 996662.34, 1050282],
+    "2": [951930, 1089733.2, 1148360],
+    "3": [1077804, 1233828.96, 1300208],
+    "46": [2018283.75, 2310454.35, 2434755]
+   }
   }
 };

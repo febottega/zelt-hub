@@ -71,7 +71,8 @@ const DRIVE_LINKS = {
   "Villaggio Treviso": "https://drive.google.com/drive/folders/1RLOudeck3dBTWh0PMG6tNtRaThBOV6Pd",
   "Vangard - Studio": "https://drive.google.com/drive/folders/1OVBqYuJOuwf8O0uo5mOWAdAXDGR52SKs",
   "Vangard - 1 dormitório": "https://drive.google.com/drive/folders/1OVBqYuJOuwf8O0uo5mOWAdAXDGR52SKs",
-  "Vangard - 2 dormitórios": "https://drive.google.com/drive/folders/1OVBqYuJOuwf8O0uo5mOWAdAXDGR52SKs"
+  "Vangard - 2 dormitórios": "https://drive.google.com/drive/folders/1OVBqYuJOuwf8O0uo5mOWAdAXDGR52SKs",
+  "Ponta da Vila": "https://drive.google.com/drive/folders/1SMKZOVYbgSNuvPW28XPfQ6XCCZioa6-s"
 };
 const driveLinkFor = d => DRIVE_LINKS[d.empreendimento] || null;
 /* Em que tabela de vendas o card cai. Quase sempre e a de mesmo nome, mas uma
@@ -1050,7 +1051,8 @@ const SALES_VALORES = {
   "Vangard - 1 dormitório": ["Tabela"],
   "Vangard - 2 dormitórios": ["Tabela"],
   "Palazzo Fontana": ["Valor"],
-  "Alameda Sky": ["Valor"]
+  "Alameda Sky": ["Valor"],
+  "Ponta da Vila": ["Valor de tabela","Com ato de 50% (−4%)","À vista (−8%)"]
 };
 function valorCols(emp, t){
   const nomes = SALES_VALORES[emp];

@@ -354,10 +354,10 @@ com o card no `hub.html`.
 Determinístico e byte-exato. Se nenhum fonte mudou, rebuildar produz um
 `index.html` com **SHA256 idêntico**. Divergência sem mudança de fonte = bug.
 
-Hash de referência (32 payloads, 22.833.563 bytes):
+Hash de referência (32 payloads, 22.853.699 bytes):
 
 ```
-C94C682F04F2F347895FD5EB1FE64756069D77BB3D7B4D289BD1ABBDE5D1251D
+371B97104A038160A2045ECA685A2CD6EC7ED8872AD2D419202FF5ED952B8D4F
 ```
 
 **Atualize esse bloco a cada mudança de conteúdo** — ele só serve para provar que
@@ -734,6 +734,14 @@ Em 1366px a tabela cabe sem rolar. A condição do card é curta, "Direta em 72x
 financiamento" (Felipe, 19/11: a versão com todas as parcelas poluía o card). Dados lidos por script
 (`vangard-le.js` + `vangard-aplica.js`, scratchpad da sessão de 12/11).
 A pasta do Drive (1OVBqYuJ…) entrou em 21/12/2026 no `folderId` das três tabelas e no `DRIVE_LINKS`.
+
+O **Ponta da Vila** (Master Empreendimentos, loteamento na Ponta Aguda, entrega 03/2027, entrou em 21/12/2026): a tabela veio como HTML
+do mapa de disponibilidade (SIVI, 08/12/2026), com os 267 lotes num JSON dentro do primeiro `<script>`. Ficam na tabela e no card
+os 74 disponíveis e o reservado; caucionados (13), permuta (7) e vendidos (172) ficam fora, e a nota explica. R$ 1.900/m² em todos,
+menos 87 e 88 (R$ 1.805). Card pela regra dos Tulum. Condição: à vista −8%, ato de 50% −4%, ou 20% + 60x com IPCA + 0,5% a.m.;
+a parcela em 60x é estimada pela Price a 0,5% sobre os 80% (não vem na tabela), então entrada + parcelas dá mais que o valor,
+como no Lago di Garda. Série: lotes 1, 2, 3 e 46 com R$ 1.575/m² (jun/2024) e R$ 1.803/m² (jul/2026), das tabelas antigas da
+pasta do Drive. Script `pdv.js`, scratchpad da sessão de 12/11.
 
 O **Palazzo Fontana** (Alleati, Victor Konder, entrega 11/2031, entrou em 24/11/2026): 14 unidades de 4
 suítes, um por andar, 3 vagas + depósito; obra por administração (SPE), valores em cotas de CUB (valor = cota ×

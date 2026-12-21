@@ -61,4 +61,5 @@ const PADRAO_LAZER = {
   "Vangard": { padrao: "Econômico", lazer: null, andar: 10 },
   "Palazzo Fontana": { padrao: "Altíssimo", lazer: null, andar: 1 },
   "Alameda Sky": { padrao: "Alto", lazer: null, andar: 2 },
+  "Ponta da Vila": { padrao: "Alto", lazer: null },
 };
